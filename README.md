@@ -12,6 +12,7 @@ Reusable Agent Skills for software engineers and founder-operators who need work
 | `nasa-v-model` | An idea must become a complete, traceable specification suite (ConOps → requirements → architecture → detailed design → V&V, with a traceability matrix) before anyone writes code. |
 | `aesthetic-web-design` | A web page or app must look genuinely good and intentional — not generic AI/template "slop." Owns art direction, type, color, spacing, and polish. |
 | `minimal-html-web-design` | A page should be built from plain, semantic HTML with little or no CSS — highly functional, fast, accessible, and still sensibly organized. |
+| `humanize-english-asd-ste100` | All prose the agent writes (comments, markdown, docs, commits, stories) must follow ASD-STE100 Simplified Technical English (Issue 7, 2017). Ships the spec PDF and a manual-download zip. |
 
 ## Supplemental skills
 
@@ -22,6 +23,7 @@ Reusable Agent Skills for software engineers and founder-operators who need work
 | `goosnav-revenue-validation` | Useful software needs a concrete offer and a truthful outreach/signal ledger without invented traction. |
 | `goosnav-agentic-orchestration` | Claude, Codex, or local models need bounded assignments, evaluator contracts, recovery handoffs, and an anti-repeat loop. |
 | `goosnav-research-simulation` | A research, agent, society, or simulation product needs a deterministic constrained core, replay artifacts, and explicit fictional/safety boundaries. |
+| `goosnav-web-to-client` | An authorized browser workflow should become a faster direct client/CLI using sanitized HAR evidence, weakest-hypothesis protocol discovery, fixture replay, and explicit mutation gates. |
 
 Use the narrowest skill that owns the immediate outcome. Combine skills through their handoff artifacts: for example, MVP Delivery can hand a candidate to Parent Verification, Local-First Workbench can hand a product to Software Productization, and Revenue Validation can consume the proof artifact from either.
 
@@ -42,6 +44,7 @@ goosnav-skill-pack/
 ├── nasa-v-model/
 ├── aesthetic-web-design/
 ├── minimal-html-web-design/
+├── humanize-english-asd-ste100/
 └── extra-skills/
     └── goosnav-<supplemental-skill>/
 ```
