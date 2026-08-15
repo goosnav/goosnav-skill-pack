@@ -24,6 +24,7 @@ Reusable Agent Skills for software engineers and founder-operators who need work
 | `goosnav-agentic-orchestration` | Claude, Codex, or local models need bounded assignments, evaluator contracts, recovery handoffs, and an anti-repeat loop. |
 | `goosnav-research-simulation` | A research, agent, society, or simulation product needs a deterministic constrained core, replay artifacts, and explicit fictional/safety boundaries. |
 | `goosnav-web-to-client` | An authorized browser workflow should become a faster direct client/CLI using sanitized HAR evidence, weakest-hypothesis protocol discovery, fixture replay, and explicit mutation gates. |
+| `goosnav-codebase-architecture-flow` | A developer needs an evidence-backed visual map of modules, dependencies, and process flows with interactive HTML, GitHub SVG, and local PDF output. |
 
 Use the narrowest skill that owns the immediate outcome. Combine skills through their handoff artifacts: for example, MVP Delivery can hand a candidate to Parent Verification, Local-First Workbench can hand a product to Software Productization, and Revenue Validation can consume the proof artifact from either.
 
