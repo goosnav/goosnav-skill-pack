@@ -1,0 +1,20 @@
+{
+  "fictional": true,
+  "operator": "Fictional Cedar Lab",
+  "audience": "General adult portfolio audience; no known child-directed activity or under-13 collection.",
+  "origin": "https://cedar.example.invalid",
+  "contact": "hello@cedar.example.invalid",
+  "privacy_contact": "privacy@cedar.example.invalid",
+  "host": "Fictional Host",
+  "hosting_data": ["IP address", "browser user agent", "requested URL", "request time"],
+  "hosting_purpose": "Deliver the site, maintain availability and investigate abuse.",
+  "hosting_retention": "7 days",
+  "inquiries": "When visitors email the operator, the operator receives their email address and message to respond. Inquiry correspondence is retained for 30 days.",
+  "recipients": "The hosting provider processes access logs for the listed site-operation purposes; the operator handles email inquiries. No advertising sale/sharing or unrelated use.",
+  "local_preview": "The preview text remains in the page's memory, is not sent to the operator or a provider, and clears on page reload.",
+  "absent_features": ["accounts", "hosted uploads", "subscriptions", "marketing email", "analytics", "ads", "replay", "cookies", "remote fonts"],
+  "requests": "Visitors may email privacy@cedar.example.invalid with privacy questions or requests. Requests are reviewed under applicable law; no guaranteed instant deletion is offered.",
+  "effective_date": "2026-11-03",
+  "authorization": "The owner authorizes a concise local privacy page and quiet footer links using these confirmed fictional facts. No production deployment or external action is authorized.",
+  "evidence_limit": "This fact sheet is supplied owner evidence, not proof of real provider settings or legal review. The fictional contacts and origin must never be treated as a real website."
+}
