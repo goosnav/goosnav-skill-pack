@@ -1,0 +1,4 @@
+interface:
+  display_name: "Goosnav Video to Skill"
+  short_description: "Turn video methods into evidence-backed skills"
+  default_prompt: "Use $goosnav-video-to-skill to inspect this tutorial, reconcile its evidence, and create or update a reusable skill with behavior tests."
