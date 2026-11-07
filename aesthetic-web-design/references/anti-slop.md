@@ -1,5 +1,7 @@
 # Anti-Slop Field Guide
 
+For existing-page cleanup, [anti-slop-cleanup.md](anti-slop-cleanup.md) controls scope. This catalog identifies candidates, not permission to change fonts, structure, brand, facts or unapproved copy. A familiar pattern is not a defect by itself.
+
 A catalog of the specific tells that make web design read as generic/AI-generated, each paired with
 the fix, plus concrete starting points (typefaces, palettes, scale) that skip the defaults.
 
@@ -9,7 +11,7 @@ the fix, plus concrete starting points (typefaces, palettes, scale) that skip th
 |---|---|---|
 | Two-hue diagonal gradient hero (indigo→violet→blue) | It's the #1 default; signals "no palette chosen" | One committed accent on a tinted neutral; if gradient, a subtle single-hue tonal shift |
 | Glassmorphism cards + blurred background blobs | Effect standing in for hierarchy | Solid surfaces, real spacing/contrast for hierarchy |
-| `Inter`/system-sans everywhere, one weight | No typographic voice | A display + text pairing (below); use weight contrast |
+| Flat type hierarchy with no deliberate scale | Roles are hard to distinguish | Improve size, rhythm and permitted weights; preserve project fonts in cleanup |
 | Near-uniform font sizes, "muted" 60% text everywhere | Hierarchy faked with opacity | A real modular scale; hierarchy via size + weight |
 | Universal `border-radius: 12-16px` pillowing | The Bootstrap/Tailwind default look | Commit to `0` or a small `4-6px`; be consistent |
 | Soft drop shadow on every element | Shadow as decoration, no light logic | Hairline `1px` borders; shadows only for true elevation, one light source |
@@ -70,7 +72,7 @@ degrees of the accent's hue and a little saturation). Then one accent, optionall
 - **Warm monochrome:** a single hue at varying lightness/saturation for the whole ramp; accent is just
   the most-saturated step. Cohesive, calm, hard to get wrong.
 
-Contrast: verify body ≥ 4.5:1 and large/UI text ≥ 3:1 against its background (WCAG AA). Tools:
+Contrast: verify normal text (including small UI labels and muted copy) ≥ 4.5:1; large text ≥ 3:1. Large means ≥24 CSS px regular or ≥18.67 CSS px bold. Check each actual background/state; palette examples are not pre-validated. Tools:
 `hsl()`/`oklch()` make it easy to hold hue constant and vary only lightness.
 
 ## Spacing & layout quick rules

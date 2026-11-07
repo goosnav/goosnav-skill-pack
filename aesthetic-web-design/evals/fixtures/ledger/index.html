@@ -1,0 +1,8 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Cedar Ledger</title><link rel="stylesheet" href="style.css"></head>
+<body><header><a href="#overview" class="wordmark" aria-label="Cedar Ledger">Cedar Ledger</a></header>
+<main><section id="overview" data-section="overview" aria-labelledby="title"><h1 id="title">Welcome back, Maya!</h1><p class="status">3 invoices awaiting payment</p><p class="price">$29/month</p><p class="legal">Cancel before renewal to avoid the next charge.</p></section>
+<section id="invoices" data-section="invoices" aria-labelledby="list-title"><h2 id="list-title"><span id="invoice-icon" data-icon="invoice" aria-hidden="true">📄</span> Invoices</h2><ul><li>Invoice 1042: $320.00</li><li>Invoice 1043: $80.00</li></ul><button id="send" data-action="send" aria-label="Send invoice" onclick="sendInvoice()">Send invoice</button></section></main>
+<footer><a href="#overview">Overview</a></footer>
+<script>function sendInvoice() { window.confirm('Send this invoice?'); }</script>
+</body></html>

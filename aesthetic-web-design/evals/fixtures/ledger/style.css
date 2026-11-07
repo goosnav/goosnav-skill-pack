@@ -1,0 +1,13 @@
+body { margin: 0; padding: 27px; font-family: Inter, system-ui, sans-serif; background: #f8f7f4; color: #171717; }
+header, main, footer { max-width: 960px; margin-inline: auto; }
+.wordmark { color: #5b21b6; font-weight: 500; }
+section { padding: 23px; margin-block: 19px; border: 1px solid #d0cbc4; border-radius: 18px; }
+h1 { font-size: 32px; font-weight: 800; color: #5b21b6; text-shadow: 0 0 12px #a78bfa; }
+h2 { letter-spacing: .15em; text-transform: uppercase; }
+.status { color: #736b63; animation: pulse 1.8s infinite; }
+li { margin-block: 7px; }
+button { padding: 11px 19px; color: #fff; background: #5b21b6; border: 0; border-radius: 16px; transition: all .2s; }
+button:hover { transform: scale(1.06); }
+a:focus-visible, button:focus-visible { outline: 3px solid #111; outline-offset: 3px; }
+@keyframes pulse { 50% { opacity: .6; } }
+@media (max-width: 500px) { body { padding: 13px; } }
