@@ -1,0 +1,4 @@
+interface:
+  display_name: "Goosnav Software Productization 2.0"
+  short_description: "One open app, packaged locally and ready for the web"
+  default_prompt: "Use $goosnav-software-productization-2-0 to deliver this app locally and on the web from one shared build, with convenient launchers, verified customer workflows, and no account or payment restrictions in the open release."

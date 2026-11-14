@@ -7,6 +7,7 @@ Reusable Agent Skills for software engineers and founder-operators who need work
 | Skill | Use it when |
 | --- | --- |
 | `goosnav-software-productization` | A working local product needs gated cross-platform distribution, later SaaS/mobile expansion, or the existing M1a launcher protocol. |
+| `goosnav-software-productization-2-0` | A browser-first tool should ship as an open local application and hosted website from one repo/build, with convenient launchers, static hosting, and verified customer workflows. Accounts/payments are a later opt-in development path. |
 | `goosnav-mvp-delivery` | An idea must become a complete, launchable vertical slice with a shared core, GUI/CLI, fixtures, verifier, and proof. |
 | `goosnav-codebase-upgrade` | A partially working MVP needs adversarial health audits, specialist repairs, end-user/browser proof, security hardening, honest docs, and GitHub readiness. |
 | `goosnav-modular-coding-method` | Code must be built one contracted, testbenched black-box module at a time, with human sign-off between bricks and a growing assembly proven at every rung. |
@@ -30,6 +31,14 @@ Reusable Agent Skills for software engineers and founder-operators who need work
 | `goosnav-research-simulation` | A research, agent, society, or simulation product needs a deterministic constrained core, replay artifacts, and explicit fictional/safety boundaries. |
 
 Use the narrowest skill that owns the immediate outcome. Combine skills through their handoff artifacts: for example, MVP Delivery can hand a candidate to Parent Verification, Local-First Workbench can hand a product to Software Productization, and Revenue Validation can consume the proof artifact from either. Modular Coding Method consumes a `nasa-v-model` architecture as its module map and hands finished subsystems to Codebase Upgrade or Software Productization.
+
+Choose **Software Productization 2.0** for a shared browser app delivered locally
+and on the web in its first release. Its installable name uses `2-0` to follow
+skill naming rules. The original productization skill remains available for its
+Python-backed M1a protocol. The [2.0 workflow](goosnav-software-productization-2-0/SKILL.md)
+keeps the open product free of account, payment, and dormant restriction scaffolding;
+later commercialization requires an explicit new request. It includes local/hosted
+release contracts, an asset parity/size auditor, and behavior review cases.
 
 Use `goosnav-video-to-skill` to turn a tutorial into an evidence-backed specification and reusable skill. It works with available video tools and clearly reports missing evidence; it does not bundle or install a video downloader or external-model service.
 
@@ -71,6 +80,7 @@ goosnav-skill-pack/
 ├── validate-pack.py
 ├── .gitignore
 ├── goosnav-software-productization/
+├── goosnav-software-productization-2-0/
 ├── goosnav-mvp-delivery/
 ├── goosnav-codebase-upgrade/
 ├── goosnav-modular-coding-method/
