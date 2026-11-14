@@ -1,4 +1,4 @@
 interface:
   display_name: "Goosnav Early Web Design"
-  short_description: "Refined early-web interfaces with Goosnav discipline"
-  default_prompt: "Use $goosnav-early-web-design to design a clear, professional Goosnav interface with restrained early-internet character."
+  short_description: "Early-web character with customer-centered tool usability"
+  default_prompt: "Use $goosnav-early-web-design to refine this interface with early-web character, clear customer workflows, recognizable controls, and verified results, without fake OS furniture."

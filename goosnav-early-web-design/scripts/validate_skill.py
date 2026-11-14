@@ -34,6 +34,7 @@ class ResourceParser(HTMLParser):
 required = (
     "SKILL.md", "agents/openai.yaml", "LICENSE.txt", "install.sh", "install.command", "install.ps1",
     "references/pattern-recipes.md", "references/source-and-scope.md",
+    "references/application-usability.md", "references/usability-review-cases.md",
     "assets/early-web.css", "assets/catalog.html",
 )
 for filename in required:

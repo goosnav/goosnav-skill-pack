@@ -14,7 +14,16 @@ result. Use a real job list for batch work, with per-item results and failures.
 Make a narrow screen follow the same order: input, configuration, action, output.
 Use a shallow button bevel and an inset field edge to communicate interactivity.
 Keep the work surface stationary. Do not make users operate a desktop simulation
-to reach an ordinary app. Add a close button only to something that actually closes.
+to reach an ordinary app. Omit Start/home bars, OS taskbars, clocks, and window
+exit/minimize/maximize buttons. Add a close control only to something inside the
+app that actually closes, such as a dialog or document tab.
+
+For creative suites, keep one shell while workspace-specific tools and inspectors
+change around a stable central canvas. Choose the entry workspace by the customer's
+first task, not the implementation roadmap. Keep Save and finished output easy to
+find, preserve direct shortcuts, and use recognizable tools at their actual display
+size. Read [application usability](application-usability.md) for save/export choices,
+menu behavior, reversible edits, icons, and complete-workflow verification.
 
 ## Early media library
 
@@ -70,6 +79,12 @@ labels, grouping, alignment, and whitespace.
 | Failure | Correction |
 | --- | --- |
 | A fake desktop with inert window buttons | Use one real workspace with actual task controls |
+| An editor opens on its hardest engineering subsystem | Start with the common customer task; honor reopened work |
+| Save only reveals an unfamiliar project extension | Offer supported finished outputs alongside editable project saving |
+| A Save click loses the last typed value or does nothing | Commit/validate pending edits and preserve the pressed control through updates |
+| A submenu closes as soon as its hovered parent is clicked | Make hover and click cooperate; verify the full path with pointer and keyboard |
+| Clever tool symbols are indistinguishable at toolbar size | Use a coherent licensed family and recognizable silhouettes; inspect actual-size glyphs |
+| Every retro complaint triggers a generic modern redesign | Repair the evidenced defect within the requested visual direction |
 | Beige body, microscopic text, and endless blue links | Keep the useful link affordance; add a modern type and spacing scale |
 | XP gradients on every panel | Limit material effects to the small amount of interactive chrome |
 | Nostalgia requires horizontal scrolling on a phone | Reflow filters and row actions; keep the information order |
@@ -77,3 +92,4 @@ labels, grouping, alignment, and whitespace.
 | Ratings, online counts, or telemetry invented for atmosphere | Use real data or clearly labeled examples |
 | Retro styling spreads into canonical comic artwork | Isolate software chrome from protected artwork |
 | A single page mixes all reference brands | Select the family that serves the task and remove the rest |
+| A polished screenshot is reported as a usable editor | Complete a real edit, save/reopen, and output journey; state untested scope |

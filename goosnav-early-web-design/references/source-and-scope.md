@@ -55,6 +55,36 @@ Restrained blue title gradients, control bevels, semantic accent colors, and the
 catalog specimen are new design choices for this requested software variant.
 Do not describe them as immutable historical brand rules.
 
+## Customer-centered refinement — 2026-11-14
+
+The owner asked to carry the lessons from gsnv-paint into this skill. Their feedback
+establishes the distinction between XP-inspired software and an OS simulation:
+remove fake Start and home bars, OS taskbars, and window exit controls; keep useful
+app conventions, and refine the chosen style instead of replacing it with a generic
+modern theme. It also motivates discoverable project/export choices, common-task
+workspace order, and recognizable licensed pixel icons.
+
+The implementation exposed additional usability failures: a blur-triggered commit
+could replace the pressed Save button and drop its click; hover followed by click
+could close a submenu; direct submenu export could omit a pending field edit.
+These inform the stable-control and complete-workflow guidance in
+[application usability](application-usability.md). The
+[review cases](usability-review-cases.md) turn those lessons into reusable checks.
+
+Inspectable records are pinned to gsnv-paint commit
+[`1003aa7`](https://github.com/goosnav/gsnv-paint/commit/1003aa7496408f33feba8002b40f683f506d614d):
+
+- [Save/export contract and verification](https://github.com/goosnav/gsnv-paint/blob/1003aa7496408f33feba8002b40f683f506d614d/dev/SAVE-EXPORT-UX.md).
+- [Command activation across field commits](https://github.com/goosnav/gsnv-paint/blob/1003aa7496408f33feba8002b40f683f506d614d/dev/CHROME-COMMIT-ACTIVATION.md).
+- [Approved XP direction](https://github.com/goosnav/gsnv-paint/blob/1003aa7496408f33feba8002b40f683f506d614d/dev/DESIGN-XP.md).
+- [Pixelarticons source and license provenance](https://github.com/goosnav/gsnv-paint/blob/1003aa7496408f33feba8002b40f683f506d614d/vendor/pixelarticons/provenance.json).
+
+These are source evidence, not a dependency on that repository. The skill remains
+self-contained. This update does not copy its code/assets, mandate its nine
+workspaces or exact type/icon sizes, introduce its whole feature backlog, or claim
+that every original product requirement was completed. Existing catalog assets
+remain catalog examples; editor-specific guidance is read only for relevant work.
+
 ## Inspectable provenance
 
 Source review date: 2026-10-23. These pointers document the foundation; they are not
@@ -75,3 +105,9 @@ private business records, credentials, or unrelated context into a skill package
   — source blob `9ae1015146c8a34d2643a2f3d638a0661fd9be60`.
 - [W3C text contrast guidance](https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum.html).
 - [W3C tabs interaction pattern](https://www.w3.org/WAI/ARIA/apg/patterns/tabs/).
+- [W3C menu/menubar interaction pattern](https://www.w3.org/WAI/ARIA/apg/patterns/menubar/)
+  — checked 2026-11-14 for application-menu keyboard and focus behavior.
+- [W3C target-size minimum guidance](https://www.w3.org/WAI/WCAG22/Understanding/target-size-minimum.html)
+  — checked 2026-11-14; distinguishes the 24×24 CSS-pixel minimum and its exceptions
+  from the larger 44×44 enhanced target. The catalog's 44px default is not a rule
+  requiring every desktop toolbar to have the same density.

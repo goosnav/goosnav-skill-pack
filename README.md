@@ -15,7 +15,7 @@ Reusable Agent Skills for software engineers and founder-operators who need work
 | `nasa-v-model` | An idea must become a complete, traceable specification suite (ConOps → requirements → architecture → detailed design → V&V, with a traceability matrix) before anyone writes code. |
 | `aesthetic-web-design` | A web page or app must look genuinely good and intentional — not generic AI/template "slop." Owns art direction, type, color, spacing, and polish. |
 | `goosnav-web-design` | A Goosnav Labs site, tool, or workbench needs the core editorial/technical style: strong type, paper and ink, crisp rules, and purposeful primary-color accents. |
-| `goosnav-early-web-design` | A Goosnav interface should echo early web catalogs or Windows XP controls, with refined proportions, meaningful color, and modern interaction quality. |
+| `goosnav-early-web-design` | A Goosnav interface should echo early-web catalogs or XP-inspired tools, with customer-centered workflows, clear Save/export choices, recognizable icons, and modern interaction quality. |
 | `minimal-html-web-design` | A page should be built from plain, semantic HTML with little or no CSS — highly functional, fast, accessible, and still sensibly organized. |
 | `evangelion-ui` | An interface should be art-directed in the classic Neon Genesis Evangelion instrument language — NERV/MAGI panels, analog CRT rendering, functional information design. |
 
@@ -46,6 +46,13 @@ Choose one primary design skill for a screen. Keep its typography, geometry, and
 | **Evangelion instruments** | Condensed instrument type, precise framing, semantic luminous color, optional CRT texture, and real product state. Select explicitly for this direction. | `Use $evangelion-ui to style this JSON workbench with subtle analog effects.` | [JSON inspector](evangelion-ui/assets/inspector.html) and [screen recipes](evangelion-ui/assets/templates/index.html) |
 
 The two Goosnav skills are independently installable. Their source notes distinguish current Labs/3D Comic Engine implementation, documented brand rules, and the owner's October 23, 2026 extension for controlled primary-color accents and refined early-web chrome. Comics artwork, lettering, and assigned product colors keep their own rules. Evangelion remains an optional direction rather than the default Goosnav identity.
+
+The early-web skill also carries the November 14, 2026 lessons from gsnv-paint:
+useful application chrome without a fake operating system, task-driven workspace
+order, discoverable project/export choices, coherent licensed icons, and stable
+editing and saving interactions. Its [application usability reference](goosnav-early-web-design/references/application-usability.md)
+and [behavior review cases](goosnav-early-web-design/references/usability-review-cases.md)
+cover editors; the catalog specimen keeps its browsing focus.
 
 To inspect the specimens, open their HTML files from your local checkout in a browser. They include their local CSS/JavaScript resources and need no build step. GitHub's file view displays the source. Install from the source folders to get the current skill, references, and assets.
 
