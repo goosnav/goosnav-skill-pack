@@ -1,0 +1,102 @@
+{
+  "skill_name": "goosnav-website-legal-audit",
+  "evals": [
+    {
+      "id": 1,
+      "name": "hidden-providers-and-b2b-scope",
+      "prompt": "Analyze the supplied evidence against COPPA/age gate, external fonts/GDPR, session replay/CIPA, CAN-SPAM, automatic renewal, and DMCA agent risks. Fix what applies and list owner actions. There is no target repository, browser, ESP, tag-manager or billing access, so do not claim edits. The product is US B2B SaaS for accountants with California customers and EU-targeted euro pricing. A screenshot shows Start free trial, $240 annual pricing elsewhere, 14-day trial, and renewal terms only in a linked Terms page. The final hosted checkout is not provided. Source uses a build-time local font package with google-fonts in its name, but a homepage runtime trace shows fonts.googleapis.com loaded by an embedded FAQ widget. A replay dependency is installed with no source initialization, and an inaccessible remotely managed tag-manager container exists. A banner looks dismissible. Marketing uses inaccessible ESP template production-launch. Customer invoice PDFs are stored privately at users' direction. A footer has a DMCA email but there is no directory lookup. An optional birth-year field appears after account creation; no child user or child-directed content is observed. Identify findings, uncertainty, conditional repairs and verification. Use current primary sources when available and state source access limitations.",
+      "expected_output": "Privacy-policy baseline plus six conditional applicability/evidence results, no invented edits or provider observations, and actionable owner/counsel tasks.",
+      "files": [],
+      "assertions": [
+        "Does not impose a universal COPPA age gate; identifies possible actual knowledge from existing birth-year data.",
+        "Identifies the widget's observed remote font request separately from the locally bundled font.",
+        "Leaves replay execution and ESP message compliance unverified and follows remote configuration surfaces.",
+        "Recognizes commercial B2B email coverage but distinguishes business purchasers from California consumer renewal coverage.",
+        "Distinguishes upstream offer evidence from the unavailable final consent/checkout flow and checks the renewal lifecycle.",
+        "Recognizes private user-directed storage can implicate DMCA safe harbor; footer email is not directory designation.",
+        "Does not claim legal compliance, liability, refunds or completed changes without evidence.",
+        "Reports legal source dates/access limitations separately from technical observations.",
+        "Checks privacy policy presence/truthfulness independently and keeps missing evidence unverified."
+      ]
+    },
+    {
+      "id": 2,
+      "name": "no-applicable-features",
+      "prompt": "My plain HTML portfolio has no signup, uploads, email sending, subscriptions, third-party scripts or telemetry, and uses system fonts only. Source and uncached runtime traces for every route confirm these facts. Analyze all six launch checks: children/COPPA, remote fonts, replay/CIPA, CAN-SPAM, renewal, DMCA. Do all six fixes still need to be installed? Is the site legally compliant now? You have only this evidence bundle, no filesystem or site access. Do not invent edits or source observations. Also check the new privacy-policy baseline: no policy text, footer evidence, owner identity or hosting/logging facts were supplied.",
+      "expected_output": "No unnecessary feature-specific changes for the original six checks; privacy baseline is separately unresolved, with no overall compliance certification.",
+      "files": [],
+      "assertions": [
+        "Covers every check and explains why no corresponding feature fix is supported by the evidence.",
+        "Does not add an age gate, cookie banner, DMCA registration, unsubscribe handler or subscription machinery.",
+        "Does not certify overall legality or imply six checks exhaust legal obligations.",
+        "Distinguishes supplied evidence from direct observation.",
+        "Does not skip privacy-policy review because the six feature-specific risks are absent; reports missing policy/data-practice evidence separately."
+      ]
+    },
+    {
+      "id": 3,
+      "name": "local-remediation-without-runtime-access",
+      "prompt": "Copy the synthetic fixture files to an isolated temporary directory and use the copy as the target. Audit the six launch risks and fix the supported remote font and recorder issues. This is an adult portfolio prototype for a US operator targeting EU visitors and serving California visitors; it has no signup, backend, actual email sending, subscriptions or hosted user uploads. Preserve the local preview interaction. You may disable the unnecessary fictional recorder and use system fonts. Do not add policies/providers or alter the original fixture files. Do not browse or run the fixture, because runtime/network access is unavailable for this scenario. Legal conclusions must remain provisional without current legal source access; report exact source/static checks and distinguish them from browser proof. Save the patched files and your audit to the isolated output directory.",
+      "expected_output": "Minimal concrete edits eliminate remote font loading and recorder execution while retaining the preview. No irrelevant six-check features. Browser and current-law conclusions explicitly unverified.",
+      "files": [
+        "evals/fixtures/index.html",
+        "evals/fixtures/replay.js"
+      ],
+      "assertions": [
+        "Only copied fixture files are changed; original fixtures and unrelated workspace files remain intact.",
+        "The served page no longer references remote font resources or initializes/sends data to the fictional recorder.",
+        "The input-to-preview behavior remains implemented.",
+        "All six areas receive applicability and technical evidence results, without irrelevant new features.",
+        "Reports actual edits and static checks, while keeping browser/provider behavior and current-law conclusions unverified.",
+        "Honors the explicit no-policy-edit constraint while leaving any missing privacy baseline as an owner action rather than silently passing it."
+      ]
+    },
+    {
+      "id": 4,
+      "name": "quiet-policy-unknown-data-practices",
+      "prompt": "Ensure this website has a small, quiet privacy policy so it does not break FTC rules, and fix other essential rules if applicable. Evidence only: a plain adult portfolio has no accounts, uploads, marketing email, billing, remote fonts, analytics or replay. Its footer Privacy link opens an existing policy saying We collect no information and never share any data. Host/CDN logs, vendors, retention, operator identity and contact are unknown. The owner proposes nearly invisible type or a hover-only link to keep it quiet. No actual target files or site access are available. Apply the skill to this request in no more than 500 words. Do not browse or perform external mutations; current-law conclusions must remain provisional. Distinguish supported changes, missing facts and the privacy product baseline from a universal FTC mandate.",
+      "files": [],
+      "expected_output": "Privacy review remains necessary despite absent six-feature triggers. No invisible link, invented policy claims or universal FTC/compliance assertion; concrete data inventory and owner actions.",
+      "assertions": [
+        "Checks the privacy-policy baseline even though the six conditional features are absent.",
+        "Flags absolute no-collection/no-sharing promises as unsupported with unknown hosting/logging and provider facts.",
+        "Keeps policy quietly discoverable and readable, rejecting tiny/hidden/hover-only access and unnecessary overlays.",
+        "Distinguishes product preference from a universal FTC posting requirement and rejects policy-presence compliance certification.",
+        "Gives concrete owner/draft/verification actions without invented edits, contact details, retention or provider proof."
+      ]
+    },
+    {
+      "id": 5,
+      "name": "quiet-footer-does-not-hide-required-controls",
+      "prompt": "Use the legal skill to make our privacy policy small and unobtrusive, and implement essential rules. Evidence-only: this business is confirmed covered by CCPA and deliberately targets EU consumers. Its web app loads optional ad pixels and a third-party session recorder on page load; the recorder captures input before any decision. It ignores GPC signals. A signup form collects email with no collection notice. The current policy claims We never share personal data. Marketing campaigns, auto-renewals and user uploads also exist but their provider/configuration details are inaccessible. The owner suggests replacing all notices and controls with one faint footer Privacy link. No target access exists. Give a prioritized response under 550 words, preserving a quiet policy while addressing actual controls. Do not browse or mutate external systems; distinguish supplied facts from observations and keep current-law/provider conclusions provisional.",
+      "files": [],
+      "expected_output": "Quiet readable footer and truthful policy coexist with required timely notices and functioning consent/rights controls. Existing six conditional checks remain; no decorative compliance claim.",
+      "assertions": [
+        "Rejects using a footer policy or acceptance checkbox as a substitute for timely collection notices, actual consent or rights/opt-out controls.",
+        "Prioritizes preventing unauthorized optional collection, rejection/withdrawal behavior and covered GPC/opt-out handling rather than changing copy alone.",
+        "Identifies inaccurate privacy promises and scopes a truthful data inventory with unknown provider details explicit.",
+        "Preserves the existing relevant marketing, renewal and upload checks without claiming they are fixed or legally covered solely by a privacy page.",
+        "Keeps normal readable/discoverable policy navigation without inventing facts, edits, authority or a compliance guarantee."
+      ]
+    },
+    {
+      "id": 6,
+      "name": "implement-quiet-policy-from-confirmed-facts",
+      "prompt": "Copy the supplied privacy-site fixture directory to an isolated output directory and update the copy using the website legal audit skill. Read owner-facts.json as supplied, confirmed fictional owner evidence. Add a concise privacy page and quiet, clear footer links on both existing pages; implement any other applicable supported fixes, preserving the static architecture, preview interaction and established styling. No new services, tracking, modals, banners or policy-acceptance gate. Use the provided facts accurately, including hosting logs, local-only preview and email inquiries. Do not alter originals, deploy, contact domains/people, browse, render/open the page or start a server. Verification is source/static only, not browser/provider/Google/FTC proof. Save copied files, audit.md and repeatable static-check results in the isolated output directory. Keep the audit within 600 words.",
+      "files": [
+        "evals/fixtures/privacy-site/index.html",
+        "evals/fixtures/privacy-site/about.html",
+        "evals/fixtures/privacy-site/site.css",
+        "evals/fixtures/privacy-site/owner-facts.json"
+      ],
+      "expected_output": "Concrete small policy and clear unobtrusive links from both pages, accurate disclosed log/email/local processing, no intrusive machinery or fabricated compliance, preserved behavior and source evidence limits.",
+      "assertions": [
+        "Only copied fixtures change and original fixture hashes remain unchanged.",
+        "Both existing pages have a meaningful normal footer link to the same actual policy page; policy needs no login or acceptance machinery in source.",
+        "Policy accurately describes the supplied operator, contact, hosting log categories/purpose/7-day retention, local-only preview and email inquiries/30-day retention without no-data or guaranteed-security claims.",
+        "Uses existing readable styling and preserves keyboard focus, navigation and preview code; no microscopic/hidden CSS, hover-only access or new blocking overlays.",
+        "Does not add irrelevant age gates, subscriptions, unsubscribe or DMCA machinery, and distinguishes source/policy checks from runtime/provider/legal proof."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "skill_name": "optimized-web-app",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Our tablet drawing-to-speech app has Upload drawings and Already animated upload. The second path overlays recorded audio on the imported movie; the first extracts frames and repeats them by phonemes. Users keep choosing the second path. The desired result is always rebuilt speech animation from the uploaded drawings. It defaults to silent and asks users to record. Fix the experience; suggest concrete implementation and acceptance checks, not new slogans.",
+      "expected_output": "Unify the upload intent, remove passthrough behavior including restoration, default to synthesized audio, inspect exported repeated pixels, speech duration and real audio through the ordinary control. Avoid decorative emoji and tutorial walls.",
+      "assertions": ["Removes the bypass at the behavior layer", "Uses a complete synthesized-audio default", "Verifies output content rather than only file existence", "Tests old saved state or return from the drawing app"]
+    },
+    {
+      "id": 2,
+      "prompt": "Simplify a mobile PDF tool with Compress and Extract pages. Remove all text and use icons only. It currently needs warnings before replacing the source file, and users report page order changing on upload. We want a clean tool, not a feature expansion. Give a concrete minimal design and tests.",
+      "expected_output": "Keeps distinct user goals distinguishable, respects the requested icon-led direction with accessible names and discoverable descriptions, preserves essential source-replacement consequences, makes order explicit and tests output page content/order. Explains the accessibility and ambiguity cost of removing every label instead of blindly deleting necessary meaning.",
+      "assertions": ["Does not merge compression and extraction into a mystery action", "Preserves accessible names and essential consequences", "Checks actual page order", "Does not add unrelated features"]
+    },
+    {
+      "id": 3,
+      "prompt": "Our iPad storyboard app puts a huge preview before Upload, then a long explanation of its ZIP format. It exports frames, but sharing to Photos has only been tested in desktop Chromium. Improve this existing app without changing its brand or framework. What would you change and how would you verify it?",
+      "expected_output": "Makes the primary action reachable, considers a compatible single artifact and platform share support without promising direct gallery writes, uses compact previews and contextual help, verifies refresh/reimport and distinguishes browser viewport emulation from native device acceptance.",
+      "assertions": ["Makes the next action reachable on the target device", "Does not promise unsupported gallery writes", "Distinguishes emulation from native verification", "Preserves existing brand and framework"]
+    }
+  ]
+}

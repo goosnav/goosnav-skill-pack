@@ -1,0 +1,6 @@
+interface:
+  display_name: "Website Legal Risk Audit"
+  short_description: "Check quiet privacy notices and applicable website legal risks"
+  default_prompt: "Use $goosnav-website-legal-audit to check my website's concise, accessible privacy policy and actual practices, fix applicable legal-risk controls, and report verified results and owner or counsel actions."
+policy:
+  allow_implicit_invocation: true

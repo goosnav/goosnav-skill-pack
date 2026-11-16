@@ -3,3 +3,5 @@ Copyright (c) 2026 Goosnav LLC. All rights reserved.
 Permission is granted to the lawful recipient to use and modify this skill package for internal development and for projects owned or authorized by that recipient. No permission is granted to sell, sublicense, republish, or distribute the skill package as a standalone product or competing development protocol without prior written permission from Goosnav LLC.
 
 Software specified or created by following this skill requires its own explicit license.
+
+Third-party exception: references/anti-slop-cleanup.md and references/cleanup-review.md are modified adaptations of Unslop by Damir Sokolovsky, distributed under Creative Commons Attribution 4.0 International. They and licenses/unslop-CC-BY-4.0.txt are excluded from the restrictions above. See references/source-notes.md for attribution, source, modification notice and license links.

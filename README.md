@@ -9,8 +9,12 @@ Reusable Agent Skills for software engineers and founder-operators who need work
 | `goosnav-software-productization` | A working local product needs gated cross-platform distribution, later SaaS/mobile expansion, or the existing M1a launcher protocol. |
 | `goosnav-mvp-delivery` | An idea must become a complete, launchable vertical slice with a shared core, GUI/CLI, fixtures, verifier, and proof. |
 | `goosnav-codebase-upgrade` | A partially working MVP needs adversarial health audits, specialist repairs, end-user/browser proof, security hardening, honest docs, and GitHub readiness. |
+| `goosnav-website-legal-audit` | A website needs a concise, accessible privacy policy, truthful privacy disclosures, applicable notice/consent/data controls, and evidence-based checks for COPPA, fonts, replay, marketing, renewals and DMCA. |
+| `goosnav-modular-coding-method` | Code must be built one contracted, testbenched black-box module at a time, with human sign-off between bricks and a growing assembly proven at every rung. |
 | `nasa-v-model` | An idea must become a complete, traceable specification suite (ConOps → requirements → architecture → detailed design → V&V, with a traceability matrix) before anyone writes code. |
-| `aesthetic-web-design` | A web page or app must look genuinely good and intentional — not generic AI/template "slop." Owns art direction, type, color, spacing, and polish. |
+| `optimized-web-app` | A task-focused web app needs fewer steps, intuitive controls, restrained copy, device-appropriate handoffs, and proof that its default workflow produces the right result. |
+| `aesthetic-web-design` | Design a distinctive new interface or remove visual AI slop from an existing page with an approval-gated styling pass, matched desktop/mobile evidence, and independent visual/diff reviews. |
+| `goosnav-comics-branding` | Design or copy must follow the Goosnav Comics brand standard (GC-BRD-001 Rev B) — web pages, shop, social, ads, email, packaging copy. Ships the brand bible and quick-reference PDFs. |
 | `minimal-html-web-design` | A page should be built from plain, semantic HTML with little or no CSS — highly functional, fast, accessible, and still sensibly organized. |
 | `humanize-english-asd-ste100` | All prose the agent writes (comments, markdown, docs, commits, stories) must follow ASD-STE100 Simplified Technical English (Issue 7, 2017). Ships the spec PDF and a manual-download zip. |
 
@@ -26,7 +30,7 @@ Reusable Agent Skills for software engineers and founder-operators who need work
 | `goosnav-web-to-client` | An authorized browser workflow should become a faster direct client/CLI using sanitized HAR evidence, weakest-hypothesis protocol discovery, fixture replay, and explicit mutation gates. |
 | `goosnav-codebase-architecture-flow` | A developer needs an evidence-backed visual map of modules, dependencies, and process flows with interactive HTML, GitHub SVG, and local PDF output. |
 
-Use the narrowest skill that owns the immediate outcome. Combine skills through their handoff artifacts: for example, MVP Delivery can hand a candidate to Parent Verification, Local-First Workbench can hand a product to Software Productization, and Revenue Validation can consume the proof artifact from either.
+Use the narrowest skill that owns the immediate outcome. Combine skills through their handoff artifacts: for example, MVP Delivery can hand a candidate to Parent Verification, Local-First Workbench can hand a product to Software Productization, and Revenue Validation can consume the proof artifact from either. Modular Coding Method consumes a `nasa-v-model` architecture as its module map and hands finished subsystems to Codebase Upgrade or Software Productization.
 
 ## Layout
 
@@ -39,11 +43,16 @@ goosnav-skill-pack/
 ├── install-all.command   # macOS: double-click to install all
 ├── install-all.ps1
 ├── validate-pack.py
+├── .gitignore
 ├── goosnav-software-productization/
 ├── goosnav-mvp-delivery/
 ├── goosnav-codebase-upgrade/
+├── goosnav-website-legal-audit/
+├── goosnav-modular-coding-method/
 ├── nasa-v-model/
+├── optimized-web-app/
 ├── aesthetic-web-design/
+├── goosnav-comics-branding/
 ├── minimal-html-web-design/
 ├── humanize-english-asd-ste100/
 └── extra-skills/
@@ -73,11 +82,12 @@ PowerShell equivalents (Windows) — `-Scope User` is the default, so bare invoc
 .\install-all.ps1 -Scope Repo -RepoPath C:\path\to\repository
 ```
 
-To install one primary or supplemental skill, run the corresponding script from that skill directory with the same mode. For example, `./extra-skills/goosnav-parent-verification/install.sh --user`. Installation copies only that skill into `.agents/skills/<skill-name>`, replaces an older canonical copy, and removes only same-name legacy copies from `.codex/skills` and `.claude/skills`. Installers refuse missing repository roots, filesystem roots, and destinations nested inside their own source skill.
+To install one primary or supplemental skill, run the corresponding script from that skill directory with the same mode. For example, `./extra-skills/goosnav-parent-verification/install.sh --user`. On macOS every skill directory also carries its own **`install.command`**, so double-clicking that file in Finder installs just that skill for the current user; it reports the failure and waits rather than closing the window if anything goes wrong. Installation copies only that skill into `.agents/skills/<skill-name>`, replaces an older canonical copy, and removes only same-name legacy copies from `.codex/skills` and `.claude/skills`. Installers refuse missing repository roots, filesystem roots, and destinations nested inside their own source skill.
 
 ## Safety and data rules
 
 - Installation is local source-to-destination copying. No installer downloads code or contacts a network service.
+- Installers strip `.DS_Store` from the staged copy, so Finder metadata never reaches an installed skill. Source folders are left untouched.
 - Never place credentials, customer data, personal outreach data, production exports, or user workspaces in this pack.
 - Treat fixture/sample modes as visibly fictional and deterministic. Never pass their output off as observed customer or market evidence.
 - Use owner gates before sending outreach, spending money, publishing, deleting data, or performing irreversible external actions.
@@ -96,3 +106,7 @@ git diff --check
 ```
 
 PowerShell parser checks run automatically from `validate-pack.py` when `pwsh` is available.
+
+## Cloudflare security audit
+
+`security-audit/` vendors the [Cloudflare security audit skill](https://github.com/cloudflare/security-audit-skill), with the upstream revision recorded in `UPSTREAM.json` and its MIT license retained. Install it with `bash security-audit/install.sh`, or use the pack installers. The upstream workflow requires independent agents and isolated local validation; it does not probe production services.

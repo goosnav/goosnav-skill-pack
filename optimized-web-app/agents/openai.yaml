@@ -1,0 +1,4 @@
+interface:
+  display_name: "Optimized Web App"
+  short_description: "Simplify workflows and verify real user outcomes"
+  default_prompt: "Use $optimized-web-app to remove friction and unnecessary UI, then verify the default workflow produces the intended result."
