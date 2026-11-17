@@ -1,0 +1,4 @@
+interface:
+  display_name: "Goosnav Intake Review"
+  short_description: "Review technical intake against an approved register"
+  default_prompt: "Use $goosnav-intake-review to check this request CSV against my approved reference register and produce a source-linked human-review report."

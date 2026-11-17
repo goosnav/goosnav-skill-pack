@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "register_id": "SYNTHETIC-REGISTER-01",
+  "business_label": "Fictional general-purpose workshop",
+  "allowed_actions": ["review"],
+  "parts": {
+    "BRACKET-101": {
+      "current_revision": "C",
+      "specification": "AL-6061-T6"
+    },
+    "SPACER-202": {
+      "current_revision": "B",
+      "specification": "SS-304"
+    },
+    "BUSHING-303": {
+      "current_revision": "A",
+      "specification": "POM"
+    }
+  }
+}

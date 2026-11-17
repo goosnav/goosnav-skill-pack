@@ -27,6 +27,7 @@ Reusable Agent Skills for software engineers and founder-operators who need work
 | `goosnav-parent-verification` | Delegated agent work must be reconciled against the actual diff, rerun, browser-smoked, classified, and cleaned. |
 | `goosnav-local-first-workbench` | A polished browser workbench should run locally, preserve deterministic state, edit workflows, and export portable artifacts. |
 | `goosnav-revenue-validation` | Useful software needs a concrete offer and a truthful outreach/signal ledger without invented traction. |
+| `goosnav-intake-review` | A structured technical-request CSV needs a local, source-referenced review against an approved register, with a reproducible synthetic example. |
 | `goosnav-agentic-orchestration` | Claude, Codex, or local models need bounded assignments, evaluator contracts, recovery handoffs, and an anti-repeat loop. |
 | `goosnav-research-simulation` | A research, agent, society, or simulation product needs a deterministic constrained core, replay artifacts, and explicit fictional/safety boundaries. |
 
@@ -41,6 +42,23 @@ later commercialization requires an explicit new request. It includes local/host
 release contracts, an asset parity/size auditor, and behavior review cases.
 
 Use `goosnav-video-to-skill` to turn a tutorial into an evidence-backed specification and reusable skill. It works with available video tools and clearly reports missing evidence; it does not bundle or install a video downloader or external-model service.
+
+## Technical-intake starter
+
+The optional [Goosnav Intake Review](extra-skills/goosnav-intake-review/SKILL.md)
+starter turns a request CSV and an owner-supplied part/revision/specification
+register into an offline HTML/JSON review report. Its
+[synthetic example and proposed adaptation](extra-skills/goosnav-intake-review/references/pilot.md)
+include exact expected results and a reproducible verifier. It does not approve
+orders, interpret engineering drawings, or connect to business systems.
+
+```bash
+python3 extra-skills/goosnav-intake-review/scripts/verify_demo.py
+```
+
+This starter is individually installable and is not added to the default primary
+installation. Its [MIT license](extra-skills/goosnav-intake-review/LICENSE.txt)
+covers only its own directory; all other skill licenses remain unchanged.
 
 ## Choose a visual direction
 
