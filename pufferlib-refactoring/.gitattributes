@@ -1,0 +1,5 @@
+# Preserve upstream hashes and shell entry points across Git checkout settings.
+references/upstream-SKILL_ISSUES.md text eol=lf
+LICENSE.txt text eol=lf
+*.sh text eol=lf
+*.command text eol=lf

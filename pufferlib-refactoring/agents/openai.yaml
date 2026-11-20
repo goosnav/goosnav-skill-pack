@@ -1,0 +1,4 @@
+interface:
+  display_name: "PufferLib Refactoring"
+  short_description: "Shorten code while preserving behavior and speed"
+  default_prompt: "Use $pufferlib-refactoring to simplify this code while preserving behavior, performance, and determinism."

@@ -10,6 +10,7 @@ Reusable Agent Skills for software engineers and founder-operators who need work
 | `goosnav-software-productization-2-0` | A browser-first tool should ship as an open local application and hosted website from one repo/build, with convenient launchers, static hosting, and verified customer workflows. Accounts/payments are a later opt-in development path. |
 | `goosnav-mvp-delivery` | An idea must become a complete, launchable vertical slice with a shared core, GUI/CLI, fixtures, verifier, and proof. |
 | `goosnav-codebase-upgrade` | A partially working MVP needs adversarial health audits, specialist repairs, end-user/browser proof, security hardening, honest docs, and GitHub readiness. |
+| `pufferlib-refactoring` | Existing code needs PufferLib's five-pass simplification and C/CUDA style while preserving behavior, performance, and determinism. |
 | `goosnav-modular-coding-method` | Code must be built one contracted, testbenched black-box module at a time, with human sign-off between bricks and a growing assembly proven at every rung. |
 | `goosnav-video-to-skill` | A video tutorial should become a reusable skill through timestamped evidence, independent reads, conflict resolution, and behavior tests. |
 | `heartbeat-scratchpad-loop` | A monitor, recurring check-in, or long-running task should wake in a thread, advance one focused step, rewrite compact working memory, and stop at an explicit condition. |
@@ -35,6 +36,8 @@ Reusable Agent Skills for software engineers and founder-operators who need work
 Use `$content-principles` to script or critique a short-form video, hook, or post without turning the result into a standard viral-content template. For claims about customer demand or offer validation, pair it with `$goosnav-revenue-validation`; that skill owns evidence and approvals. See the [source attribution](content-principles/references/source-and-scope.md).
 
 Use the narrowest skill that owns the immediate outcome. Combine skills through their handoff artifacts: for example, MVP Delivery can hand a candidate to Parent Verification, Local-First Workbench can hand a product to Software Productization, and Revenue Validation can consume the proof artifact from either. Modular Coding Method consumes a `nasa-v-model` architecture as its module map and hands finished subsystems to Codebase Upgrade or Software Productization.
+
+Use `$pufferlib-refactoring` for a focused source-simplification pass within the existing architecture. It retains the ordered method and C/CUDA preferences from PufferAI's `SKILL_ISSUES.md`, with an unchanged upstream copy and MIT notice. See the [source and adaptation scope](pufferlib-refactoring/references/source-and-scope.md).
 
 Choose **Software Productization 2.0** for a shared browser app delivered locally
 and on the web in its first release. Its installable name uses `2-0` to follow
@@ -104,6 +107,7 @@ goosnav-skill-pack/
 ├── goosnav-software-productization-2-0/
 ├── goosnav-mvp-delivery/
 ├── goosnav-codebase-upgrade/
+├── pufferlib-refactoring/
 ├── goosnav-modular-coding-method/
 ├── goosnav-video-to-skill/
 ├── heartbeat-scratchpad-loop/
