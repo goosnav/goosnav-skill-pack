@@ -13,6 +13,7 @@ Reusable Agent Skills for software engineers and founder-operators who need work
 | `goosnav-modular-coding-method` | Code must be built one contracted, testbenched black-box module at a time, with human sign-off between bricks and a growing assembly proven at every rung. |
 | `goosnav-video-to-skill` | A video tutorial should become a reusable skill through timestamped evidence, independent reads, conflict resolution, and behavior tests. |
 | `heartbeat-scratchpad-loop` | A monitor, recurring check-in, or long-running task should wake in a thread, advance one focused step, rewrite compact working memory, and stop at an explicit condition. |
+| `content-principles` | Reels, TikTok, Shorts, social posts, and brief ads need psychologically compelling writing without recycled hook formulas or invented specifics. |
 | `nasa-v-model` | An idea must become a complete, traceable specification suite (ConOps → requirements → architecture → detailed design → V&V, with a traceability matrix) before anyone writes code. |
 | `aesthetic-web-design` | A web page or app must look genuinely good and intentional — not generic AI/template "slop." Owns art direction, type, color, spacing, and polish. |
 | `goosnav-web-design` | A Goosnav Labs site, tool, or workbench needs the core editorial/technical style: strong type, paper and ink, crisp rules, and purposeful primary-color accents. |
@@ -30,6 +31,8 @@ Reusable Agent Skills for software engineers and founder-operators who need work
 | `goosnav-intake-review` | A structured technical-request CSV needs a local, source-referenced review against an approved register, with a reproducible synthetic example. |
 | `goosnav-agentic-orchestration` | Claude, Codex, or local models need bounded assignments, evaluator contracts, recovery handoffs, and an anti-repeat loop. |
 | `goosnav-research-simulation` | A research, agent, society, or simulation product needs a deterministic constrained core, replay artifacts, and explicit fictional/safety boundaries. |
+
+Use `$content-principles` to script or critique a short-form video, hook, or post without turning the result into a standard viral-content template. For claims about customer demand or offer validation, pair it with `$goosnav-revenue-validation`; that skill owns evidence and approvals. See the [source attribution](content-principles/references/source-and-scope.md).
 
 Use the narrowest skill that owns the immediate outcome. Combine skills through their handoff artifacts: for example, MVP Delivery can hand a candidate to Parent Verification, Local-First Workbench can hand a product to Software Productization, and Revenue Validation can consume the proof artifact from either. Modular Coding Method consumes a `nasa-v-model` architecture as its module map and hands finished subsystems to Codebase Upgrade or Software Productization.
 
@@ -104,6 +107,7 @@ goosnav-skill-pack/
 ├── goosnav-modular-coding-method/
 ├── goosnav-video-to-skill/
 ├── heartbeat-scratchpad-loop/
+├── content-principles/
 ├── nasa-v-model/
 ├── aesthetic-web-design/
 ├── goosnav-web-design/

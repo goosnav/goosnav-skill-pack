@@ -1,0 +1,4 @@
+interface:
+  display_name: "Content Principles"
+  short_description: "Write short-form content without generic templates"
+  default_prompt: "Use $content-principles to plan, write, or critique this short-form script using specific viewer psychology, honest evidence, and the creator's voice."
