@@ -1,0 +1,4 @@
+interface:
+  display_name: "Slow Turn Retro"
+  short_description: "Measure and fix recurring coding-agent delays"
+  default_prompt: "Use $goosnav-slow-turn-retro to diagnose recurring agent delays or set up a verified slow-turn hook for my installed coding tools."

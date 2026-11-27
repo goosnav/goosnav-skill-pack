@@ -31,9 +31,12 @@ Reusable Agent Skills for software engineers and founder-operators who need work
 | `goosnav-revenue-validation` | Useful software needs a concrete offer and a truthful outreach/signal ledger without invented traction. |
 | `goosnav-intake-review` | A structured technical-request CSV needs a local, source-referenced review against an approved register, with a reproducible synthetic example. |
 | `goosnav-agentic-orchestration` | Claude, Codex, or local models need bounded assignments, evaluator contracts, recovery handoffs, and an anti-repeat loop. |
+| `goosnav-slow-turn-retro` | Coding-agent turns need measured bottleneck diagnosis or a verified Stop-hook setup with wait accounting, bounded repairs, answer preservation, and local ROI evidence. |
 | `goosnav-research-simulation` | A research, agent, society, or simulation product needs a deterministic constrained core, replay artifacts, and explicit fictional/safety boundaries. |
 
 Use `$content-principles` to script or critique a short-form video, hook, or post without turning the result into a standard viral-content template. For claims about customer demand or offer validation, pair it with `$goosnav-revenue-validation`; that skill owns evidence and approvals. See the [source attribution](content-principles/references/source-and-scope.md).
+
+Use [`goosnav-slow-turn-retro`](extra-skills/goosnav-slow-turn-retro/SKILL.md) to diagnose repeated agent delays or configure supported local Stop hooks. Its installer copies the skill only; hook registration follows a separate requested setup with version-specific evidence. Install it with `bash extra-skills/goosnav-slow-turn-retro/install.sh --user`.
 
 Use the narrowest skill that owns the immediate outcome. Combine skills through their handoff artifacts: for example, MVP Delivery can hand a candidate to Parent Verification, Local-First Workbench can hand a product to Software Productization, and Revenue Validation can consume the proof artifact from either. Modular Coding Method consumes a `nasa-v-model` architecture as its module map and hands finished subsystems to Codebase Upgrade or Software Productization.
 
