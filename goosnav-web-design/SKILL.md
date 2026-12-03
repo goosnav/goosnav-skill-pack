@@ -8,6 +8,10 @@ description: Design and implement core Goosnav Labs websites, software interface
 Build a precise, authored interface: strong type, useful information, visible controls,
 and an economical structure. Let the actual work provide the character.
 
+## Resolve the identity first
+
+“Improve the design” grants latitude to simplify a task within its existing identity. A Goosnav Comics application with Luna chrome, pixel tools and serif posts already has a visual system. For that request, use the `goosnav-early-web-design` skill’s 4snav recipe when installed. Keep the original shell even when only this skill is available. For a Steve Jobs-style reduction of steps and copy, use `goosnav-elegant-interaction` when available. On any skin, an icon needs a recognizable action, and a visible heading needs to identify a destination, object or decision.
+
 ## Start with the task
 
 1. Inspect the current page, routes, components, design tokens, assets, and repo instructions.
@@ -47,7 +51,7 @@ Do not replace deleted filler with shorter filler. Requested editorial content a
 | Frame | Around 1100px; prose around 65–70ch | Expand a real editor/workspace toward 1440px when useful. |
 | Spacing | 8, 16, 28, 48px reference steps | Adjust density by region; retain meaningful grouping. |
 
-Use a few large, tightly composed headings and a clear reading order. Keep navigation visible
+Give a meaningful editorial heading room. A working view can start directly with its tools and content. Keep navigation visible
 and concise. Prefer rows, dividers, lists, and native form groups to a uniform wall of cards.
 Let a technical drawing, actual product, editor, or output preview carry visual interest.
 Honor the existing project's tested font fallback order; do not break Unicode symbols to

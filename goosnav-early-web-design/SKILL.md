@@ -1,6 +1,6 @@
 ---
 name: goosnav-early-web-design
-description: "Design or refine Goosnav websites and software with early-internet character and modern usability: XP-inspired creative workbenches, early media libraries, or search-led catalogs. Use for requested Goosnav retro-web, Y2K, early YouTube/eBay/Amazon-inspired interfaces, including tool layout, Save/export discovery, and recognizable icons. Keep the customer's work ahead of the theme. Select this for an early-web aesthetic, not merely because a task mentions Goosnav."
+description: "Design or refine Goosnav websites and software with early-internet character and modern usability: the Goosnav Comics Windows XP / 4snav look, XP-inspired creative workbenches, early media libraries, or search-led catalogs. Use for requested Goosnav retro-web, Y2K, early YouTube/eBay/Amazon-inspired interfaces, including tool layout, Save/export discovery, and recognizable icons. Keep the customer's work ahead of the theme. Select this for an early-web aesthetic, not merely because a task mentions Goosnav."
 ---
 
 # Goosnav Early Web Design
@@ -24,9 +24,12 @@ is unfinished until a customer can complete the work and obtain the result.
 
 | Family | Use for | Structural cues |
 | --- | --- | --- |
+| Comics XP / 4snav | Community feeds, boards, post composers | Thin Luna title strip, blue task rail, compact tool row, white serif reading surface, pixel action icons |
 | XP workbench | Editors, batch jobs, local tools | One titled work area, grouped task controls, inset fields, restrained bevels, explicit progress and result areas |
 | Early media library | Comics, videos, archives | Content-first player or preview, thumbnail-and-metadata rows, clear browsing and pagination, adjacent related items |
 | Search-led catalog | Software libraries, products, research tools | Persistent search, category rail, count and sort toolbar, compact comparable rows, clear detail and action areas |
+
+For **Windows XP like 4snav**, start with the [4snav Luna recipe and desktop/phone captures](references/4snav-luna.md). Use its dimensions, control roles and responsive transformations in place of the generic catalog defaults below. Retain an established Comics XP identity when the request is simply “improve the design.” For a broader simplification pass, the independently installable `goosnav-elegant-interaction` skill covers the tradeoffs behind removing titles, labels and steps.
 
 Use a second family only for a specific functional need. Do not combine a taskbar,
 fake desktop, auction catalog, video portal, and storefront into one screen.
@@ -154,7 +157,7 @@ the scoped `--gew-*` variables when an existing product palette has priority.
 
 ## Respect the Comics boundary
 
-Apply this as a **Labs/general software variant** requested by the user. Preserve
+For a Comics application, retain its approved software shell and marks. For Labs/general software, use the selected early-web family within that product’s identity. Preserve
 canonical Comics artwork in black and white; do not recolor it to match the chrome.
 Keep assigned artifact colors intact. Treat GOOSCORP as a fictional organization,
 never the company's voice, and do not derive a goose mascot from the Goosnav name.

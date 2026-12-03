@@ -49,6 +49,8 @@ Do not convert an existing backend or paid product merely because this skill is
 invoked. Identify what can actually run in the browser and surface any incompatible
 requirement before claiming that a static build provides feature parity.
 
+For product discovery, identify the moment someone would open this product again and the useful result they can take away on a quiet day. Use [4snav product decisions](references/4snav-product-decisions.md) when a feature list has grown faster than evidence of usefulness, or when integrating a new tool into an established workflow.
+
 Record a small release contract with the target customer, main journey, supported
 platforms/architectures, minimum viewport, data/recovery model, offline promise,
 chosen host, required delivery evidence, and exact build/test/package commands.

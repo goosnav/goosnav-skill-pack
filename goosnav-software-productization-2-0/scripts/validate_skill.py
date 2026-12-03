@@ -24,6 +24,7 @@ required = (
     "SKILL.md",
     "agents/openai.yaml",
     "LICENSE.txt",
+    "references/4snav-product-decisions.md",
     "references/shared-architecture.md",
     "references/local-distribution.md",
     "references/hosting-and-deployment.md",

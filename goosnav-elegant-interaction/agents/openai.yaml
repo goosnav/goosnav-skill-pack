@@ -1,0 +1,4 @@
+interface:
+  display_name: "Goosnav Elegant Interaction"
+  short_description: "Simplify product decisions, controls and visible copy"
+  default_prompt: "Use $goosnav-elegant-interaction to simplify the actual task on this screen and keep its visual identity."

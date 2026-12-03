@@ -1,0 +1,72 @@
+/* Optional 4snav surface styles. Load after a reset and use the classes on
+   the product's own elements. The shell can be a body or a nested section. */
+.luna-app {
+  --luna-ui: "Pixel Tahoma", Tahoma, Verdana, sans-serif;
+  --luna-control: 28px;
+  color: #111;
+  background: #ece9d8;
+  font: 16px/1.35 "Times New Roman", Times, serif;
+}
+.luna-app .luna-titlebar {
+  min-height: 30px;
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  padding-inline: 6px;
+  border-bottom: 1px solid #0831a8;
+  background: linear-gradient(#2c80f7, #0a5ae6 18%, #0a5ae6 72%, #0848d4);
+  color: white;
+  font: bold 0.75rem/1.3 var(--luna-ui);
+}
+.luna-app .luna-window {
+  box-sizing: border-box;
+  display: grid;
+  grid-template-columns: 156px minmax(0, 1fr);
+  width: calc(100% - 12px);
+  max-width: 1320px;
+  margin: 6px auto;
+  border: 1px solid;
+  border-color: #716f64 white white #716f64;
+  background: white;
+}
+.luna-app .luna-rail {
+  padding: 8px;
+  border-right: 1px solid #4a6ec4;
+  background: linear-gradient(#7ba2e7, #6375d6);
+  font: 0.75rem/1.45 var(--luna-ui);
+}
+.luna-app .luna-content { min-width: 0; padding: 16px 18px; overflow-wrap: anywhere; }
+.luna-app .luna-tools { display: flex; align-items: center; flex-wrap: wrap; gap: 4px; }
+.luna-app .luna-trailing { margin-inline-start: auto; }
+.luna-app .luna-button, .luna-app .luna-field {
+  box-sizing: border-box;
+  min-height: var(--luna-control);
+  padding: 4px 8px;
+  font: 0.75rem/1.3 var(--luna-ui);
+}
+.luna-app .luna-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  border: 1px solid #003c74;
+  border-radius: 3px;
+  background: linear-gradient(white, #f3f3ef 45%, #e6e5dc 85%, #d6d0c5);
+  box-shadow: inset 0 -1px #c9c4b5;
+  color: black;
+}
+.luna-app .luna-button:hover:enabled { box-shadow: inset 0 0 0 2px #ffe7a2; }
+.luna-app .luna-button:active:enabled, .luna-app .luna-button[aria-pressed="true"] {
+  background: #d2e2fa;
+  box-shadow: inset 1px 1px 1px #7988a0;
+}
+.luna-app .luna-button:disabled { background: #f5f4ea; border-color: #9b998b; color: #59584f; }
+.luna-app .luna-field { border: 1px solid #7f9db9; border-radius: 0; background: white; color: black; }
+.luna-app :focus-visible { outline: 2px dotted currentColor; outline-offset: 2px; }
+@media (max-width: 520px) {
+  .luna-app { --luna-control: 40px; }
+  .luna-app .luna-window { display: block; width: calc(100% - 8px); margin-block: 4px; }
+  .luna-app .luna-rail { display: flex; align-items: center; gap: 4px; padding: 4px; background: #d6dff7; border: 0; border-bottom: 1px solid #7f9db9; }
+  .luna-app .luna-content { padding: 12px; }
+}

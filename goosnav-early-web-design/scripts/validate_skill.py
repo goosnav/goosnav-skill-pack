@@ -35,6 +35,7 @@ required = (
     "SKILL.md", "agents/openai.yaml", "LICENSE.txt", "install.sh", "install.command", "install.ps1",
     "references/pattern-recipes.md", "references/source-and-scope.md",
     "references/application-usability.md", "references/usability-review-cases.md",
+    "references/4snav-luna.md", "references/4snav-desktop.png", "references/4snav-phone.png",
     "assets/early-web.css", "assets/catalog.html",
 )
 for filename in required:

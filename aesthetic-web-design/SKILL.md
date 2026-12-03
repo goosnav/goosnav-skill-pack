@@ -34,6 +34,8 @@ tinted neutrals, type pairings, and accent counts is a starting heuristic: delib
 white/black, Helvetica/Times, semantic primary colors, or a coherent retro treatment can be
 the correct supplied identity. Preserve that identity and improve its execution.
 
+In a working app, test the layout with the ornamental copy removed before adding a visual signature. Keep headings that identify an object or destination. Give familiar repeated actions a recognizable symbol and an accessible name. Keep a word when the icon leaves the outcome ambiguous. Compare the populated view on a phone before spending its first viewport on chrome. For a dedicated reduction pass, use `goosnav-elegant-interaction` when available.
+
 ## The anti-slop thesis
 
 Most AI-generated (and template-generated) web design fails the same way: it reaches for the safest
