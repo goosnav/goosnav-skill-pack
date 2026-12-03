@@ -1,5 +1,11 @@
 # Goosnav Skill Pack
 
+**Agents start here → [AGENTS.md](AGENTS.md)**
+
+When working in another repository, give the agent this instruction.
+
+> Read https://github.com/goosnav/goosnav-skill-pack/blob/main/AGENTS.md, follow the relevant skills it links to, and apply them to this project.
+
 Reusable Agent Skills for software engineers and founder-operators who need working products, honest evidence, and low-drama operations. Primary skills live at the repository top level and are installed together by default. Secondary, composable protocols live under `extra-skills/` and remain individually installable.
 
 ## Primary skills
