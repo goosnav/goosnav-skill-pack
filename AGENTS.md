@@ -2,6 +2,8 @@
 
 If someone points you at this repository, start here. For a typical web change, open the target app, follow one real task, read [Elegant Interaction](goosnav-elegant-interaction/SKILL.md), and choose the visual direction that belongs to that product. Make the task easier. Verify the result through the same entry point a customer will use.
 
+For the overall coding method or work spanning several skills, use [Goosnav Master](goosnav-master/SKILL.md). It carries this shared philosophy into an independently installable skill, explains how design, implementation, linting and Productization 2.0 fit together, and resolves overlapping methods. Its [complete routing map](goosnav-master/references/skill-map.md) covers every primary and supplemental skill. Select the skills that serve the actual task; a small repair can stay small.
+
 ## Using this pack from another project
 
 1. Identify the target repository. Read its instructions, inspect its current changes and look at the actual interface, assets and working behavior. The user's request sets the scope. Preserve their edits and established product decisions.
@@ -42,6 +44,7 @@ Reject a design that needs a paragraph to explain its ordinary controls. Restore
 | One feature or repair in a working app | Follow its existing conventions. Trace the normal path from input through storage to output. Reuse that path, preserve older data and handle cancellation, retries and failure. A small fix can stay small. |
 | An idea needs its first usable version | [MVP Delivery](goosnav-mvp-delivery/SKILL.md). Finish one useful journey end to end. For a browser editor with local data, add [Local-First Workbench](extra-skills/goosnav-local-first-workbench/SKILL.md). |
 | An inherited app needs a broader repair pass | [Codebase Upgrade](goosnav-codebase-upgrade/SKILL.md). Establish what already works, prioritize failures customers experience and retest the normal entry points. |
+| Diagnose lint failures, fix static findings or establish a quality gate | [Linting](goosnav-linting/SKILL.md). Use the existing toolchain, preserve behavior, distinguish old debt from regressions, and align check-only local and CI commands. Lint does not replace user-path proof. |
 | Ship one browser app locally and online | [Software Productization 2.0](goosnav-software-productization-2-0/SKILL.md). Share the build, make launch obvious, check offline promises and inspect actual output. Use the [original productization skill](goosnav-software-productization/SKILL.md) for the older M1a or gated distribution workflow. |
 | Decide what deserves building next | [Product decisions](goosnav-software-productization-2-0/references/4snav-product-decisions.md). Ask why someone would open it today, what they get even on a quiet day and what brings them back. Use [Revenue Validation](extra-skills/goosnav-revenue-validation/SKILL.md) for commercial evidence. |
 | Formal specification, staged modules or focused refactoring | Select [V-model](nasa-v-model/SKILL.md), [Modular Coding Method](goosnav-modular-coding-method/SKILL.md) or [PufferLib Refactoring](pufferlib-refactoring/SKILL.md) when the assignment calls for that method. |
@@ -54,4 +57,4 @@ Open the result as a customer would. For web work, inspect a populated desktop a
 
 Report the result, where to use it, what you verified and any remaining limitation. Distinguish a local change, a pushed commit and a verified live deployment. When authorized to publish, check the destination.
 
-If the assignment is to maintain **this pack**, keep skills independently usable. Put shared direction here, detailed recipes beside their skill and discovery links in the README. Check relative links, run the [pack and affected skill validators](README.md#validate-the-pack), and try a representative request when changing how agents make decisions.
+If the assignment is to maintain **this pack**, keep skills independently usable. Put shared direction here, keep the master method aligned, place detailed recipes beside their skill and discovery links in the README. Update the master's routing map when adding or removing a skill; the pack validator checks it against the actual inventory. Check relative links, run the [pack and affected skill validators](README.md#validate-the-pack), and try a representative request when changing how agents make decisions.

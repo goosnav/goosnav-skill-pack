@@ -8,10 +8,16 @@ When working in another repository, give the agent this instruction.
 
 Reusable Agent Skills for software engineers and founder-operators who need working products, honest evidence, and low-drama operations. Primary skills live at the repository top level and are installed together by default. Secondary, composable protocols live under `extra-skills/` and remain individually installable.
 
+Use **[Goosnav Master](goosnav-master/SKILL.md)** (`$goosnav-master`) for the overall method: choose the right skills, keep one visual identity, build a useful journey, verify it, and complete the authorized delivery. Its [routing map](goosnav-master/references/skill-map.md) covers the full pack, including how web design, Elegant Interaction, linting, MVP development and Productization 2.0 work together. It loads specialists as needed; installing the master alone does not install the other skills.
+
+Use **[Goosnav Linting](goosnav-linting/SKILL.md)** (`$goosnav-linting`) to diagnose or fix static findings, clean up authorized lint debt, or establish a reliable local/CI gate. It preserves the existing toolchain and separates lint findings, tool failures, formatting, types and runtime evidence.
+
 ## Primary skills
 
 | Skill | Use it when |
 | --- | --- |
+| `goosnav-master` | A project needs the overall Goosnav philosophy, skill selection, coordination and delivery method without applying every workflow to every change. |
+| `goosnav-linting` | Lint or formatting fails, static checks need setup, old lint debt needs a bounded cleanup, or local and CI quality gates disagree. |
 | `goosnav-software-productization` | A working local product needs gated cross-platform distribution, later SaaS/mobile expansion, or the existing M1a launcher protocol. |
 | `goosnav-software-productization-2-0` | A browser-first tool should ship as an open local application and hosted website from one repo/build, with convenient launchers, static hosting, and verified customer workflows. Accounts/payments are a later opt-in development path. |
 | `goosnav-mvp-delivery` | An idea must become a complete, launchable vertical slice with a shared core, GUI/CLI, fixtures, verifier, and proof. |
@@ -115,6 +121,8 @@ goosnav-skill-pack/
 ├── install-all.ps1
 ├── validate-pack.py
 ├── .gitignore
+├── goosnav-master/
+├── goosnav-linting/
 ├── goosnav-software-productization/
 ├── goosnav-software-productization-2-0/
 ├── goosnav-mvp-delivery/
@@ -174,6 +182,7 @@ To install one primary or supplemental skill, run the corresponding script from 
 
 ```bash
 python3 validate-pack.py
+python3 goosnav-master/scripts/test_catalog.py
 for validator in */scripts/validate_skill.py; do python3 "$validator"; done
 for validator in extra-skills/goosnav-*/scripts/validate_skill.py; do python3 "$validator"; done
 find . -mindepth 2 -maxdepth 2 -name install.sh -exec bash -n {} \;
@@ -181,4 +190,4 @@ find extra-skills -mindepth 2 -maxdepth 2 -name install.sh -exec bash -n {} \;
 git diff --check
 ```
 
-PowerShell parser checks run automatically from `validate-pack.py` when `pwsh` is available.
+The pack validator also checks that the master routing map covers every shipped skill at its actual path. The catalog tests exercise additions, removals, moves, duplicate identities and standalone validation. PowerShell parser checks run automatically from `validate-pack.py` when `pwsh` is available.

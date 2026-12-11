@@ -1,0 +1,87 @@
+---
+name: goosnav-master
+description: Apply the Goosnav development method and select the right skills for planning, coding, web design, linting, verification, and delivery. Use when asked to build or improve software with this skill pack, coordinate several of its methods, or explain the overall philosophy. Route by the actual task; do not run every skill or impose a full product process on a small change.
+---
+
+# Goosnav Master — the development method
+
+Build something a person can use, understand, and keep. Start with their task, finish a small useful path, preserve its data and identity, then prove it through the same entry point they will use. Code structure, design, checks, and packaging serve that result.
+
+This skill coordinates the pack. It does not replace the specialist instructions or make every specialist mandatory. Repository instructions and the user's current objective determine scope. Existing authorization remains valid; a skill does not grant new permission to publish, spend, contact people, or change unrelated systems.
+
+## Start with the product in front of you
+
+Read the target repository's instructions, current changes, entry points, manifests, established architecture, tests, and delivery configuration. Preserve user edits. For an interface task, open the current product and follow one real journey when the environment permits; otherwise name the missing evidence. Do not infer the working experience from source alone.
+
+Name the person, starting input, desired output, and observable completion. For a larger task, also record platforms, data/save/recovery promises, constraints, scope, and checks in the project's normal location. A short repair may need only a few sentences. Use [the project contract](references/project-contract.md) when a handoff or release needs a durable record; do not create documents that add no decision value.
+
+State a short route: the current outcome, the owning skill, any necessary design/verification specialists, and the evidence that will close the task. Read those skills before applying them. Load references when their specific decision arises, not the whole pack upfront.
+
+## The philosophy
+
+- **A useful journey before a feature collection.** Ask why someone would open this today, what they can take away on a quiet day, and what could bring them back. Reuse an existing input/output path when a new capability belongs inside it. Keep demand hypotheses separate from implementation proof.
+- **Small, legible changes before speculative machinery.** Prefer the existing architecture and a shared domain core. Keep I/O and environment concerns at boundaries. Define inputs, outputs, failures, and preservation obligations before changing behavior; add infrastructure only when the requested result needs it.
+- **Elegance begins with removing work.** Simplify steps and decisions before polishing labels. Preserve cancellation, retries, drafts, undo, and recovery. Remove narration that no longer helps a decision, while retaining useful names, field labels, constraints, legal disclosures, and specific errors.
+- **Identity is a product decision.** Choose one visual family and carry it across screens, dialogs, and exports. “Clean,” “elegant,” or “Steve Jobs” does not authorize replacing an established Comics XP design with a generic dashboard.
+- **Evidence has a scope.** Lint is not runtime proof; a screenshot is not interaction proof; a fixture is not live-provider success; a build is not a working customer package; a deployment command is not a verified live journey. Unknown and blocked checks stay visible.
+- **Complete the authorized work.** Continue through implementation, verification, and requested delivery. Ask for missing information that changes the result, not routine reversible choices already covered. Respect deliberately selected staged acceptance methods; never declare the user's acceptance yourself.
+
+## Route by the immediate outcome
+
+The [complete skill map](references/skill-map.md) covers every skill shipped in this pack, including supplemental protocols. Use it to find the owner and its handoff. Common routes:
+
+| Current job | Owner and additions |
+| --- | --- |
+| Small feature or bug in a working app | Existing project conventions plus the narrow relevant specialist. No automatic MVP rebuild, audit, formal spec suite, or release process. |
+| Idea to first working journey | `goosnav-mvp-delivery`; add a visual family for UI and `goosnav-linting` for static quality. Use `goosnav-local-first-workbench` when persistent local workflows are part of the contract. |
+| Broad repair of an inherited application | `goosnav-codebase-upgrade` owns triage, repairs, and evidence. Use design/lint specialists for its concrete findings; preserve the existing product. |
+| Browser app delivered locally and on the web | `goosnav-software-productization-2-0` owns the release: one app/build, consumer local package, hosted readiness, and live verification when publishing is requested. |
+| Original M1a/Python distribution or an existing gated productization plan | `goosnav-software-productization`; do not combine its release architecture and milestones with 2.0 by default. |
+| Formal specification before code | `nasa-v-model`; the deliverable is a traceable specification and verification plan, not an implementation. |
+| Explicit brick-by-brick development | `goosnav-modular-coding-method`; use its contracts, testbenches, assembly ladder, and human acceptance cadence. |
+| Focused source simplification | `pufferlib-refactoring`; preserve behavior and boundaries. It is not a reason to rewrite an app or optimize for line count. |
+| Static quality failure or missing lint gate | `goosnav-linting`; retain the existing toolchain and distinguish findings, old debt, and tool failures. |
+
+For web work, combine **one visual owner** with `goosnav-elegant-interaction` when simplifying the task. Use `goosnav-early-web-design` for Comics XP/4snav or an explicitly early-web product; `goosnav-web-design` for Labs editorial/technical software; `aesthetic-web-design` for other brands/open art direction; `minimal-html-web-design` for explicitly plain HTML; and `evangelion-ui` only for that requested instrument aesthetic. Read the selected specimens and relevant interaction recipes before styling. The aesthetic skill may help evaluate craft without replacing an explicit design system.
+
+## The working loop
+
+1. **Choose the next observable result.** Make one journey or bounded repair complete. Record what must remain unchanged and its acceptance check. Use a formal spec only when that is the assignment or necessary for the actual stakes.
+2. **Trace the real path.** Follow input through validation, domain logic, persistence or provider boundary, and output. Reuse working previews, file handling, limits, and existing actions. Do not add a second hidden implementation for a CLI, GUI, or hosted form.
+3. **Build a coherent slice.** Characterize existing behavior; add meaningful contract/regression coverage for changed behavior. Implement the smallest complete path with real loading, success, failure, and recovery where applicable. Avoid speculative stubs and features outside the contract.
+4. **Refine the interaction within its identity.** Remove unnecessary steps, repeated headings, and decorative status. A symbol needs recognition at actual phone size as well as an accessible name. Preserve keyboard order, focus, contrast, hit areas, meaningful titles, required notices, and the user's content.
+5. **Check the code and the seam.** Use repository-native static checks through the linting method; run affected tests/builds and integration checks. Do not silence diagnostics or weaken tests to obtain green output. Re-run broader checks when shared configuration or interfaces affect more than the local files.
+6. **Prove the user's result.** Exercise the actual entry point with representative input and relevant negative/repeat/cancel paths. For an editor, change the final field, save, reopen, and inspect the exported file. For web UI, inspect populated desktop/phone or declared minimum viewport, long labels, focus, and errors. Report unavailable environments explicitly.
+7. **Deliver the agreed form.** For 2.0, freeze one production build and verify matching local/hosted assets, launchability outside development, offline promises, and recovery. Push or deploy when authorized and verify the exact destination/revision. Update concise usage and evidence, then present the result and remaining limitations.
+
+Repeat this loop for the remaining authorized work. Do not turn its stages into automatic user approval pauses. If the selected specialist explicitly requires owner acceptance, follow that contract and any explicit user override rather than silently treating a test pass as acceptance.
+
+## Resolve overlaps before they become conflicting instructions
+
+| Overlap | Resolution |
+| --- | --- |
+| General modular design vs the strict Modular Coding Method | Small contracts and bounded changes are the general philosophy. Loading the strict method adds its one-brick cadence, accepted-contract protection, and explicit batch rules; select it when that method is wanted, not for every small edit. |
+| Modular size caps vs PufferLib's tolerance of long functions | Preserve the chosen architecture and accepted public contracts. Do not inline across accepted module boundaries or impose brick caps on an unrelated refactor. Ask only if an actual required contract conflicts. |
+| MVP vs Productization 2.0 | MVP establishes the useful journey; 2.0 owns browser-first local/web release. Do not add a CLI, backend, or runtime bootstrap solely because another skill offers one. Handoff working code and evidence, not a second architecture. |
+| 2.0's open-first model vs an existing paid/backend product | Do not remove existing accounts, billing, or backend behavior. Establish compatible scope. Open-first applies to the selected open release; free access does not choose a source license. No dormant commercialization scaffolding for a new open release. |
+| Interaction simplification vs brand/accessibility/legal meaning | Keep one identity and the words/controls that support understanding, accessibility, consent, or recovery. Removing text is a judgment, not a word-count target. |
+| Audit-only request vs an implementation specialist | Keep the user's read-only scope. Do not use an audit-and-fix skill's default to overwrite it. |
+| Specialist mandates vs already authorized work | Follow the actual selected skill and user instructions. Do not manufacture additional approval gates, silently ignore a required gate, or claim another skill was applied without reading it. |
+
+## Supporting capabilities, only when needed
+
+Use orchestration for genuinely separable authorized agent work, and parent verification to reconcile the combined diff and evidence. Serial work is preferable for shared contracts and small tasks. Worker claims are inputs to verification, not proof. Use slow-turn retrospectives for recurring measured delays, not to remove required checks. Use heartbeat workflows only for requested recurring work with a stop condition.
+
+Content, simulations, intake review, and revenue validation each own specialist outcomes listed in the map. They do not become prerequisites for ordinary code. An available security, privacy/legal, SEO, accessibility, platform, or document skill may be relevant to the actual product/request; discover and read it when needed. Do not invent a bundled dependency or treat a quiet privacy link as a substitute for truthful disclosures and secure data handling.
+
+## Find skills without depending on one installation layout
+
+Resolve the exact skill name through the current environment's skill catalog first, then a known local pack checkout. Map paths are relative to the **pack root**, not to this installed skill. When reading remotely, use the official pack repository and follow selected files/references at one observed commit. Never assume another skill is installed because its name appears in the map, or automatically install a whole plugin pack.
+
+If a needed specialist is unavailable, continue independent work, name the gap, and use a bounded supported fallback when it can satisfy the task. If the user explicitly requires that method and its instructions cannot be obtained, ask for the missing source instead of pretending to follow it. The master installer copies only this skill; supplemental skills remain individually selectable.
+
+## Close with the outcome
+
+Give the result, where to use it, the meaningful checks and observations, and any remaining blocker. Separate local edits, a pushed commit, a prepared release, live deployment, and owner acceptance. Keep implementation commentary out of product screens.
+
+When maintaining this method, keep the shared repository starting guide in `AGENTS.md` aligned. Update the skill map when pack skills are added or removed; its validator checks catalog coverage against the actual checkout. Validate links/packaging and use [routing review cases](references/review-cases.md) to test decisions, not merely matching words.

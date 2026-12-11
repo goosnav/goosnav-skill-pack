@@ -12,6 +12,8 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
 REQUIRED_PRIMARY_SKILLS = {
+    "goosnav-master",
+    "goosnav-linting",
     "goosnav-codebase-upgrade",
     "goosnav-web-design",
     "goosnav-early-web-design",
@@ -139,6 +141,10 @@ def main() -> int:
         powershell = skill / "install.ps1"
         if powershell.is_file():
             basic_powershell_check(powershell, errors)
+
+    master_validator = ROOT / "goosnav-master/scripts/validate_skill.py"
+    if master_validator.is_file():
+        run_check([sys.executable, str(master_validator)], "pack: master routing catalog", errors)
 
     for required in ("README.md", "install-all.sh", "install-all.ps1"):
         if not (ROOT / required).is_file():

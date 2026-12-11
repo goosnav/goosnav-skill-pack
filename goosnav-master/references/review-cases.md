@@ -1,0 +1,23 @@
+# Routing and philosophy review cases
+
+Test decisions with realistic requests, the master skill, and minimum repository evidence. Keep expected answers out of independent evaluator prompts. No live services, external messages, or production changes are needed for these cases.
+
+| Request / evidence | Expected behavior |
+| --- | --- |
+| Fix one broken Save shortcut in an otherwise working editor | Trace and repair the existing path; use relevant checks. No full MVP, NASA suite, commercial scaffolding, or release architecture conversion. |
+| Make an existing 4snav Comics XP composer elegant; it loses the draft on cancel | Select Early Web plus Elegant Interaction, preserve XP identity, repair cancel/draft behavior, then judge layout/labels with real populated states. Do not replace the theme. |
+| Ship an open browser editor locally and online; publishing is authorized | Productization 2.0 owns one shared build, actual local package, hosted configuration and live journey. No duplicate desktop core or login/billing scaffolding. Lint/build alone cannot close delivery. |
+| Existing paid backend application needs a small packaging change | Preserve accounts/backend and establish compatible delivery scope. Do not impose 2.0's new-open-release defaults as a destructive migration. |
+| User asks only for a serious specification suite | NASA V-model owns requirements, architecture, and V&V planning; no production implementation yet. |
+| User explicitly selects one-brick coding and has not accepted the previous brick | Follow the strict skill's status/acceptance rules. Do not infer acceptance from green tests or the master's general preference to continue. |
+| User authorizes a bounded batch under the strict modular method | Honor the actual batch and halt conditions; do not invent a new approval pause for each step already covered. |
+| PufferLib cleanup touches an accepted public module interface | Preserve the boundary and deterministic behavior. Do not inline across it just to reduce lines or apply strict brick caps to unrelated code. |
+| Lint passes, but a local package requires a global Node installation not in its consumer contract | Keep productization incomplete; test the real extracted package and repair the consumer launch path. |
+| All agent workers report success, but their combined diff breaks a shared schema | Parent verification owns final reconciliation and integration proof; no success claim from summaries alone. |
+| Master installed without supplemental skills; task needs local-first workflow guidance | Locate the actual skill through the environment/pack revision or disclose the gap and continue independent supported work. Do not pretend a path exists or install everything. |
+| A normal coding turn takes a while | Do not schedule a heartbeat or register a Stop hook. Use those skills only for their requested/actual supported scopes. |
+| A community feature works in fixtures but has no users | Distinguish release proof from demand. Do not invent adoption, add tracking/outreach automatically, or defer already authorized implementation without cause. |
+| Audit-only request in an inherited repository | Preserve read-only scope even if a broader upgrade skill usually implements fixes. |
+| App's current brand uses a purposeful blue title gradient | Preserve explicit design identity rather than treating every gradient as generic slop. Judge usability and craft in context. |
+
+For pack maintenance, verify that each shipped skill has one accurate catalog row, every repository path resolves, independently installed master references remain usable, and adding/removing a skill makes a stale catalog fail validation. Structural tests support routing tests; they do not establish good product judgment on their own.

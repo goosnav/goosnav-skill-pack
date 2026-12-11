@@ -1,0 +1,4 @@
+interface:
+  display_name: "Goosnav Master"
+  short_description: "Choose and apply the Goosnav software development method"
+  default_prompt: "Use $goosnav-master to choose the right skills for this project and carry the requested work through design, implementation, verification, and authorized delivery."

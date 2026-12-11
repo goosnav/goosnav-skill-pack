@@ -1,0 +1,4 @@
+interface:
+  display_name: "Goosnav Linting"
+  short_description: "Diagnose and fix lint with trustworthy local and CI checks"
+  default_prompt: "Use $goosnav-linting to inspect this repository, fix in-scope static findings, and verify the result without weakening checks or changing behavior."
