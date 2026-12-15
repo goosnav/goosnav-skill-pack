@@ -13,6 +13,8 @@ For the overall coding method or work spanning several skills, use [Goosnav Mast
 
 ## Choose a visual direction
 
+When someone asks to get weird or hallucinate creatively, try [Out of Distribution](goosnav-out-of-distribution/SKILL.md). Give the experiment room before choosing a familiar style. Preserve the surprise when you finish the work.
+
 | What you see or were asked for | What to open |
 | --- | --- |
 | Goosnav Comics software, 4snav, Windows XP, Paint, early web | [Early Web Design](goosnav-early-web-design/SKILL.md). For the 4snav look, inspect the [desktop and phone examples, measurements and CSS](goosnav-early-web-design/references/4snav-luna.md) before styling. For editors, read [application usability](goosnav-early-web-design/references/application-usability.md). |

@@ -27,6 +27,7 @@ Use **[Goosnav Linting](goosnav-linting/SKILL.md)** (`$goosnav-linting`) to diag
 | `goosnav-video-to-skill` | A video tutorial should become a reusable skill through timestamped evidence, independent reads, conflict resolution, and behavior tests. |
 | `heartbeat-scratchpad-loop` | A monitor, recurring check-in, or long-running task should wake in a thread, advance one focused step, rewrite compact working memory, and stop at an explicit condition. |
 | `content-principles` | Reels, TikTok, Shorts, social posts, and brief ads need psychologically compelling writing without recycled hook formulas or invented specifics. |
+| [`goosnav-out-of-distribution`](goosnav-out-of-distribution/SKILL.md) | The obvious answer is good and you’re bored with it. Invite creative hallucination in visual design, writing, games, or interaction. |
 | `nasa-v-model` | An idea must become a complete, traceable specification suite (ConOps → requirements → architecture → detailed design → V&V, with a traceability matrix) before anyone writes code. |
 | `aesthetic-web-design` | A web page or app must look genuinely good and intentional — not generic AI/template "slop." Owns art direction, type, color, spacing, and polish. |
 | `goosnav-web-design` | A Goosnav Labs site, tool, or workbench needs the core editorial/technical style: strong type, paper and ink, crisp rules, and purposeful primary-color accents. |
@@ -34,6 +35,8 @@ Use **[Goosnav Linting](goosnav-linting/SKILL.md)** (`$goosnav-linting`) to diag
 | `goosnav-early-web-design` | A Goosnav interface should echo early-web catalogs or XP-inspired tools, with customer-centered workflows, clear Save/export choices, recognizable icons, and modern interaction quality. |
 | `minimal-html-web-design` | A page should be built from plain, semantic HTML with little or no CSS — highly functional, fast, accessible, and still sensibly organized. |
 | `evangelion-ui` | An interface should be art-directed in the classic Neon Genesis Evangelion instrument language — NERV/MAGI panels, analog CRT rendering, functional information design. |
+
+Try `$goosnav-out-of-distribution` with “Make me a calendar that’s afraid of September. I still need to see my appointments.” Inspired by [Josh’s post on getting out of distribution](https://x.com/joshcrnls/status/2132914031279407324).
 
 ## Supplemental skills
 
@@ -136,6 +139,7 @@ goosnav-skill-pack/
 ├── goosnav-video-to-skill/
 ├── heartbeat-scratchpad-loop/
 ├── content-principles/
+├── goosnav-out-of-distribution/
 ├── nasa-v-model/
 ├── aesthetic-web-design/
 ├── goosnav-web-design/

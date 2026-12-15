@@ -32,6 +32,7 @@ The [complete skill map](references/skill-map.md) covers every skill shipped in 
 
 | Current job | Owner and additions |
 | --- | --- |
+| Deliberately strange creative work | Use `goosnav-out-of-distribution` when the user wants to escape familiar answers. Let the experiment set the direction. Keep its strangest choice intact through implementation. |
 | Small feature or bug in a working app | Existing project conventions plus the narrow relevant specialist. No automatic MVP rebuild, audit, formal spec suite, or release process. |
 | Idea to first working journey | `goosnav-mvp-delivery`; add a visual family for UI and `goosnav-linting` for static quality. Use `goosnav-local-first-workbench` when persistent local workflows are part of the contract. |
 | Broad repair of an inherited application | `goosnav-codebase-upgrade` owns triage, repairs, and evidence. Use design/lint specialists for its concrete findings; preserve the existing product. |
