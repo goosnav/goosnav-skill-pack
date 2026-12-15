@@ -51,6 +51,10 @@ Reject a design that needs a paragraph to explain its ordinary controls. Restore
 
 The [full directory](README.md#primary-skills) covers specialist work including content, simulations, monitoring and verification. Add a second skill only when it resolves a real part of the assignment.
 
+## Optional third-party research
+
+[TubeLab’s YouTube research skills](third-party/tubelab/README.md) cover trend, channel, audience, and video research. They are bundled as an opt-in reference, not installed by default. Use Content Principles for original Goosnav creative; using TubeLab data requires a separate connection.
+
 ## Before calling it done
 
 Open the result as a customer would. For web work, inspect a populated desktop and phone view, long labels, keyboard focus and the relevant empty or failed state. Try the main action, back out, then repeat it. For an editor, change the last field, save, reopen and inspect the exported file. For a launcher, start it outside the development environment. Use the checks that apply to the actual change.

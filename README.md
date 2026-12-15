@@ -82,6 +82,10 @@ This starter is individually installable and is not added to the default primary
 installation. Its [MIT license](extra-skills/goosnav-intake-review/LICENSE.txt)
 covers only its own directory; all other skill licenses remain unchanged.
 
+## Optional third-party research
+
+[TubeLab’s YouTube research skills](third-party/tubelab/README.md) cover trend, channel, audience, and video research. They are bundled as an opt-in reference, not installed by default. Use Content Principles for original Goosnav creative; using TubeLab data requires a separate connection.
+
 ## Choose a visual direction
 
 ![Bundled specimens: Goosnav core, refined early web, and Evangelion instruments](docs/design-previews.png)
