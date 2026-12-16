@@ -22,6 +22,7 @@ Use **[Goosnav Linting](goosnav-linting/SKILL.md)** (`$goosnav-linting`) to diag
 | `goosnav-software-productization-2-0` | A browser-first tool should ship as an open local application and hosted website from one repo/build, with convenient launchers, static hosting, and verified customer workflows. Accounts/payments are a later opt-in development path. |
 | `goosnav-mvp-delivery` | An idea must become a complete, launchable vertical slice with a shared core, GUI/CLI, fixtures, verifier, and proof. |
 | `goosnav-codebase-upgrade` | A partially working MVP needs adversarial health audits, specialist repairs, end-user/browser proof, security hardening, honest docs, and GitHub readiness. |
+| [`goosnav-website-legal-audit`](goosnav-website-legal-audit/SKILL.md) | Review a website before launch. Trace privacy claims, child data, fonts, replay, marketing mail, recurring billing and user uploads to source and provider behavior. |
 | `pufferlib-refactoring` | Existing code needs PufferLib's five-pass simplification and C/CUDA style while preserving behavior, performance, and determinism. |
 | `goosnav-modular-coding-method` | Code must be built one contracted, testbenched black-box module at a time, with human sign-off between bricks and a growing assembly proven at every rung. |
 | `goosnav-video-to-skill` | A video tutorial should become a reusable skill through timestamped evidence, independent reads, conflict resolution, and behavior tests. |
@@ -38,6 +39,8 @@ Use **[Goosnav Linting](goosnav-linting/SKILL.md)** (`$goosnav-linting`) to diag
 | `evangelion-ui` | An interface should be art-directed in the classic Neon Genesis Evangelion instrument language — NERV/MAGI panels, analog CRT rendering, functional information design. |
 
 Try `$goosnav-out-of-distribution` with “Every version of this editor ends up with a timeline. Explore how else I could cut a clip to the beat.” Inspired by [Josh’s post on getting out of distribution](https://x.com/joshcrnls/status/2132914031279407324).
+
+Try `$goosnav-website-legal-audit` with “Audit this site before launch. Show me where each risk starts, how to fix it and what you couldn't verify. Leave the code unchanged.” The optional [local source locator](goosnav-website-legal-audit/references/reporting-and-verification.md#source-triage) finds files and lines to inspect. Legal applicability and provider behavior require separate evidence.
 
 ## Supplemental skills
 
@@ -138,6 +141,7 @@ goosnav-skill-pack/
 ├── goosnav-software-productization-2-0/
 ├── goosnav-mvp-delivery/
 ├── goosnav-codebase-upgrade/
+├── goosnav-website-legal-audit/
 ├── pufferlib-refactoring/
 ├── goosnav-modular-coding-method/
 ├── goosnav-video-to-skill/
@@ -196,6 +200,7 @@ To install one primary or supplemental skill, run the corresponding script from 
 ```bash
 python3 validate-pack.py
 python3 goosnav-master/scripts/test_catalog.py
+python3 goosnav-website-legal-audit/scripts/test_locate_flows.py
 for validator in */scripts/validate_skill.py; do python3 "$validator"; done
 for validator in extra-skills/goosnav-*/scripts/validate_skill.py; do python3 "$validator"; done
 find . -mindepth 2 -maxdepth 2 -name install.sh -exec bash -n {} \;

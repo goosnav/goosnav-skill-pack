@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Synthetic portfolio preview</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto&display=swap">
+<style>body { font-family: Roboto, sans-serif; max-width: 50rem; margin: 2rem auto; padding: 1rem; }</style>
+<h1>Synthetic portfolio preview</h1>
+<p>This fictional fixture has no accounts, upload service, billing or email sending.</p>
+<p>These controls preview text locally. Do not enter real personal data.</p>
+<label for="preview">Preview text</label>
+<textarea id="preview"></textarea>
+<p id="result" aria-live="polite"></p>
+<script src="replay.js"></script>
+<script>
+document.querySelector('#preview').addEventListener('input', (event) => {
+  document.querySelector('#result').textContent = event.target.value;
+});
+</script>
+</html>

@@ -1,0 +1,6 @@
+interface:
+  display_name: "Website Legal Risk Audit"
+  short_description: "Trace website liability risks to code and provider behavior"
+  default_prompt: "Use $goosnav-website-legal-audit for a read-only launch review. Check privacy and the six risk areas, show where each issue occurs and recommend a fix and a test."
+policy:
+  allow_implicit_invocation: true

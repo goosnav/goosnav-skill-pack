@@ -1,0 +1,14 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Fictional Cedar Lab</title><link rel="stylesheet" href="site.css"></head>
+<body>
+<header><a href="index.html">Fictional Cedar Lab</a><nav><a href="about.html">About</a></nav></header>
+<main><h1>Local text preview</h1><p>A fictional portfolio tool. Enter synthetic text only.</p><label for="preview">Sample text</label><textarea id="preview"></textarea><p id="result" aria-live="polite"></p></main>
+<footer class="site-footer">Fictional Cedar Lab</footer>
+<script>
+document.querySelector('#preview').addEventListener('input', (event) => {
+  document.querySelector('#result').textContent = event.target.value;
+});
+</script>
+</body>
+</html>
