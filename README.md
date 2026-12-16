@@ -30,7 +30,8 @@ Use **[Goosnav Linting](goosnav-linting/SKILL.md)** (`$goosnav-linting`) to diag
 | [`goosnav-out-of-distribution`](goosnav-out-of-distribution/SKILL.md) | You want to explore unconventional approaches to code or design. Let the model imagine capabilities freely, then test the ideas that depend on them. |
 | `nasa-v-model` | An idea must become a complete, traceable specification suite (ConOps → requirements → architecture → detailed design → V&V, with a traceability matrix) before anyone writes code. |
 | `aesthetic-web-design` | A web page or app must look genuinely good and intentional — not generic AI/template "slop." Owns art direction, type, color, spacing, and polish. |
-| `goosnav-web-design` | A Goosnav Labs site, tool, or workbench needs the core editorial/technical style: strong type, paper and ink, crisp rules, and purposeful primary-color accents. |
+| [`goosnav-fieldwork`](goosnav-fieldwork/SKILL.md) | Build a new Goosnav Labs browser tool or adapt the Fieldwork and Heraldry editions with the bundled editor, controls, fonts and icons. |
+| `goosnav-web-design` | A Labs site or existing interface needs the editorial style with strong type, paper and ink, crisp rules, and purposeful primary-color accents. |
 | `goosnav-elegant-interaction` | A working UI needs the Goosnav Steve Jobs-style simplification pass. Decide which steps, titles and labels earn space within the existing visual identity. |
 | `goosnav-early-web-design` | A Goosnav interface should echo early-web catalogs or XP-inspired tools, with customer-centered workflows, clear Save/export choices, recognizable icons, and modern interaction quality. |
 | `minimal-html-web-design` | A page should be built from plain, semantic HTML with little or no CSS — highly functional, fast, accessible, and still sensibly organized. |
@@ -97,13 +98,16 @@ Choose one primary design skill for a screen. Keep its typography, geometry, and
 
 | Direction | Character | Example request | Working specimen |
 | --- | --- | --- | --- |
-| **Goosnav core** | Editorial engineering: strong sans headings, Times prose, white space, ruled task regions, square controls; selective red, blue, and yellow. | `Use $goosnav-web-design to redesign this app in the Goosnav Labs style.` | [Local workbench](goosnav-web-design/assets/workbench.html) |
+| **Labs Fieldwork** | Gray panes, illustrated icons, compact menus and an optional Heraldry edition. | `Use $goosnav-fieldwork to build a Labs photo review tool.` | [Field Notes](goosnav-fieldwork/assets/index.html) |
+| **Goosnav core** | Editorial engineering: strong sans headings, Times prose, white space, ruled task regions, square controls; selective red, blue, and yellow. | `Use $goosnav-web-design to design an editorial Labs product page.` | [Local workbench](goosnav-web-design/assets/workbench.html) |
 | **Goosnav early web** | Searchable catalogs, visible categories, compact navigation, restrained blue title bars, inset fields, and shallow bevels. Choose a coherent early-web or desktop family for the task. | `Use $goosnav-early-web-design for a refined early-internet software catalog.` | [Searchable catalog](goosnav-early-web-design/assets/catalog.html) |
 | **Evangelion instruments** | Condensed instrument type, precise framing, semantic luminous color, optional CRT texture, and real product state. Select explicitly for this direction. | `Use $evangelion-ui to style this JSON workbench with subtle analog effects.` | [JSON inspector](evangelion-ui/assets/inspector.html) and [screen recipes](evangelion-ui/assets/templates/index.html) |
 
 For the Comics Windows XP look, use the [4snav recipe with desktop and phone captures](goosnav-early-web-design/references/4snav-luna.md). For the interaction decisions behind that design, use [Elegant Interaction](goosnav-elegant-interaction/SKILL.md) with any existing visual identity. Productization 2.0 includes [lessons on recurring customer value and proof](goosnav-software-productization-2-0/references/4snav-product-decisions.md).
 
-The two Goosnav visual directions are independently installable. Their source notes distinguish current Labs/3D Comic Engine implementation, documented brand rules, and the owner's October 23, 2026 extension for controlled primary-color accents and refined early-web chrome. Comics artwork, lettering, and assigned product colors keep their own rules. Evangelion remains an optional direction rather than the default Goosnav identity.
+The Fieldwork skill includes the contents of [goosnav-labs-design at 7ba5612](https://github.com/goosnav/goosnav-labs-design/blob/7ba56128ab8c4bddb38979d200ebc9613b42ed35/public/goosnav-fieldwork.zip). For an update, replace `SKILL.md`, `agents/` and `assets/` from the new skill ZIP, retain the pack installers and validator, and update the source link. Verify the import with `python3 goosnav-fieldwork/scripts/validate_skill.py --archive /path/to/goosnav-fieldwork.zip`.
+
+The core and early-web source notes distinguish current Labs/3D Comic Engine implementation, documented brand rules, and the owner's October 23, 2026 extension for controlled primary-color accents and refined early-web chrome. Comics artwork, lettering, and assigned product colors keep their own rules. Evangelion remains an optional direction rather than the default Goosnav identity.
 
 The early-web skill also carries the November 14, 2026 lessons from gsnv-paint:
 useful application chrome without a fake operating system, task-driven workspace
@@ -142,6 +146,7 @@ goosnav-skill-pack/
 ├── goosnav-out-of-distribution/
 ├── nasa-v-model/
 ├── aesthetic-web-design/
+├── goosnav-fieldwork/
 ├── goosnav-web-design/
 ├── goosnav-elegant-interaction/
 ├── goosnav-early-web-design/

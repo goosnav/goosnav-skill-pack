@@ -43,7 +43,7 @@ The [complete skill map](references/skill-map.md) covers every skill shipped in 
 | Focused source simplification | `pufferlib-refactoring`; preserve behavior and boundaries. It is not a reason to rewrite an app or optimize for line count. |
 | Static quality failure or missing lint gate | `goosnav-linting`; retain the existing toolchain and distinguish findings, old debt, and tool failures. |
 
-For web work, combine **one visual owner** with `goosnav-elegant-interaction` when simplifying the task. Use `goosnav-early-web-design` for Comics XP/4snav or an explicitly early-web product; `goosnav-web-design` for Labs editorial/technical software; `aesthetic-web-design` for other brands/open art direction; `minimal-html-web-design` for explicitly plain HTML; and `evangelion-ui` only for that requested instrument aesthetic. Read the selected specimens and relevant interaction recipes before styling. The aesthetic skill may help evaluate craft without replacing an explicit design system.
+For web work, combine **one visual owner** with `goosnav-elegant-interaction` when simplifying the task. Choose `goosnav-fieldwork` for new Labs browser tools or the Fieldwork and Heraldry editions. Use `goosnav-web-design` for editorial Labs sites and established paper-and-ink interfaces. For Comics XP, 4snav or early-web work, use `goosnav-early-web-design`. Choose `aesthetic-web-design` for other brands or open art direction. Use `minimal-html-web-design` or `evangelion-ui` when explicitly requested. Read the selected specimens and relevant interaction recipes before styling. The aesthetic skill may help evaluate craft without replacing an explicit design system.
 
 ## The working loop
 

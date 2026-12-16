@@ -15,6 +15,7 @@ REQUIRED_PRIMARY_SKILLS = {
     "goosnav-master",
     "goosnav-linting",
     "goosnav-codebase-upgrade",
+    "goosnav-fieldwork",
     "goosnav-web-design",
     "goosnav-early-web-design",
 }

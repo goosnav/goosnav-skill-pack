@@ -1,0 +1,380 @@
+<!doctype html>
+<html lang="en" data-theme="phthalo" data-palette="gray" data-strip="off" data-size="compact" data-workspace="web" data-wallpaper="on" data-popup="gray" data-edition="standard" data-app="field-notes" data-window-kind="page">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Field Notes · Goosnav Labs</title>
+  <link rel="icon" href="chimera.svg">
+  <link rel="stylesheet" href="fieldwork.css">
+  <script src="appearance.js"></script>
+  <style>
+    :root {
+      --control-height: 23px; --command-x: 6px; --menu-y: 2px; --row-gap: 4px;
+      --pane-pad: 10px; --toolbar-pad: 4px; --section-y: 3px; --sheet-gap: 8px;
+    }
+    html[data-size="large"] {
+      --control-height: 34px; --command-x: 12px; --menu-y: 6px; --row-gap: 9px;
+      --pane-pad: 16px; --toolbar-pad: 8px; --section-y: 6px; --sheet-gap: 12px;
+    }
+    body { margin: 0; min-height: 100vh; min-height: 100dvh; }
+    .notebook {
+      display: flex; flex-direction: column; width: 100%; height: 100vh; height: 100dvh;
+      min-height: 300px; margin: 0 auto; border: 0; box-shadow: none;
+    }
+    @media (min-width: 601px) {
+      html[data-workspace="computer"][data-layout="desktop"] body { --inset: clamp(6px, 3vw, 36px); padding: var(--inset); }
+      html[data-workspace="computer"][data-layout="desktop"] .notebook {
+        max-width: 640px; height: min(460px, calc(100dvh - 2 * var(--inset)));
+        border: 1px solid var(--line); box-shadow: 1px 2px 3px #0002;
+      }
+    }
+    .notebook > :not(.note-panes) { flex-shrink: 0; }
+    .note-menu .density { margin-inline-start: auto; display: flex; align-items: center; gap: var(--row-gap); }
+    .notebook :is(button, select, input), .sheet :is(button, select) { min-height: var(--control-height); }
+    .notebook img { width: 16px; height: 16px; object-fit: contain; }
+    .notebook h1, .sheet h2 { margin: 0; font: inherit; font-weight: 400; text-transform: uppercase; }
+    .notebook .titlebar [data-host-close] { margin-left: auto; }
+    .note-menu { background-color: var(--fw-rail); display: flex; align-items: center; padding: var(--menu-y) 4px; border-bottom: 1px solid var(--line); }
+    .menu-group { position: relative; }
+    .menu-group summary { display: block; padding: var(--menu-y) var(--command-x); cursor: pointer; list-style: none; }
+    .menu-group summary::-webkit-details-marker { display: none; }
+    .menu-group[open] summary, .menu-group summary:hover { text-decoration: underline; text-underline-offset: 2px; }
+    .menu-list { position: absolute; top: 100%; left: 0; z-index: 4; min-width: 148px; padding: 3px; background: var(--chrome); border: 1px solid var(--line); box-shadow: 2px 2px 0 #0002; }
+    .menu-list button { display: block; width: 100%; text-align: left; border: 0; box-shadow: none; background: transparent; border-radius: 0; padding: var(--menu-y) var(--command-x); }
+    .menu-list button:hover, .menu-list button:focus-visible { background: var(--pale); }
+    .commands { display: flex; flex-wrap: wrap; gap: var(--row-gap); align-items: center; padding: var(--toolbar-pad); }
+    .commands .edition-tabs { margin-inline-start: auto; }
+    .commands button { padding: 2px var(--command-x); gap: var(--row-gap); }
+    .note-panes { flex: 1; min-height: 0; display: flex; padding: 3px; }
+    .note-document {
+      flex: 1; min-width: 0; min-height: 0; display: grid; grid-template-rows: auto minmax(0, 1fr);
+      background: var(--chrome);
+    }
+    .page { min-height: 0; display: grid; grid-template-rows: auto minmax(0, 1fr); background: var(--chrome); }
+    .editor-interior { min-height: 0; padding: var(--pane-pad); background: var(--chrome); }
+    .page .fw-heading { padding-block: var(--section-y); }
+    .subject-row { display: flex; align-items: center; gap: 8px; padding: 3px 6px; background-color: var(--chrome); border-bottom: 1px solid var(--line); }
+    .subject-row input { flex: 1; min-width: 0; }
+    .page textarea { width: 100%; min-height: 0; height: 100%; resize: none; padding: var(--pane-pad); line-height: 1.5; }
+    .notebook .status { justify-content: space-between; gap: 8px; padding-block: var(--section-y); }
+    .count { white-space: nowrap; }
+    .sheet { min-width: min(280px, 85vw); }
+    .sheet-body { display: grid; gap: var(--sheet-gap); padding: 10px; }
+    .sheet-body p { margin: 0; }
+    .sheet-body label { display: flex; gap: 6px; align-items: center; }
+    .sheet-body :is(.setting, .density) { display: grid; grid-template-columns: minmax(96px, 1fr) minmax(0, 1.4fr); gap: 8px; }
+    .sheet-body select { width: 100%; }
+    .sheet-body .done { justify-self: end; }
+    @media (min-width: 601px) {
+      html[data-device="mobile"] .notebook { max-width: 410px; }
+    }
+    html[data-layout="mobile"] .note-menu { flex-wrap: wrap; gap: 0; padding: 0 2px; }
+    html[data-layout="mobile"] .note-menu .edition-tabs { margin: 0 0 0 auto; }
+    html[data-layout="mobile"] .note-menu summary { padding-inline: 3px; }
+    html[data-layout="mobile"] .sheet { width: min(410px, calc(100% - 12px)); }
+    html[data-layout="mobile"] :is(.notebook, .sheet) :is(button, select, summary, input) { min-height: 44px; min-width: 44px; }
+    html[data-layout="mobile"] :is(.notebook, .sheet) :is(input, select, textarea) { font-size: 16px; line-height: 1.35; }
+    html[data-layout="mobile"] .menu-group summary { display: grid; place-items: center; }
+    html[data-layout="mobile"] .menu-list button { width: 100%; }
+    html[data-layout="mobile"] .commands { gap: 5px; }
+    html[data-layout="mobile"] .subject-row { display: grid; gap: 3px; }
+    html[data-layout="mobile"] .notebook .status { align-items: flex-start; }
+    @media (max-width: 360px) {
+      html[data-layout="mobile"] .note-menu .edition-mark { display: none; }
+      html[data-layout="mobile"] .commands button { padding-inline: 5px; gap: 3px; }
+    }
+    @media (max-width: 420px) {
+      .note-menu { flex-wrap: wrap; }
+      .sheet { max-width: calc(100vw - 12px); }
+    }
+  </style>
+  <link rel="stylesheet" href="heraldry.css">
+  <link rel="stylesheet" href="cursors.css">
+</head>
+<body class="fw-backdrop">
+  <main class="window notebook" aria-label="Field Notes">
+    <header class="titlebar"><img src="icons/book.svg" alt=""><h1>Field Notes</h1><button type="button" class="fw-close" data-host-close aria-label="Close Field Notes">×</button></header>
+    <nav class="note-menu" aria-label="Application commands">
+      <details class="menu-group"><summary>File</summary><div class="menu-list">
+        <button type="button" data-command="open">Open text file…</button>
+        <button type="button" data-command="save">Save draft</button>
+        <button type="button" data-command="download">Download .txt</button>
+      </div></details>
+      <details class="menu-group"><summary>Edit</summary><div class="menu-list">
+        <button type="button" data-command="select">Select note text</button>
+        <button type="button" data-command="date">Insert date</button>
+      </div></details>
+      <details class="menu-group"><summary>View</summary><div class="menu-list">
+        <button type="button" data-command="appearance">Appearance…</button>
+      </div></details>
+      <details class="menu-group"><summary>Help</summary><div class="menu-list">
+        <button type="button" data-command="help">Using Field Notes…</button>
+      </div></details>
+      <label class="density">Density
+        <select id="size" aria-label="Interface density"><option value="compact">Compact</option><option value="large">Large</option></select>
+      </label>
+    </nav>
+    <div class="toolbar commands">
+      <button type="button" data-command="open"><img src="icons/folder-open.svg" alt="">Open</button>
+      <button id="save" type="button" data-command="save" title="Save in this browser (Ctrl or Command + S)"><img src="icons/save.svg" alt="">Save draft</button>
+      <button id="download" type="button" data-command="download"><img src="icons/download.svg" alt="">Download .txt</button>
+      <div class="edition-tabs" role="group" aria-label="Interface edition">
+        <button type="button" data-edition-choice="standard" aria-pressed="true">Fieldwork</button>
+        <button type="button" data-edition-choice="heraldic" aria-pressed="false"><img class="edition-mark" src="heraldry/register-shield.svg" width="16" height="16" alt="">Heraldry</button>
+      </div>
+    </div>
+    <section class="note-panes fw-canvas" aria-label="Note">
+      <div class="panel note-document">
+        <label class="subject-row" for="subject">Title<input id="subject" maxlength="120" placeholder="Untitled note"></label>
+        <div class="page">
+          <label class="fw-heading" for="body">Notes</label>
+          <div class="editor-interior"><textarea id="body" spellcheck="true"></textarea></div>
+        </div>
+      </div>
+    </section>
+    <footer class="status"><span id="message" role="status">Ready</span><span id="count" class="count"></span></footer>
+  </main>
+  <input id="import" hidden type="file" accept=".txt,.md,text/plain,text/markdown">
+  <dialog class="sheet" id="appearance" aria-labelledby="appearance-title">
+    <header class="titlebar">
+      <h2 id="appearance-title">Appearance</h2>
+      <button class="fw-close" type="submit" form="appearance-form" aria-label="Close appearance">×</button>
+    </header>
+    <form id="appearance-form" method="dialog" class="sheet-body">
+      <label class="setting">Workspace<select id="workspace">
+        <option value="web">Web application</option><option value="computer">Computer application</option>
+      </select></label>
+      <label class="setting">Desktop wallpaper<select id="wallpaper">
+        <option value="on">On</option><option value="off">Off</option>
+      </select></label>
+      <label class="setting">Device<select id="device">
+        <option value="auto">Automatic</option><option value="desktop">Desktop</option><option value="mobile">Mobile</option>
+      </select></label>
+      <label class="setting">Title strip<select id="strip">
+        <option value="auto">Automatic</option><option value="on">On</option><option value="off">Off</option>
+      </select></label>
+      <label class="setting">Popup headers<select id="popup">
+        <option value="gray">Gray</option><option value="accent">Accent</option>
+      </select></label>
+      <label class="setting">Window background<select id="palette">
+        <option value="gray">Gray</option><option value="white">White</option><option value="vellum">Vellum yellow</option>
+      </select></label>
+      <label class="setting">Accent tone<select id="tone">
+        <option value="phthalo">Phthalo</option><option value="spruce">Spruce</option><option value="pine">Pine</option>
+        <option value="ink">Ink blue</option><option value="oxblood">Oxblood</option>
+      </select></label>
+      <label class="setting">Background pattern<select id="texture">
+        <option value="plain">Plain</option><option value="dots">Dots</option><option value="crosses">Crosses</option>
+      </select></label>
+      <label class="setting">Cursor<select id="cursor">
+        <option value="red-arrow">Red triangle</option><option value="fieldwork">Register</option><option value="system">System</option>
+      </select></label>
+      <label class="setting">Triangle hover mark<select id="pointer-mark">
+        <option value="x">X</option><option value="half-x">Half X</option><option value="ring">Ring</option>
+      </select></label>
+      <button class="done" type="submit">Done</button>
+    </form>
+  </dialog>
+  <dialog class="sheet" id="help" aria-labelledby="help-title">
+    <header class="titlebar">
+      <h2 id="help-title">Using Field Notes</h2>
+      <button class="fw-close" type="submit" form="help-form" aria-label="Close help">×</button>
+    </header>
+    <form id="help-form" method="dialog" class="sheet-body">
+      <p>Open a plain text file or type in the editor.</p>
+      <p>Save draft keeps one note in this browser. Press Ctrl+S or Command+S to save.</p>
+      <p>Download .txt saves a portable copy with the title and note text.</p>
+      <button class="done" type="submit">Close</button>
+    </form>
+  </dialog>
+  <script>
+    const subject = document.querySelector('#subject');
+    const body = document.querySelector('#body');
+    const message = document.querySelector('#message');
+    const count = document.querySelector('#count');
+    const picker = document.querySelector('#import');
+    const groups = [...document.querySelectorAll('.menu-group')];
+    const settings = window.FieldworkAppearance;
+    const draftKey = 'fieldwork.notes.draft';
+    let dirty = false;
+
+    function updateCount() {
+      const words = (body.value.match(/\S+/gu) || []).length;
+      count.textContent = words + (words === 1 ? ' word' : ' words');
+    }
+
+    function changed() {
+      dirty = true;
+      message.textContent = 'Unsaved changes';
+      updateCount();
+    }
+
+    try {
+      const draft = JSON.parse(localStorage.getItem(draftKey));
+      if (draft && typeof draft.subject === 'string' && typeof draft.body === 'string') {
+        subject.value = draft.subject;
+        body.value = draft.body;
+        message.textContent = 'Opened saved draft';
+      }
+    } catch {
+      message.textContent = 'Cannot read the browser draft. Download a copy to keep your work.';
+    }
+    updateCount();
+    for (const field of [subject, body]) field.addEventListener('input', changed);
+
+    function saveDraft() {
+      try {
+        localStorage.setItem(draftKey, JSON.stringify({ subject: subject.value, body: body.value }));
+        dirty = false;
+        message.textContent = 'Draft saved in this browser';
+      } catch {
+        message.textContent = 'Cannot save in this browser. Use Download .txt.';
+      }
+    }
+
+    function downloadText() {
+      const title = subject.value.trim();
+      const text = title ? title + '\n\n' + body.value : body.value;
+      const link = document.createElement('a');
+      link.href = URL.createObjectURL(new Blob([text], { type: 'text/plain;charset=utf-8' }));
+      link.download = (title.replace(/[^\p{L}\p{N} _-]/gu, '').trim() || 'Field note') + '.txt';
+      link.click();
+      setTimeout(() => URL.revokeObjectURL(link.href), 60000);
+      message.textContent = dirty ? 'Download requested. Browser draft has unsaved changes.' : 'Download requested';
+    }
+
+    picker.addEventListener('change', async () => {
+      const file = picker.files[0];
+      picker.value = '';
+      if (!file) return;
+      try {
+        const contents = await file.text();
+        if (dirty && !confirm('Replace the unsaved note with this file?')) return;
+        body.value = contents;
+        subject.value = file.name.replace(/\.(txt|md)$/iu, '').slice(0, subject.maxLength);
+        changed();
+        body.focus();
+      } catch {
+        message.textContent = 'Could not read the selected file.';
+      }
+    });
+
+    const appearance = document.querySelector('#appearance');
+    const size = document.querySelector('#size');
+    const density = size.closest('label');
+    const editions = document.querySelector('.edition-tabs');
+    const menu = document.querySelector('.note-menu');
+    const toolbar = document.querySelector('.commands');
+    const appearanceForm = document.querySelector('#appearance-form');
+    const workspace = document.querySelector('#workspace');
+    const wallpaper = document.querySelector('#wallpaper');
+    const device = document.querySelector('#device');
+    const strip = document.querySelector('#strip');
+    const popup = document.querySelector('#popup');
+    const palette = document.querySelector('#palette');
+    const tone = document.querySelector('#tone');
+    const texture = document.querySelector('#texture');
+    const cursor = document.querySelector('#cursor');
+    const pointerMark = document.querySelector('#pointer-mark');
+    function syncAppearance() {
+      const mobile = settings.layout === 'mobile';
+      const densityParent = mobile ? appearanceForm : menu;
+      const editionParent = mobile ? menu : toolbar;
+      if (density.parentElement !== densityParent) {
+        densityParent.insertBefore(density, mobile ? workspace.closest('label') : null);
+      }
+      if (editions.parentElement !== editionParent) editionParent.append(editions);
+      size.value = settings.size;
+      workspace.value = settings.workspace;
+      wallpaper.value = settings.wallpaper ? 'on' : 'off';
+      wallpaper.disabled = settings.workspace !== 'computer' || settings.layout !== 'desktop';
+      device.value = settings.device;
+      strip.value = settings.stripPreference;
+      popup.value = settings.popup;
+      palette.value = settings.palette;
+      tone.value = settings.tone;
+      texture.value = settings.texture;
+      cursor.value = settings.cursor;
+      pointerMark.value = settings.pointerMark;
+      pointerMark.disabled = settings.cursor !== 'red-arrow';
+    }
+    syncAppearance();
+    size.addEventListener('change', () => settings.setSize(size.value));
+    workspace.addEventListener('change', () => settings.setWorkspace(workspace.value));
+    wallpaper.addEventListener('change', () => settings.setWallpaper(wallpaper.value === 'on'));
+    device.addEventListener('change', () => settings.setDevice(device.value));
+    strip.addEventListener('change', () => settings.setStrip(strip.value === 'auto' ? 'auto' : strip.value === 'on'));
+    popup.addEventListener('change', () => settings.setPopup(popup.value));
+    palette.addEventListener('change', () => settings.setPalette(palette.value));
+    tone.addEventListener('change', () => settings.setTone(tone.value));
+    texture.addEventListener('change', () => settings.setTexture(texture.value));
+    cursor.addEventListener('change', () => settings.setCursor(cursor.value));
+    pointerMark.addEventListener('change', () => settings.setPointerMark(pointerMark.value));
+    window.addEventListener('fieldworkappearance', syncAppearance);
+
+    const commands = {
+      open: () => picker.click(),
+      save: saveDraft,
+      download: downloadText,
+      select: () => { body.focus(); body.select(); },
+      date: () => {
+        body.setRangeText(new Date().toLocaleDateString(), body.selectionStart, body.selectionEnd, 'end');
+        body.focus();
+        changed();
+      },
+      appearance: () => { syncAppearance(); appearance.showModal(); },
+      help: () => document.querySelector('#help').showModal()
+    };
+
+    function closeMenus(except) {
+      for (const group of groups) if (group !== except) group.open = false;
+    }
+    document.addEventListener('click', event => {
+      const group = event.target.closest('.menu-group');
+      const button = event.target.closest('[data-command]');
+      if (button) {
+        if (group) group.querySelector('summary').focus();
+        closeMenus();
+        commands[button.dataset.command]();
+      } else {
+        closeMenus(group);
+      }
+    });
+    document.addEventListener('focusin', event => closeMenus(event.target.closest('.menu-group')));
+
+    document.addEventListener('keydown', event => {
+      if ((event.ctrlKey || event.metaKey) && !event.altKey && !event.shiftKey && event.key.toLowerCase() === 's') {
+        event.preventDefault();
+        saveDraft();
+        return;
+      }
+      const group = event.target.closest('.menu-group');
+      if (!group) return;
+      const summary = group.querySelector('summary');
+      if (event.key === 'Escape') {
+        group.open = false;
+        summary.focus();
+      } else if (['ArrowLeft', 'ArrowRight'].includes(event.key)) {
+        event.preventDefault();
+        const step = event.key === 'ArrowRight' ? 1 : -1;
+        const next = groups[(groups.indexOf(group) + step + groups.length) % groups.length];
+        next.open = group.open;
+        closeMenus(next);
+        next.querySelector('summary').focus();
+      } else if (['ArrowUp', 'ArrowDown'].includes(event.key)) {
+        event.preventDefault();
+        group.open = true;
+        const options = [...group.querySelectorAll('button')];
+        const i = options.indexOf(event.target);
+        const next = event.key === 'ArrowDown' ? i + 1 : (i < 0 ? options.length - 1 : i - 1);
+        options[(next + options.length) % options.length].focus();
+      }
+    });
+    window.addEventListener('beforeunload', event => {
+      if (!dirty) return;
+      event.preventDefault();
+      event.returnValue = true;
+    });
+  </script>
+</body>
+</html>

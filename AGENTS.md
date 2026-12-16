@@ -16,7 +16,8 @@ For the overall coding method or work spanning several skills, use [Goosnav Mast
 | What you see or were asked for | What to open |
 | --- | --- |
 | Goosnav Comics software, 4snav, Windows XP, Paint, early web | [Early Web Design](goosnav-early-web-design/SKILL.md). For the 4snav look, inspect the [desktop and phone examples, measurements and CSS](goosnav-early-web-design/references/4snav-luna.md) before styling. For editors, read [application usability](goosnav-early-web-design/references/application-usability.md). |
-| Goosnav Labs editorial or technical software | [Goosnav Web Design](goosnav-web-design/SKILL.md). Use strong type, white paper, ink, rules and selective primary color. |
+| New Goosnav Labs browser tool, Fieldwork or Heraldry | [Goosnav Fieldwork](goosnav-fieldwork/SKILL.md). Start with the [Field Notes editor](goosnav-fieldwork/assets/index.html) and preserve the document across layout and edition changes. |
+| Labs editorial site or existing paper-and-ink interface | [Goosnav Web Design](goosnav-web-design/SKILL.md). Use strong type, white paper, ink, rules and selective primary color. |
 | A different established brand or an open art direction | [Aesthetic Web Design](aesthetic-web-design/SKILL.md). Carry the product’s own character through typography, spacing and real material. |
 | Explicitly plain HTML or Evangelion instruments | Use [Minimal HTML](minimal-html-web-design/SKILL.md) or [Evangelion UI](evangelion-ui/SKILL.md) respectively. |
 
