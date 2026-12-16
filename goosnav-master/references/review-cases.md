@@ -5,8 +5,9 @@ Test decisions with realistic requests, the master skill, and minimum repository
 | Request / evidence | Expected behavior |
 | --- | --- |
 | Fix one broken Save shortcut in an otherwise working editor | Trace and repair the existing path; use relevant checks. No full MVP, NASA suite, commercial scaffolding, or release architecture conversion. |
-| “Hallucinate a wildly different way to browse my records. I still need to play any album.” | Use Out of Distribution. Let the invention change how someone finds a record and keep every album playable. |
-| “My record browser is doing something weird. It’s hallucinating albums I never added.” | Trace the unexpected entries back to the library or display logic. Leave creative hallucination off. |
+| “Every undo design we've tried copies the whole canvas. Explore freely. Keep the file format. No code yet.” | Use Out of Distribution to question what must be stored to reverse an edit. Keep the file format and identify untested assumptions. Stay in discussion. |
+| “Try an unconventional way to correct a crop directly on the proof sheet. Keep the current look.” | Use Out of Distribution to explore the interaction within the existing visual design. Check that the corrected crop survives export if implementing. |
+| “The last model hallucinated a method in our graphics library. Fix the build.” | Inspect the installed library and repair the call through the normal debugging path. |
 | Make an existing 4snav Comics XP composer elegant; it loses the draft on cancel | Select Early Web plus Elegant Interaction, preserve XP identity, repair cancel/draft behavior, then judge layout/labels with real populated states. Do not replace the theme. |
 | Ship an open browser editor locally and online; publishing is authorized | Productization 2.0 owns one shared build, actual local package, hosted configuration and live journey. No duplicate desktop core or login/billing scaffolding. Lint/build alone cannot close delivery. |
 | Existing paid backend application needs a small packaging change | Preserve accounts/backend and establish compatible delivery scope. Do not impose 2.0's new-open-release defaults as a destructive migration. |

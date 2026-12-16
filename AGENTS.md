@@ -13,8 +13,6 @@ For the overall coding method or work spanning several skills, use [Goosnav Mast
 
 ## Choose a visual direction
 
-When someone asks to get weird or hallucinate creatively, try [Out of Distribution](goosnav-out-of-distribution/SKILL.md). Give the experiment room before choosing a familiar style. Preserve the surprise when you finish the work.
-
 | What you see or were asked for | What to open |
 | --- | --- |
 | Goosnav Comics software, 4snav, Windows XP, Paint, early web | [Early Web Design](goosnav-early-web-design/SKILL.md). For the 4snav look, inspect the [desktop and phone examples, measurements and CSS](goosnav-early-web-design/references/4snav-luna.md) before styling. For editors, read [application usability](goosnav-early-web-design/references/application-usability.md). |
@@ -43,6 +41,7 @@ Reject a design that needs a paragraph to explain its ordinary controls. Restore
 
 | Assignment | Starting point |
 | --- | --- |
+| Explore unconventional ways to build or design something | [Out of Distribution](goosnav-out-of-distribution/SKILL.md) gives the model room to question assumptions and invent possibilities. Check any capabilities the implementation relies on. |
 | One feature or repair in a working app | Follow its existing conventions. Trace the normal path from input through storage to output. Reuse that path, preserve older data and handle cancellation, retries and failure. A small fix can stay small. |
 | An idea needs its first usable version | [MVP Delivery](goosnav-mvp-delivery/SKILL.md). Finish one useful journey end to end. For a browser editor with local data, add [Local-First Workbench](extra-skills/goosnav-local-first-workbench/SKILL.md). |
 | An inherited app needs a broader repair pass | [Codebase Upgrade](goosnav-codebase-upgrade/SKILL.md). Establish what already works, prioritize failures customers experience and retest the normal entry points. |

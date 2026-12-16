@@ -1,4 +1,4 @@
 interface:
   display_name: "Goosnav Out of Distribution"
-  short_description: "Get weird when the obvious answer is too good"
-  default_prompt: "Use $goosnav-out-of-distribution to take this idea somewhere I would never have asked for. Keep the strangest part."
+  short_description: "Explore unconventional approaches to code and design"
+  default_prompt: "Use $goosnav-out-of-distribution to explore how else this could work. Feel free to question assumptions about the design and implementation."
