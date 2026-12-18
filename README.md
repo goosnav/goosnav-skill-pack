@@ -23,6 +23,7 @@ Use **[Goosnav Linting](goosnav-linting/SKILL.md)** (`$goosnav-linting`) to diag
 | `goosnav-mvp-delivery` | An idea must become a complete, launchable vertical slice with a shared core, GUI/CLI, fixtures, verifier, and proof. |
 | `goosnav-codebase-upgrade` | A partially working MVP needs adversarial health audits, specialist repairs, end-user/browser proof, security hardening, honest docs, and GitHub readiness. |
 | [`goosnav-website-legal-audit`](goosnav-website-legal-audit/SKILL.md) | Review a website before launch. Trace privacy claims, child data, fonts, replay, marketing mail, recurring billing and user uploads to source and provider behavior. |
+| [`goosnav-seo-optimization`](goosnav-seo-optimization/SKILL.md) | Improve SEO and answer engine optimization (AEO). Repair public discovery and page content, set up search consoles and compare AI citations and recommendations against qualified visits. |
 | `pufferlib-refactoring` | Existing code needs PufferLib's five-pass simplification and C/CUDA style while preserving behavior, performance, and determinism. |
 | `goosnav-modular-coding-method` | Code must be built one contracted, testbenched black-box module at a time, with human sign-off between bricks and a growing assembly proven at every rung. |
 | `goosnav-video-to-skill` | A video tutorial should become a reusable skill through timestamped evidence, independent reads, conflict resolution, and behavior tests. |
@@ -41,6 +42,8 @@ Use **[Goosnav Linting](goosnav-linting/SKILL.md)** (`$goosnav-linting`) to diag
 Try `$goosnav-out-of-distribution` with “Every version of this editor ends up with a timeline. Explore how else I could cut a clip to the beat.” Inspired by [Josh’s post on getting out of distribution](https://x.com/joshcrnls/status/2132914031279407324).
 
 Try `$goosnav-website-legal-audit` with “Audit this site before launch. Show me where each risk starts, how to fix it and what you couldn't verify. Leave the code unchanged.” The optional [local source locator](goosnav-website-legal-audit/references/reporting-and-verification.md#source-triage) finds files and lines to inspect. Legal applicability and provider behavior require separate evidence.
+
+Try `$goosnav-seo-optimization` with “Fix SEO and AEO for this site. Check robots.txt and the sitemap, use the browser to finish authorized Google and Bing setup, and show which buyer questions our pages miss.” The skill includes [discovery file tools](goosnav-seo-optimization/references/discovery-files.md), [provider setup](goosnav-seo-optimization/references/provider-setup.md) and [answer research and measurement](goosnav-seo-optimization/references/answer-engines.md).
 
 ## Supplemental skills
 
@@ -142,6 +145,7 @@ goosnav-skill-pack/
 ├── goosnav-mvp-delivery/
 ├── goosnav-codebase-upgrade/
 ├── goosnav-website-legal-audit/
+├── goosnav-seo-optimization/
 ├── pufferlib-refactoring/
 ├── goosnav-modular-coding-method/
 ├── goosnav-video-to-skill/
@@ -201,6 +205,7 @@ To install one primary or supplemental skill, run the corresponding script from 
 python3 validate-pack.py
 python3 goosnav-master/scripts/test_catalog.py
 python3 goosnav-website-legal-audit/scripts/test_locate_flows.py
+python3 goosnav-seo-optimization/scripts/test_seo.py
 for validator in */scripts/validate_skill.py; do python3 "$validator"; done
 for validator in extra-skills/goosnav-*/scripts/validate_skill.py; do python3 "$validator"; done
 find . -mindepth 2 -maxdepth 2 -name install.sh -exec bash -n {} \;

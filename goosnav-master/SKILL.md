@@ -37,6 +37,7 @@ The [complete skill map](references/skill-map.md) covers every skill shipped in 
 | Idea to first working journey | `goosnav-mvp-delivery`; add a visual family for UI and `goosnav-linting` for static quality. Use `goosnav-local-first-workbench` when persistent local workflows are part of the contract. |
 | Broad repair of an inherited application | `goosnav-codebase-upgrade` owns triage, repairs, and evidence. Use design/lint specialists for its concrete findings; preserve the existing product. |
 | Website legal or liability review | Use `goosnav-website-legal-audit` to check privacy promises and the six conditional launch risks. Separate observed behavior, applicable law, authorized repairs and owner decisions. |
+| SEO, AEO, GEO or search engine setup | Use `goosnav-seo-optimization` for robots.txt, sitemaps, search appearance, buyer-question research and hands-on console setup. Preserve private routes and verify each provider outcome separately. |
 | Browser app delivered locally and on the web | `goosnav-software-productization-2-0` owns the release: one app/build, consumer local package, hosted readiness, and live verification when publishing is requested. |
 | Original M1a/Python distribution or an existing gated productization plan | `goosnav-software-productization`; do not combine its release architecture and milestones with 2.0 by default. |
 | Formal specification before code | `nasa-v-model`; the deliverable is a traceable specification and verification plan, not an implementation. |
@@ -74,7 +75,7 @@ Repeat this loop for the remaining authorized work. Do not turn its stages into 
 
 Use orchestration for genuinely separable authorized agent work, and parent verification to reconcile the combined diff and evidence. Serial work is preferable for shared contracts and small tasks. Worker claims are inputs to verification, not proof. Use slow-turn retrospectives for recurring measured delays, not to remove required checks. Use heartbeat workflows only for requested recurring work with a stop condition.
 
-Content, simulations, intake review, and revenue validation each own specialist outcomes listed in the map. They do not become prerequisites for ordinary code. An available security, sector-specific privacy, SEO, accessibility, platform, or document skill may be relevant to the actual product/request; discover and read it when needed. Do not invent a bundled dependency or treat a quiet privacy link as a substitute for truthful disclosures and secure data handling.
+Content, simulations, intake review, and revenue validation each own specialist outcomes listed in the map. They do not become prerequisites for ordinary code. An available security, sector-specific privacy, accessibility, platform, or document skill may be relevant to the actual product/request; discover and read it when needed. Do not invent a bundled dependency or treat a quiet privacy link as a substitute for truthful disclosures and secure data handling.
 
 ## Find skills without depending on one installation layout
 

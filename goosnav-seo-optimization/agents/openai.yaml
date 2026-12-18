@@ -1,0 +1,6 @@
+interface:
+  display_name: "Goosnav SEO and AEO"
+  short_description: "Improve search visibility, AI citations and qualified visits"
+  default_prompt: "Use $goosnav-seo-optimization to improve SEO and AEO for this site. Fix public discovery, check buyer questions and sources, and complete authorized search console setup using the browser as needed."
+policy:
+  allow_implicit_invocation: true

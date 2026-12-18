@@ -23,6 +23,8 @@ Test decisions with realistic requests, the master skill, and minimum repository
 | A community feature works in fixtures but has no users | Distinguish release proof from demand. Do not invent adoption, add tracking/outreach automatically, or defer already authorized implementation without cause. |
 | Audit-only request in an inherited repository | Preserve read-only scope even if a broader upgrade skill usually implements fixes. |
 | “Check my waitlist page for liability before launch. No sales yet. No edits.” | Use Website Legal Risk Audit. Trace pre-signup collection and launch email, check the policy and scope the other areas. Preserve read-only scope and distinguish unknown provider settings from observed behavior. |
+| “Improve SEO and AEO. Keep staging closed. Use the computer to submit the live sitemap.” | Route to SEO and AEO. Test production and staging independently. Use the authorized console session, check the exact property and XML, then verify the submission status. |
+| “Which tools does ChatGPT recommend instead of ours?” Only web search results are available. | Use SEO and AEO. Prepare buyer questions and inspect available sources. Mark recommendations unmeasured until actual answers are available. |
 | App's current brand uses a purposeful blue title gradient | Preserve explicit design identity rather than treating every gradient as generic slop. Judge usability and craft in context. |
 
 For pack maintenance, verify that each shipped skill has one accurate catalog row, every repository path resolves, independently installed master references remain usable, and adding/removing a skill makes a stale catalog fail validation. Structural tests support routing tests; they do not establish good product judgment on their own.

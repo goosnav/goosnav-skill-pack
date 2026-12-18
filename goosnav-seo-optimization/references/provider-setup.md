@@ -1,0 +1,29 @@
+# Hands-on search setup
+
+When setup is requested, carry it out through the available connection, supported CLI or API. **If a step needs a human-facing interface, use the computer and the authorized browser session.** Read the live controls and finish the step there before handing it back. For an audit, inspect only. Do not connect unrelated accounts, change DNS, deploy, submit URLs or send messages outside the user's authorization.
+
+## Work in the right account
+
+1. Confirm the production origin, account, organization and property scope against the site. Check existing verification, inherited settings and previous submissions first. Record the prior state of settings you will change. Never claim an unrelated site or create a duplicate property merely to get access.
+2. Use the narrowest authorized method. Keep verification material out of reports. Preserve existing verification files, tags and DNS records. For required personal sign-in, MFA, consent or CAPTCHA, use the environment's secure handoff. Never request passwords or bypass access controls. Resume by checking the selected property again.
+3. Act in the live UI when the connector lacks a control. After saving, reload or reopen the report and record the actual state, time and errors. If an action times out, check history before retrying. Distinguish a draft, saved setting, pending verification, accepted submission, successful fetch and indexed page. Leave a precise next action only for a real blocker. Complete independent local work.
+
+## Google Search Console
+
+- Open [Search Console](https://search.google.com/search-console) and select the matching property. A domain property covers subdomains and protocols and requires DNS verification. A URL-prefix property covers its specific protocol, host and path prefix. Choose the right scope. For authorized [ownership verification](https://support.google.com/webmasters/answer/9008080), use the offered method. Add the exact new DNS record without replacing existing entries, or publish the issued verification file or tag where supported. Confirm the public result, return to Verify, and preserve the proof for later rechecks. Propagation pending is a valid outcome.
+- Inspect Page indexing, manual actions, security issues and the [robots.txt report](https://support.google.com/webmasters/answer/6062598) where available. Compare the console's last fetch to the actual deployed file. Investigate stale caches or conflicting CDN rules.
+- Fetch the deployed sitemap first. In [Sitemaps](https://support.google.com/webmasters/answer/7451001), check for an existing submission and its last read. Supply the correct remaining path or full URL as the UI requires. Submit when needed and authorized. Check status, discovered URLs, parse or fetch errors. Correct the cause before resubmitting.
+- Inspect the homepage, highest-value changed URL and a representative deep page using [URL Inspection](https://support.google.com/webmasters/answer/9012289). Compare indexed and live views, selected canonical, fetch access, HTML, screenshot and blocked assets. Request indexing selectively for eligible changed pages when authorized. Record pending work. A live test cannot establish inclusion.
+- Check **Settings → Search generative AI** if available. Inspect [effective inclusion and parent inheritance](https://support.google.com/webmasters/answer/16908024) for the relevant scope. Preserve deliberate exclusions. Check affected children before any authorized change. Review the [generative AI performance report](https://support.google.com/webmasters/answer/16984139) where available alongside ordinary Search performance. Record available metrics, filters and dates. An unavailable report is not zero traffic.
+
+## Bing Webmaster Tools
+
+Open [Bing Webmaster Tools](https://www.bing.com/webmasters/). Follow [Microsoft’s setup guide](https://blogs.bing.com/webmaster/2025/6/Start-Using-Bing-Webmaster-Tools-to-Improve-Your-Site-Visibility/). Select the existing site. If verification is needed, use an offered site-specific method or authorized Search Console import. Review permissions and selected sites before linking accounts. Check for imported sitemaps before adding one. Open Sitemaps, inspect fetch results and use URL Inspection on priority pages. Check crawl issues, links and search performance. Where available, inspect [AI Performance](https://blogs.bing.com/webmaster/2026/2/Introducing-AI-Performance-in-Bing-Webmaster-Tools-Public-Preview/) for cited pages and grounding queries. Keep these provider metrics separate from manually sampled answers.
+
+For frequently changing public URLs, check whether the CMS already supports [IndexNow](https://www.indexnow.org/documentation). If appropriate and authorized, verify ownership and key location, send only actual additions, updates or deletions on that host, check response codes and avoid duplicate notifications. Never send private URLs. An acknowledged notification does not guarantee indexing.
+
+## Other surfaces when relevant
+
+- Inspect CMS SEO settings, templates, publication state, edge redirects, bot controls and cached responses if delivered behavior contradicts the repo. Make the narrowest authorized change and retest the public URL. Avoid global security bypasses.
+- For a real eligible local business, verify its [Business Profile](https://www.google.com/business/) against owner-approved name, location or service area, hours, phone and destination. For commerce, review [Merchant Center](https://merchants.google.com/) feeds, disapprovals, variants, currency, availability and landing-page parity. Do not create duplicate listings or invent addresses, reviews or stock.
+- Use existing analytics and conversion events when available. Check that the intended action records once without sending personal information. Keep production test purchases and new tracking outside the work unless explicitly authorized.

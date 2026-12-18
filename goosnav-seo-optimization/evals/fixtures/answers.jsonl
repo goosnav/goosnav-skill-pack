@@ -1,0 +1,4 @@
+{"run":"demo","engine":"fictional-a","id":"q1","question":"Which preview tools work offline?","status":"answered","recommended":["Cedar","cedar"],"mentioned":["Oak"],"citations":["https://press.example.invalid/test","https://press.example.invalid/test#offline","https://press.example.invalid/guide"],"evidence":"synthetic sample A1"}
+{"run":"demo","engine":"fictional-a","id":"q2","question":"What can I use without a login?","status":"answered","recommended":[],"mentioned":["Cedar"],"citations":["https://press.example.invalid/test"],"evidence":"synthetic sample A2"}
+{"run":"demo","engine":"fictional-b","id":"q1","question":"Which preview tools work offline?","status":"answered","recommended":["Oak"],"mentioned":[],"citations":["https://press.example.invalid/test"],"evidence":"synthetic sample B1"}
+{"run":"demo","engine":"fictional-b","id":"q2","question":"What can I use without a login?","status":"unavailable","evidence":"synthetic outage"}
