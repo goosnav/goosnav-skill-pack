@@ -31,7 +31,7 @@ Use **[Goosnav Linting](goosnav-linting/SKILL.md)** (`$goosnav-linting`) to diag
 | `content-principles` | Reels, TikTok, Shorts, social posts, and brief ads need psychologically compelling writing without recycled hook formulas or invented specifics. |
 | [`goosnav-out-of-distribution`](goosnav-out-of-distribution/SKILL.md) | You want to explore unconventional approaches to code or design. Let the model imagine capabilities freely, then test the ideas that depend on them. |
 | `nasa-v-model` | An idea must become a complete, traceable specification suite (ConOps → requirements → architecture → detailed design → V&V, with a traceability matrix) before anyone writes code. |
-| `aesthetic-web-design` | A web page or app must look genuinely good and intentional — not generic AI/template "slop." Owns art direction, type, color, spacing, and polish. |
+| `aesthetic-web-design` | A web page or app needs deliberate art direction and intuitive controls. Fix unclear grouping, placement and symbols before adding explanatory text; remove AI filler while retaining useful labels and meaning. |
 | [`goosnav-fieldwork`](goosnav-fieldwork/SKILL.md) | Build a new Goosnav Labs browser tool or adapt the Fieldwork and Heraldry editions with the bundled editor, controls, fonts and icons. |
 | `goosnav-web-design` | A Labs site or existing interface needs the editorial style with strong type, paper and ink, crisp rules, and purposeful primary-color accents. |
 | `goosnav-elegant-interaction` | A working UI needs the Goosnav Steve Jobs-style simplification pass. Decide which steps, titles and labels earn space within the existing visual identity. |

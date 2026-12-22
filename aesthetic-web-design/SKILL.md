@@ -7,7 +7,7 @@ description: >-
   product UI, or any time the user says "make it beautiful", "make it look good/premium/polished",
   "not generic", "not templated", "distinctive", "high-end", "modern", "clean but not boring", or
   reacts that something looks "AI-generated", "cheap", or "like every other site". Covers art
-  direction, type, color, spacing, layout, components, motion, and a final polish pass. Produces
+  direction, type, color, spacing, intuitive controls, excessive explanatory text, and polish. Produces
   CSS/HTML (framework-agnostic; works with plain CSS, Tailwind, or any stack). Pair with a component
   library skill for implementation; this skill owns the taste and the decisions.
 ---
@@ -52,25 +52,49 @@ stop and reconsider:
 - Tailwind's default `gray-*` / `blue-500` palette used raw.
 - Emoji as iconography; hero copy that says "Build faster. Ship smarter." and means nothing.
 - Uniform 60-70% opacity "muted" text everywhere instead of a real type hierarchy.
+- Eyebrow + heading + subtitle + helper paragraph around an ordinary control, or instructions
+  added to compensate for unclear grouping, placement, symbols, or state.
 
 None of these are *illegal* — they're just what "no decision was made" looks like. Quality comes from
 the opposite: a chosen typeface with intent, a committed palette, a real spatial system, one clear
 focal point, and details that reward a second look.
 
-## Text is part of the interface
+## Make the interface communicate before adding explanation
 
-For repeated-use tools, remove copy that explains what labels and layout already make clear.
-Avoid possessive headings, repeated breadcrumbs, duplicate status messages, generic taglines,
-and process narration above the actual work. Name the active object once. Put optional detail
-in context or Help; keep required labels, errors, format constraints, and sample-data disclosure.
-Before delivery, delete each line whose absence does not impair a decision or action.
-Judge the result by how directly users can work, not by how much text fills the layout.
+Every visible phrase must help someone identify, decide, act, or recover. Treat explanatory
+copy as a design decision, not the default way to fill a screen or repair a confusing control.
+For each proposed instruction, first identify the missing cue: grouping, alignment, proximity,
+position, shape, a familiar symbol, or a visible state. Fix that cue within the authorized scope.
+Do this **before** polishing type and color, including when building a new screen.
+
+Remove duplicate headings, obvious instructions, motivational filler, and narration of adjacent
+controls. Close their gaps; leave useful empty space empty. Do not replace every deleted sentence
+with an icon, badge, tooltip, or help panel. Put implementation explanations in developer notes
+or the handoff. Keep actual user content, names, facts, units, consent, consequences, constraints,
+and actionable errors where people need them.
+
+Use a familiar symbol alone only when its meaning is clear at the actual size and location,
+without hover. Preserve an accessible name, semantic grouping, focus, and a usable target.
+Keep a short visible word when it distinguishes outcomes; a speech bubble alone cannot reliably
+distinguish Reply from Read comments. Color, shape, position, and tooltips must not be the only
+way to understand required information. Fewer words are useful only if the task stays clear.
+
+Read [Design before copy](references/design-before-copy.md) for the decision sequence, examples,
+and recognition checks. Apply it to the rendered screen, dialog, or export, not just its strings.
+For deeper interaction repair, use `goosnav-elegant-interaction` when available; this principle
+also works when this skill is installed alone. Respect a styling-only or frozen-copy scope:
+report a needed behavior/content change without silently expanding the assignment.
 
 ## Workflow
 
 Do these in order. Direction before pixels — skipping to components is how you end up with slop.
 
 ### 1. Establish a direction (before any CSS)
+
+Start with one concrete user task. Sketch its controls, content, grouping, and states without
+ornamental explanation. If the path requires a paragraph to decipher, repair the structure
+before decorating it. Keep the shortest necessary labels and specific guidance. A direction
+statement belongs in working notes, not as an automatic tagline on the product.
 
 Pick a **reference and a mood** and write it down in one line: e.g. *"editorial print magazine — big
 serif display, generous margins, one ink color + paper"* or *"technical/industrial — mono labels,
@@ -141,6 +165,9 @@ Great design is separated from good design in the last 10%. Walk the page and fi
 - Optical alignment (icons/text often need a nudge past mathematical centering).
 - Consistent corner radii, border weights, and shadow across every component.
 - Real content, not lorem — bad copy makes good layout look bad.
+- Text and recognition: inspect each phrase in the populated view. Remove redundant narration,
+  repair unclear visual relationships, and keep distinguishing labels. Check narrow layouts and
+  the actual task without coaching; screenshots alone do not establish comprehension.
 - Empty, loading, error, and hover/focus states actually designed.
 - Responsive: the type scale and spacing should *shrink sensibly*, not just reflow. Check ~375px and a
   wide viewport.
@@ -160,6 +187,10 @@ Great design is separated from good design in the last 10%. Walk the page and fi
 
 ## Reference files
 
+- [Design before copy](references/design-before-copy.md) — replace explanatory patches with
+  clearer relationships and controls; keep the words that resolve real ambiguity.
+- [Copy review cases](references/copy-review-cases.md) — maintainer scenarios for testing these
+  decisions, including unfamiliar icons, essential guidance, and restricted edit scope.
 - `references/anti-slop.md` — the detailed catalog of slop tells and their fixes, plus concrete
   non-generic typeface pairings, palette recipes, and a type-scale table. Read before designing.
 - `references/starter-tokens.css` — a ready-to-adapt CSS custom-property system (type scale, tinted
@@ -176,7 +207,12 @@ Before calling a design done, confirm:
 - [ ] The palette has clear roles and sufficient contrast; follow the supplied brand's neutral and accent rules, or use one neutral family with restrained accents when none exists.
 - [ ] All spacing comes from one scale; groups use proximity to show relationship.
 - [ ] There is exactly one primary focal point per view.
-- [ ] Routine chrome contains no redundant headings, labels, instructions, or success narration.
+- [ ] Each visible phrase earns its place in the actual task; ornamental explanation and duplicate
+  narration are removed without filling their space with new decoration.
+- [ ] Grouping, placement, shape, symbols, and state communicate their intended relationships.
+  The narrow/touch view remains understandable without hover, coaching, or a paragraph of help.
+- [ ] Essential labels, units, consequences, errors, disclosures, accessible names, and user
+  content remain. Uncertain recognition is reported, not called proven usability.
 - [ ] Radius, border, and shadow are consistent across components.
 - [ ] Motion is fast, purposeful, and respects `prefers-reduced-motion`.
 - [ ] None of the anti-slop tells from `references/anti-slop.md` are present unintentionally.

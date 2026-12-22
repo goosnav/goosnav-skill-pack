@@ -19,8 +19,14 @@ the fix, plus concrete starting points (typefaces, palettes, scale) that skip th
 | Raw Tailwind `gray-*`/`blue-500` | The signature "untouched defaults" palette | Custom tinted neutral ramp + chosen accent |
 | Vague hero copy ("Build faster. Ship smarter.") | Says nothing, could be any product | Specific, concrete copy; the words are part of the design |
 | Redundant workspace copy (“Your list,” “Everything stays together,” repeated breadcrumbs) | Makes users read what the interface already shows | Delete it; use the active object name, direct controls, and actual results |
+| Instructions explaining a badly grouped control or an action detached from its object | Prose compensates for a missing visual relationship | Fix placement, grouping, alignment, shape, or state first; keep only the words needed for a real ambiguity |
+| Eyebrow + title + subtitle + helper paragraph for a routine task | Repeats one idea and pushes the work down the screen | Keep the necessary name/action and actual content; close the gaps without adding replacement decoration |
+| Every deleted sentence becomes an icon, tooltip, or badge | Moves clutter and often makes meaning harder to discover | Delete redundant meaning outright; use familiar symbols selectively and retain distinguishing labels |
 | Persistent “complete” panels beside finished results | Old process detail displaces the work | Hide routine completion; retain failures and optional activity history |
 | Icon + heading + paragraph, ×N, forever | One rhythm repeated flattens the page | Alternate section shapes; break the pattern intentionally |
+
+Use [Design before copy](design-before-copy.md) before choosing typography and decoration.
+Removing narration is not a reason to remove user content, essential guidance, or disclosures.
 
 ## Non-generic typeface pairings
 
