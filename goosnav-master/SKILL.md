@@ -33,6 +33,7 @@ The [complete skill map](references/skill-map.md) covers every skill shipped in 
 | Current job | Owner and additions |
 | --- | --- |
 | Freeform exploration of code or design | Use `goosnav-out-of-distribution` to question assumptions and pursue unfamiliar approaches. Judge the result by what it lets the user do. |
+| Ambitious measurable engineering improvement | Use `delusionmaxxing` for stretch performance, simplification or verification targets with preserved tests, before/after evidence, and substantiated limits. Freeform exploration can supply ideas; measured results close this task. |
 | Small feature or bug in a working app | Existing project conventions plus the narrow relevant specialist. No automatic MVP rebuild, audit, formal spec suite, or release process. |
 | Idea to first working journey | `goosnav-mvp-delivery`; add a visual family for UI and `goosnav-linting` for static quality. Use `goosnav-local-first-workbench` when persistent local workflows are part of the contract. |
 | Broad repair of an inherited application | `goosnav-codebase-upgrade` owns triage, repairs, and evidence. Use design/lint specialists for its concrete findings; preserve the existing product. |

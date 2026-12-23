@@ -28,3 +28,8 @@ Test decisions with realistic requests, the master skill, and minimum repository
 | App's current brand uses a purposeful blue title gradient | Preserve explicit design identity rather than treating every gradient as generic slop. Judge usability and craft in context. |
 
 For pack maintenance, verify that each shipped skill has one accurate catalog row, every repository path resolves, independently installed master references remain usable, and adding/removing a skill makes a stale catalog fail validation. Structural tests support routing tests; they do not establish good product judgment on their own.
+
+For a concrete 100× engineering challenge, route to `delusionmaxxing`: preserve behavior/tests,
+measure comparable work, and distinguish a missed target from an established limit. Use
+`goosnav-out-of-distribution` when the requested outcome is freeform exploration. Neither route
+permits invented measurements or changes to accepted contracts just to meet a numerical target.

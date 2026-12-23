@@ -1,0 +1,4 @@
+interface:
+  display_name: "Delusionmaxxing"
+  short_description: "Pursue bold engineering gains and verify the actual result"
+  default_prompt: "Use $delusionmaxxing to pursue an ambitious improvement in this code, preserve existing tests and behavior, and measure the result against the original."
