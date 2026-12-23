@@ -1,6 +1,6 @@
 ---
 name: goosnav-web-design
-description: Design and implement core Goosnav Labs websites, software interfaces, utilities, dashboards, and product pages with a white-and-ink editorial frame, strong typography, ruled structure, square controls, and selective primary-color accents. Use for editorial Labs sites, existing paper-and-ink interfaces or a design inspired by goosnav-labs-hq or 3D-comic-engine. Prefer goosnav-fieldwork for new Labs browser tools and the Heraldry edition. Do not apply by default to canonical Comics artwork, explicit early-internet/Windows XP styling, or Evangelion/NERV/MAGI requests.
+description: Design and implement core Goosnav Labs websites, software interfaces, utilities, dashboards, and product pages with a white-and-ink editorial frame, strong typography, ruled structure, square controls, and selective primary-color accents. Use for editorial Labs sites, existing paper-and-ink interfaces or a design inspired by goosnav-labs-hq or 3D-comic-engine. Use goosnav-fieldwork for new Labs tools and all explicit goosnav-labs-design, design-ref.goosnav.com, Fieldwork or Heraldry requests, including websites. Do not apply by default to canonical Comics artwork, explicit early-internet/Windows XP styling, or Evangelion/NERV/MAGI requests.
 ---
 
 # Goosnav Web Design

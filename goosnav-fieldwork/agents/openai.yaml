@@ -1,5 +1,5 @@
 interface:
   display_name: "Goosnav Fieldwork"
-  short_description: "Build compact gray Goosnav Labs workbenches"
+  short_description: "Adapt the Goosnav Labs design family to websites and apps"
   brand_color: "#07554C"
-  default_prompt: "Use $goosnav-fieldwork to build a professional Goosnav Labs app with the shared window, menus, controls, screen font, background options, and optional Heraldry edition."
+  default_prompt: "Use $goosnav-fieldwork to design and implement this website or app in the Goosnav Labs family, choosing the layout and controls for the actual task."

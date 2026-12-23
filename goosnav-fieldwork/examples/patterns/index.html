@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en" data-edition="standard" data-theme="phthalo" data-strip="off" data-strip-preference="auto">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pattern Archive</title>
+  <link rel="icon" href="../../assets/icons/palette.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../../assets/fieldwork.css">
+  <style>
+    body { background: var(--paper); }
+    .window { border: 0; border-bottom: 1px solid var(--line); box-shadow: none; }
+    h1 { display: flex; gap: 9px; align-items: center; margin: auto; padding: 14px 0; font-size: 24px; line-height: 28px; }
+    h1, main { width: min(92%, 864px); margin-inline: auto; }
+    main { padding-block: 16px; }
+    article { margin-bottom: 16px; }
+    .fw-heading { justify-content: space-between; }
+    .fw-heading a { padding: 2px 4px; }
+    .fw-heading span { color: var(--muted); text-transform: none; }
+    article:target { outline: 2px solid var(--accent); }
+    figure { display: grid; grid-template-columns: 1fr 160px; margin: 0; }
+    .repeat { background-repeat: repeat; min-height: 144px; }
+    figcaption { display: grid; justify-items: center; align-content: center; gap: 9px;
+      padding: 12px; border-left: 1px solid var(--line); background: var(--fw-rail); }
+    [hidden] { display: none; }
+    .tile { outline: 1px solid var(--line); outline-offset: 2px; }
+    @media (max-width: 600px), (pointer: coarse) {
+      a { display: inline-flex; align-items: center; min-width: 44px; min-height: 44px; }
+      figure { grid-template-columns: 1fr; }
+      figcaption { display: flex; justify-content: space-between; border: 0; border-top: 1px solid var(--line); }
+      .button { min-height: 44px; }
+      .fw-heading { padding-block: 0; }
+    }
+  </style>
+  <script src="patterns.js" defer></script>
+</head>
+<body>
+  <header class="window"><h1><img src="../../assets/icons/palette.svg" alt="" width="28" height="28">Pattern Archive</h1></header>
+  <main>
+    <article class="panel" id="aster" aria-labelledby="aster-name">
+      <h2 class="fw-heading"><a id="aster-name" href="#aster">Aster</a><span>48 × 48 px</span></h2>
+      <figure>
+        <div class="repeat" role="img" aria-label="Gold and ivory flowers on a dark green lattice."></div>
+        <figcaption>
+          <svg class="tile" role="img" xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48">
+            <title>Aster</title>
+            <rect width="48" height="48" fill="#133f37"/>
+            <path fill="none" stroke="#6c9a6f" stroke-width="2" d="M0 24 24 0l24 24-24 24Z"/>
+            <path fill="#99b770" d="M0 0h12v4h-4v4H4v4H0zm48 48H36v-4h4v-4h4v-4h4zm0-48H36v4h4v4h4v4h4zM0 48h12v-4H8v-4H4v-4H0z"/>
+            <path fill="#fff4d1" d="M21 9h6v8l4-4h4v4l-4 4h8v6h-8l4 4v4h-4l-4-4v8h-6v-8l-4 4h-4v-4l4-4H9v-6h8l-4-4v-4h4l4 4z"/>
+            <path fill="#dd8c24" d="M20 20h8v8h-8z"/><path fill="#ffd665" d="M22 22h4v4h-4z"/>
+          </svg>
+          <a class="button" download="aster.svg" hidden aria-label="Download SVG for Aster"><img src="../../assets/icons/download.svg" width="16" height="16" alt="">Download SVG</a>
+        </figcaption>
+      </figure>
+    </article>
+    <article class="panel" id="tide" aria-labelledby="tide-name">
+      <h2 class="fw-heading"><a id="tide-name" href="#tide">Tide</a><span>48 × 48 px</span></h2>
+      <figure>
+        <div class="repeat" role="img" aria-label="Staggered blue rings with ivory centers."></div>
+        <figcaption>
+          <svg class="tile" role="img" xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48">
+            <title>Tide</title>
+            <rect width="48" height="48" fill="#173c65"/>
+            <defs>
+              <g id="fan" fill="#81b8ce" stroke="#173c65" stroke-width="3">
+                <circle r="23"/><circle r="17" fill="#386e99"/><circle r="11"/><circle r="5" fill="#e3ecdb"/>
+              </g>
+            </defs>
+            <use href="#fan" x="24"/>
+            <use href="#fan" y="24"/><use href="#fan" x="48" y="24"/>
+            <use href="#fan" x="24" y="48"/>
+          </svg>
+          <a class="button" download="tide.svg" hidden aria-label="Download SVG for Tide"><img src="../../assets/icons/download.svg" width="16" height="16" alt="">Download SVG</a>
+        </figcaption>
+      </figure>
+    </article>
+    <article class="panel" id="shuttle" aria-labelledby="shuttle-name">
+      <h2 class="fw-heading"><a id="shuttle-name" href="#shuttle">Shuttle</a><span>48 × 48 px</span></h2>
+      <figure>
+        <div class="repeat" role="img" aria-label="Brick-red and cream bands crossing in alternating directions."></div>
+        <figcaption>
+          <svg class="tile" role="img" xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48">
+            <title>Shuttle</title>
+            <rect width="48" height="48" fill="#e6bc74"/>
+            <path stroke="#8b2727" stroke-width="14" d="M12 0v48M36 0v48"/>
+            <path stroke="#ffefd4" stroke-width="14" d="M0 12h48M0 36h48"/>
+            <path stroke="#8b2727" stroke-width="14" d="M12 5v14M36 29v14"/>
+            <path stroke="#bd5134" stroke-width="2" d="M9 0v29m0 14v5M33 0v5m0 14v29M15 0v29m0 14v5M39 0v5m0 14v29"/>
+            <path stroke="#bf874b" stroke-width="2" d="M0 12h5m14 0h29M0 36h29m14 0h5"/>
+          </svg>
+          <a class="button" download="shuttle.svg" hidden aria-label="Download SVG for Shuttle"><img src="../../assets/icons/download.svg" width="16" height="16" alt="">Download SVG</a>
+        </figcaption>
+      </figure>
+    </article>
+  </main>
+</body>
+</html>

@@ -1,65 +1,50 @@
 ---
 name: goosnav-fieldwork
-description: Build or restyle professional Goosnav Labs software with the Fieldwork interface. Use for compact gray tool windows, classic application menus, illustrated color icons, Compact and Large densities, background patterns, independent title accents or the Heraldry edition, or new Labs tools that should match the shared reference.
+description: Design or implement websites and apps in the Goosnav Labs Fieldwork family. Use when the user points to goosnav-labs-design or design-ref.goosnav.com, asks for Fieldwork or Heraldry, wants a sibling of Photo Explorer or Field Notes, or requests a new Labs software tool. Adapt the shared type, surfaces, controls and behavior to the actual product.
 ---
 
 # Goosnav Labs Fieldwork
 
-Identify the main task, the input it needs and the result the user keeps. Preserve existing data, shortcuts and save behavior.
+Make the product recognizable by its typography, surfaces, controls and behavior, even with the logo covered. Let the work determine the shape of the screen.
 
-## Start from the working example
+Use this family for an explicit [goosnav-labs-design](https://github.com/goosnav/goosnav-labs-design/tree/7ba56128ab8c4bddb38979d200ebc9613b42ed35) request, including a public website. The pack's separate `goosnav-web-design` covers editorial Labs work in the paper-and-ink style. Preserve an established identity unless the brief calls for changing it. A general request to make something elegant leaves the product's visual identity intact.
 
-Open `assets/index.html` in the installed skill. Its File, Edit, View and Help menus operate a small note editor. Read `assets/fieldwork.css` and `assets/appearance.js` for the current component and preference contracts. Include `cursors.css` after app styles and retain its sibling `cursors/` assets. The [live reference](https://design-ref.goosnav.com/) shows a full workbench.
+## Start with the real task
 
-Copy `assets/` into a new project. Preserve relative paths and the bundled font license. In a source checkout, use `../../starter/index.html` with the styles and assets from `../../public/`. Run `python3 build.py` at the repository root to regenerate the preview and downloads. In an existing app, map the window and command roles to its native components. Keep product data outside the layout.
+Inspect the current product, instructions, assets, routes and states. Follow one ordinary journey. Name the thing the person came for, the action they take most, and the result they keep. Preserve existing data, shortcuts, URLs, accessibility and working flows. When asked to build, implement and exercise that journey in the project's stack.
 
-## Choose an edition
+Look at the [Field Notes editor](assets/index.html) and [Pattern Archive website](examples/patterns/index.html) at their rendered size. Compare the [shared CSS](assets/fieldwork.css) with the product-specific layout in each page. The upstream [Photo Explorer](https://design-ref.goosnav.com/) and [interactive guide](https://design-ref.goosnav.com/guide) show browsing and reference reading. The two bundled examples work offline. If rendering is unavailable, inspect their source and disclose the missing visual check.
 
-Use **Fieldwork** for the standard tool window. Choose **Heraldry** to give distinct pane roles recognizable devices. Use the register shield for the working pane, the chevron for the index and the four-point star for the inspector. Pair each device with its text label. Use Argent white or Or gold against Gules red or Azure blue for clear metal/colour contrast. Keep the reading and editing areas quiet and preserve the same document and commands across editions. To start from the download, extract the complete starter ZIP into a project folder. In the installed skill, copy the contents of `assets/` into that folder. Open `index.html?edition=heraldic` or `index.html?edition=standard` to preview either edition directly.
+In working notes, choose the closest example and identify one thing the new product should do differently. For each pane or command, name the user action that needs it. Omit anything whose only purpose is to look like the reference.
 
-Load `heraldry.css` after the app styles and before `cursors.css`. Keep its sibling `heraldry/` assets. Retain the labeled `edition-tabs` group with native buttons using `data-edition-choice="standard"` and `data-edition-choice="heraldic"`. The shared appearance script marks the active choice with `aria-pressed` and updates the root’s `data-edition`. Keep a single copy of the application state across editions.
+| What the person does | Composition that earns its space |
+| --- | --- |
+| Reads, compares or downloads from a public site | Use natural page scrolling, real links, a compact masthead, ruled sections and the actual material up front. Give each item its relevant action. Keep direct URLs and browser navigation. |
+| Converts a file, fills a form or edits one document | Start with one continuous surface. Put inputs next to the result and group common actions within reach. A single useful command can stand on its own. |
+| Browses a collection and acts on the selection | Add navigation only when there are meaningful groups. Add an inspector when people need details while comparing items. A small collection can stay a single list. |
+| Works repeatedly with many commands | Give the canvas or document the remaining viewport. Put frequent actions above it. Group less frequent commands into meaningful menus. Menu and toolbar versions share handlers. Use a status line for real progress, save state or recovery. |
 
-On large plates, hatching conveys the tinctures in a single ink. Use the bundled `*-shield-hatched.svg` files at 52–64 pixels or larger. The build derives them from the color shields. Vertical lines represent Gules, horizontal lines Azure and dots Or. Argent stays blank. [The Heraldry Society, page 10](https://www.theheraldrysociety.com/wp-content/uploads/2018/03/Heraldry-For-Beginners.pdf#page=10).
+A page can link into a tool in the same family. Keep the type, controls and states consistent across that transition. Let the page scroll and the workbench manage its working area. Avoid a generic landing hero, a wall of feature cards, or a compulsory three-pane template.
 
-## Build the work surface
+## Carry the family through the details
 
-- Start in Web application with Compact density. Fill the viewport and give the editor or preview the remaining height. Offer a Density control. In Large, increase control heights, row spacing and pane padding while keeping the same window bounds and text size. Preserve the active document, selection and scroll position during a switch.
-- Offer Computer application as a separate workspace preference. On desktop, place the same app in a framed window with optional wallpaper. Field Notes uses a 640-pixel-wide window in this mode. Both workspaces fill the phone screen. Keep the wallpaper on the surrounding desktop and ship `wallpaper.webp` beside `fieldwork.css`.
-- Use an angular window with narrow controls. Give the area behind the panes a Gray background by default. Inside the workspace, expose the backdrop only between panes with distinct jobs, such as folder navigation and a photo collection, and around their outer edges. The title, fields and body of the same task form one continuous opaque block with solid internal dividers. Offer White and Vellum yellow alternatives. Keep the title accent independent. Reserve a subtle highlight and shadow for edges that separate controls from the work surface.
-- Use the bundled Fieldwork Screen throughout. Set menus, controls and row text at 12 CSS pixels and major headings at 24 pixels in the same family. Let the document or preview occupy the main area. Keep text readable at normal zoom.
-- Give section labels the shared `fw-heading` class for regular uppercase type on solid gray. Underline active navigation and selected text labels.
-- Show the app name once in its title area. Put infrequent commands in File, Edit, View and Help. Place frequent commands in the toolbar and share their handlers with the menus.
-- Keep pointer and keyboard actions equivalent. Use short command labels, visible focus, meaningful disabled states and text labels for unfamiliar icons. Let Escape close a menu or dialog and return focus to its opener.
-- Put related edits beside their result. Report actual save state or recovery actions in the status line. Preserve the work after errors.
-- Keep illustrated command and navigation icons in their original colors. Keep menus, controls, headers and text on solid neutral surfaces. Use the accent in the title strip and optional popup headers. Keep the surrounding surface quiet. Use imagery for the user’s content. Add panes, status information and buttons when they help complete the task.
+- **Type.** Use the bundled Fieldwork Screen regular and bold faces with their [license](assets/fonts/LICENSE.txt). Start at 12px/16px for desktop chrome. Use regular uppercase on solid gray for short pane labels (`.fw-heading`), 24px for a major title when useful, and normal case for reading and data. Give longer text a comfortable measure. Check zoom, glyph coverage and fallbacks.
+- **Surfaces.** Use the shared `--chrome`, `--paper`, `--ink`, `--line` and `--fw-rail` tokens. Keep corners square, borders thin, controls shallowly raised and editable fields inset. Use the neutral primary button treatment. The standard Phthalo accent marks the top edge. Let the product's photos, diagrams, documents or results supply most of the color.
+- **Grouping.** A 3px gap in `.fw-canvas` reveals the backdrop where the job changes, such as collection to inspector. Within a single job keep the title, fields, body and padding opaque and connected by solid rules. Never texture text, inputs or a reading surface. A border on every paragraph obscures these relationships.
+- **Commands.** Use native links for destinations and buttons for actions. Use the bundled illustrated icons in color at small sizes, where they clarify intent. Keep distinguishing words for ambiguous outcomes. Underline current navigation, show selection separately from keyboard focus, and pair each with its semantic state. Replace explanations of obvious controls with better placement. Preserve essential limits, errors and disclosures.
+- **Identity.** Use the target's name, mark, content and verbs. Remove all inherited demo commands, sample records, titles, draft keys and download names. A real product detail, such as a tile shown once beside its repeat, does more than a row of decorative badges.
 
-## Apply appearance settings
+## Choose how much of the shell belongs
 
-Use the shared surface tokens `--chrome`, `--paper`, `--line`, `--pale`, `--light`, `--ink` and `--muted`. Use `--fw-heading-bg` for section headers and `--fw-rail` for navigation. The shared backdrop owns the desktop behind the computer window. Use `--accent` for title color. Load `appearance.js` next to the stylesheet. Set a stable `data-app` identifier and a `data-window-kind` on the root. Field Notes uses `page` because it is a browser document. Subscribe to the `fieldworkappearance` event to synchronize visible controls.
+A static page can use the stylesheet, local fonts and selected icons with ordinary HTML. Keep the existing framework and scope global CSS when embedding. Keep referenced relative asset paths intact. The [site example](examples/patterns/index.html) uses a fixed standard appearance with no preference runtime. Its pattern art is content.
 
-| Setter on `FieldworkAppearance` | Accepted values | Read back |
-| --- | --- | --- |
-| `setEdition(value)` | `standard` (default), `heraldic` | `edition`, root `data-edition` |
-| `setSize(value)` | `compact`, `large` | `size`, root `data-size` |
-| `setWorkspace(value)` | `web` (default), `computer` | `workspace`, root `data-workspace` |
-| `setWallpaper(value)` | `true` (default), `false` | `wallpaper`, root `data-wallpaper` (`on` or `off`) |
-| `setDevice(value)` | `auto`, `desktop`, `mobile` | `device` for preference, `layout` for resolved mode |
-| `setStrip(value)` | `"auto"`, `true`, `false` | `stripPreference` for controls, `strip` for visibility |
-| `setPopup(value)` | `gray` (default), `accent` | `popup`, root `data-popup` |
-| `setPalette(value)` | `gray` (default), `white`, `vellum` | `palette`, root `data-palette` |
-| `setTone(value)` | `phthalo`, `spruce`, `pine`, `ink`, `oxblood` | `tone`, root `data-theme` |
-| `setCursor(value)` | `red-arrow` (Red triangle), `fieldwork` (Register), `system` (System) | `cursor` |
-| `setPointerMark(value)` | `x` (default), `half-x`, `ring` | `pointerMark`, root `data-pointer-mark` |
-| `setTexture(value)` | `plain`, `dots`, `crosses` | `texture` |
+For a full tool or existing Fieldwork shell, follow the [application and appearance reference](references/window.md). Preserve supported preferences and one live document across changes. Add density, desktop framing, wallpaper, custom cursors or appearance controls when requested or useful to the product. A public page needs no File menu, simulated desktop, edition picker or fake close button. A browser page normally has a thin accent edge. Show a close action only for something it can actually dismiss, with a way back to the work.
 
-Preserve the current document, selection and focus while preferences change. Keep editable fields plain. Apply `fw-canvas` to the parent that holds independent panes. Use about 3 pixels of outer padding. Inside one document, place related sections directly against a shared solid divider. The title and body of Field Notes form one opaque document with a neutral interior. Keep text, controls, lists and editors opaque. Put `fw-backdrop` on the body so the shared stylesheet can show the same background behind the computer window when wallpaper is off. Let the shared script resolve Automatic per app. On desktop, Automatic shows the strip for a native host that can close its window, or a closable workspace in Computer application mode. Field Notes is a browser page, so its title strip starts hidden in both workspace modes. Automatic keeps a thin accent line when the strip is hidden. Off removes the line. An explicit strip preference belongs to that app. Wire a `data-host-close` button with an accessible name inside the app title bar. In a native wrapper, expose a trusted `window.FieldworkHost.closeWindow()` before the appearance script loads. Show the close action only when the host provides it. Give every genuine close button a `fw-close` class, the × symbol and an accessible name. The shared class renders a red box with a white cross. In a dialog header, make the button submit its native dialog form or call `dialog.close()`. Preserve edits and return focus to the opener. Popup headers start gray and can use the chosen accent independently of the main title strip.
+Use standard Fieldwork by default. For Heraldry, pair the quill with the working area, chevron with navigation and star with inspection, each beside its label. Use only the roles present. Keep reading areas quiet. Check the selectors in [heraldry.css](assets/heraldry.css) against the new markup. Shield artwork identifies roles and never stands in for commands.
 
-Red triangle is the default desktop cursor. Its hover mark over commands can be X, Half X or Ring. Enable that selector while the Red triangle cursor is selected. Register gives users an offset registration mark, and System follows the platform. Preserve the text cursor inside editable fields. Let touch and forced-color modes use native pointers.
+## Check the result beside the reference
 
-## Fit the mobile task
-
-Use `html[data-layout="mobile"]` for mobile styles so the preview and automatic mode use the same layout. Keep the document as the main surface. Give controls 44-pixel touch targets and editable inputs at least 16-pixel type. Allow menus and toolbars to wrap. Constrain a forced mobile preview on a wide monitor to about 410 pixels. Preserve a user’s draft when resizing or rotating the device.
-
-## Verify the result
-
-Run a complete task with real input. Check the downloaded or saved file. Reload to verify persistence. Try invalid input and unavailable browser storage. Use the menus with a keyboard. Inspect Gray, White and Vellum yellow backgrounds at phone and desktop widths. Measure the outer frame. Compare the complete document, including its title/body divider and editor padding, with the pattern on and off. Its pixels should remain identical. Verify the same backdrop appears behind the framed window with wallpaper off. Check all five accents on the thin accent line and both header treatments. Measure both densities in the same viewport. Check that Web application fills it in both cases and Large gives controls more room. Switch to Computer application, toggle its wallpaper, then return to the same draft in Web application. Check all three device choices, all patterns, host-dependent close behavior, keyboard focus and touch target dimensions.
+1. Compare populated desktop and phone views with the closest example. Cover names, marks and distinctive pictures. The top treatment, type rhythm, pane edges, buttons and selection should still feel related. If only the green line matches, revisit the components. If only the nouns changed, revisit the layout.
+2. At phone width, keep the primary object and action reachable. Collapse secondary panes into a picker or a detail view with a clear return path. Preserve selection, scroll, draft and focus. Allow long labels to wrap. Check 44px touch targets and at least 16px editable text. The shared CSS alone does not supply every mobile rule.
+3. Follow the real path with pointer and keyboard. Check focus, current and disabled states, navigation, cancellation and one relevant failure. Verify the actual destination, downloaded file or reopened work. Check font and icon requests and watch for leaked demo controls. Test applicable appearance changes without losing work.
+4. Report the product-specific choices, what worked and any untested states. Keep that rationale out of the interface. For skill maintenance use the [adaptation cases](references/review-cases.md).
