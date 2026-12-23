@@ -14,16 +14,23 @@
 | 0:00 | Opening post suggests ambitious speed, code-size and testing challenges. | Confirmed interpretation by both readers; only performance is demonstrated. |
 | 0:10–0:18 | 200,000 log lines, 17.4-second baseline, three variants with three fresh sessions each. | Confirmed reading of the experiment's setup. |
 | 0:25–0:40 | Ordinary request reports 24–42×; 100× request reports 49–58× with an impossibility claim. | Confirmed reading of reported results, not independent reproduction. |
-| 0:47–0:53 | Strong target plus unchanged tests, before/after timing, and justification of limits. | Confirmed; these conditions form the skill's core. |
+| 0:47–0:53 | Strong target plus unchanged tests, before/after timing, and justification of limits. | Confirmed for the performance example. |
 | 0:55–0:59 | Selective parsing/aggregation example and reported 104–130× range. | Confirmed; reconsider required work while preserving semantics. |
 
 Here “confirmed” means two independent interpretations of the same footage agree. Full code,
 data, raw timings, environment, complete patches and passing test evidence were not supplied.
 The reel neither establishes universal gains nor isolates which condition caused them.
 
-## Deliberate implementation choices
+## How the pack uses the idea
 
-The following are engineering adaptations, not additional results claimed by the reel:
+The owner's clarification sets the broader goal. An agent can stop at the first acceptable
+result or keep refining an approach that cannot deliver the quality the task deserves. The
+skill asks the agent to imagine a stronger outcome, question what it has taken for granted,
+give a materially different approach a fair trial and finish the best work it can within scope.
+A qualitative comparison can be decisive. The writing, design and analysis cases are pack
+adaptations. The reel illustrates one engineering application.
+
+## Engineering adaptations
 
 | Behavior | Adaptation and acceptance check |
 | --- | --- |
@@ -31,7 +38,7 @@ The following are engineering adaptations, not additional results claimed by the
 | Keep existing tests intact | Preserve assertions, fixtures and coverage; allow additive regression cases that expose new failure risks. |
 | Comparable measurement | Match workload and timing boundaries; reject a cached or partial computation presented as equivalent whole-operation timing. |
 | Evidence for a limit | Separate observed best, bottleneck and a conditional/formal bound. A plateau alone must not become “impossible.” |
-| Bounded iteration | Keep useful verified gains; stop at the target, budget or a material contract decision without inventing success. |
+| Stopping judgment | Check how a gain affects the whole task. Honor agreed limits and preserve useful verified improvements. |
 | Other engineering challenges | Code-size, bug-property and invariant modes extend the opening suggestions; they were not validated by the video experiment. |
 
 The skill is model-independent and installs no provider, profiler, benchmark package or agent

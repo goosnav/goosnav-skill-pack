@@ -20,6 +20,7 @@ State a short route: the current outcome, the owning skill, any necessary design
 ## The philosophy
 
 - **A useful journey before a feature collection.** Ask why someone would open this today, what they can take away on a quiet day, and what could bring them back. Reuse an existing input/output path when a new capability belongs inside it. Keep demand hypotheses separate from implementation proof.
+- **A working first pass can still be mediocre.** Look at the result without your explanation. If a person would still struggle or the work feels interchangeable, question the assumption behind it. Try the most promising alternative where the difference would show and finish the stronger version within scope.
 - **Small, legible changes before speculative machinery.** Prefer the existing architecture and a shared domain core. Keep I/O and environment concerns at boundaries. Define inputs, outputs, failures, and preservation obligations before changing behavior; add infrastructure only when the requested result needs it.
 - **Elegance begins with removing work.** Simplify steps and decisions before polishing labels. Preserve cancellation, retries, drafts, undo, and recovery. Remove narration that no longer helps a decision, while retaining useful names, field labels, constraints, legal disclosures, and specific errors.
 - **Identity is a product decision.** Choose one visual family and carry it across screens, dialogs, and exports. “Clean,” “elegant,” or “Steve Jobs” does not authorize replacing an established Comics XP design with a generic dashboard.
@@ -33,7 +34,7 @@ The [complete skill map](references/skill-map.md) covers every skill shipped in 
 | Current job | Owner and additions |
 | --- | --- |
 | Freeform exploration of code or design | Use `goosnav-out-of-distribution` to question assumptions and pursue unfamiliar approaches. Judge the result by what it lets the user do. |
-| Ambitious measurable engineering improvement | Use `delusionmaxxing` for stretch performance, simplification or verification targets with preserved tests, before/after evidence, and substantiated limits. Freeform exploration can supply ideas; measured results close this task. |
+| “This works but feels generic,” “push further,” or a supposedly impossible goal | Apply `delusionmaxxing` alongside the relevant craft or engineering skill. Challenge the premise, try a serious alternative and finish the best result. Judge it in use. Measure when the goal calls for it. |
 | Small feature or bug in a working app | Existing project conventions plus the narrow relevant specialist. No automatic MVP rebuild, audit, formal spec suite, or release process. |
 | Idea to first working journey | `goosnav-mvp-delivery`; add a visual family for UI and `goosnav-linting` for static quality. Use `goosnav-local-first-workbench` when persistent local workflows are part of the contract. |
 | Broad repair of an inherited application | `goosnav-codebase-upgrade` owns triage, repairs, and evidence. Use design/lint specialists for its concrete findings; preserve the existing product. |

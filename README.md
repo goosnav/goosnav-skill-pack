@@ -18,7 +18,7 @@ Use **[Goosnav Linting](goosnav-linting/SKILL.md)** (`$goosnav-linting`) to diag
 | --- | --- |
 | `goosnav-master` | A project needs the overall Goosnav philosophy, skill selection, coordination and delivery method without applying every workflow to every change. |
 | `goosnav-linting` | Lint or formatting fails, static checks need setup, old lint debt needs a bounded cleanup, or local and CI quality gates disagree. |
-| [`delusionmaxxing`](delusionmaxxing/SKILL.md) | A stretch engineering target needs ambitious alternatives, preserved tests, comparable before/after measurements, and evidence for any claimed limit. |
+| [`delusionmaxxing`](delusionmaxxing/SKILL.md) | The work meets the brief but feels generic, a better result seems out of reach, or you want the agent to push beyond its first good answer. |
 | `goosnav-software-productization` | A working local product needs gated cross-platform distribution, later SaaS/mobile expansion, or the existing M1a launcher protocol. |
 | `goosnav-software-productization-2-0` | A browser-first tool should ship as an open local application and hosted website from one repo/build, with convenient launchers, static hosting, and verified customer workflows. Accounts/payments are a later opt-in development path. |
 | `goosnav-mvp-delivery` | An idea must become a complete, launchable vertical slice with a shared core, GUI/CLI, fixtures, verifier, and proof. |
@@ -76,12 +76,14 @@ release contracts, an asset parity/size auditor, and behavior review cases.
 
 Use `goosnav-video-to-skill` to turn a tutorial into an evidence-backed specification and reusable skill. It works with available video tools and clearly reports missing evidence; it does not bundle or install a video downloader or external-model service.
 
-Use `$delusionmaxxing` for a concrete stretch challenge such as a major speedup or substantial
-simplification. It preserves existing tests, measures the original and final result, and asks
-for evidence behind a claimed limit. It includes [adaptable prompts](delusionmaxxing/references/prompt-patterns.md)
-and an executable synthetic evaluation. [Source notes](delusionmaxxing/references/source-and-scope.md)
-separate the reel's reported experiment from the pack's implementation choices. Use Out of
-Distribution for freeform exploration; Delusionmaxxing adds a measurable target and evidence.
+Use `$delusionmaxxing` when you want an exceptional result in design, writing, analysis or engineering.
+If every revision of a comparison page still makes you flip between tabs, try putting the deciding
+differences side by side. Test it with the hardest pair to tell apart. Carry the winning idea
+through the actual page. Use Out of Distribution for open exploration of possibilities.
+
+See the [prompt examples](delusionmaxxing/references/prompt-patterns.md) and
+[review cases](delusionmaxxing/references/review-cases.md). The [source notes](delusionmaxxing/references/source-and-scope.md)
+explain where the original speed experiment fits.
 
 ## Technical-intake starter
 

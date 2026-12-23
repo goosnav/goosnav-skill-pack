@@ -1,5 +1,17 @@
 # Measurement and limits
 
+Use this reference for quantitative or correctness challenges. Keep the user's actual target,
+inputs, resource limits and required behavior in view. Record the baseline before editing.
+Preserve existing tests, assertions, fixtures and coverage. Fix the implementation when it
+fails. If a test conflicts with the requested contract, surface that conflict separately.
+Add focused regression cases for gaps exposed by a new approach.
+
+Profile the real work. If the same cost dominates each attempt, reconsider the representation,
+the number of passes or what needs to be computed at all. Check whether work that seems
+redundant also validates data or produces required side effects. Try a different hypothesis
+while a credible path remains. Report commands, inputs, actual results, tradeoffs and any
+remaining gap. Label work you could not run as unmeasured.
+
 ## Make comparisons mean the same thing
 
 Prefer the repository's benchmark and profiler. Read them before trusting them. A faster

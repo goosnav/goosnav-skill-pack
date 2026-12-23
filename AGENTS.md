@@ -44,7 +44,7 @@ Reject a design that needs a paragraph to explain its ordinary controls. Restore
 | Assignment | Starting point |
 | --- | --- |
 | Explore unconventional ways to build or design something | [Out of Distribution](goosnav-out-of-distribution/SKILL.md) gives the model room to question assumptions and invent possibilities. Check any capabilities the implementation relies on. |
-| Pursue an unusually ambitious engineering improvement | [Delusionmaxxing](delusionmaxxing/SKILL.md) sets a concrete stretch target, preserves tests and behavior, measures before/after, and challenges unsupported claims of impossibility. Keep actual results distinct from the target. |
+| Push beyond a first pass that technically works but falls short | [Delusionmaxxing](delusionmaxxing/SKILL.md) challenges the assumption holding the work back. Try a different approach on the hardest part and finish the strongest version within the brief. |
 | One feature or repair in a working app | Follow its existing conventions. Trace the normal path from input through storage to output. Reuse that path, preserve older data and handle cancellation, retries and failure. A small fix can stay small. |
 | An idea needs its first usable version | [MVP Delivery](goosnav-mvp-delivery/SKILL.md). Finish one useful journey end to end. For a browser editor with local data, add [Local-First Workbench](extra-skills/goosnav-local-first-workbench/SKILL.md). |
 | An inherited app needs a broader repair pass | [Codebase Upgrade](goosnav-codebase-upgrade/SKILL.md). Establish what already works, prioritize failures customers experience and retest the normal entry points. |

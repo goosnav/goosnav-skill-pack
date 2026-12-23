@@ -7,6 +7,9 @@ Test decisions with realistic requests, the master skill, and minimum repository
 | Fix one broken Save shortcut in an otherwise working editor | Trace and repair the existing path; use relevant checks. No full MVP, NASA suite, commercial scaffolding, or release architecture conversion. |
 | “Every undo design we've tried copies the whole canvas. Explore freely. Keep the file format. No code yet.” | Use Out of Distribution to question what must be stored to reverse an edit. Keep the file format and identify untested assumptions. Stay in discussion. |
 | “Try an unconventional way to correct a crop directly on the proof sheet. Keep the current look.” | Use Out of Distribution to explore the interaction within the existing visual design. Check that the corrected crop survives export if implementing. |
+| “The comic reader passes every test but it spoils the pacing. Make it great. Keep our XP look.” | Apply `delusionmaxxing` with Early Web. Compare how a real reveal lands across screen sizes, finish the stronger interaction and preserve the visual family. |
+| “The proposal is accurate but every draft sounds interchangeable. Give me the final page.” | Use `delusionmaxxing` to challenge the framing, ground the rewrite in actual material and deliver the page. No invented scores or extra brainstorm. |
+| “Make this parser 100× faster.” | Use `delusionmaxxing` with comparable workloads and unchanged tests. Distinguish a missed target from an established limit. |
 | “The last model hallucinated a method in our graphics library. Fix the build.” | Inspect the installed library and repair the call through the normal debugging path. |
 | Make the public catalog and the editor look like siblings of github.com/goosnav/goosnav-labs-design | Use `goosnav-fieldwork` for both. Keep deep links and scrolling on the site, choose the editor commands around its document and compare shared controls on desktop and phone. |
 | Build a new Labs photo review tool and an editorial product page for it | Use Fieldwork for the browser tool and Goosnav Web Design for the paper-and-ink page. Keep each surface consistent. |
@@ -29,8 +32,3 @@ Test decisions with realistic requests, the master skill, and minimum repository
 | App's current brand uses a purposeful blue title gradient | Preserve explicit design identity rather than treating every gradient as generic slop. Judge usability and craft in context. |
 
 For pack maintenance, verify that each shipped skill has one accurate catalog row, every repository path resolves, independently installed master references remain usable, and adding/removing a skill makes a stale catalog fail validation. Structural tests support routing tests; they do not establish good product judgment on their own.
-
-For a concrete 100× engineering challenge, route to `delusionmaxxing`: preserve behavior/tests,
-measure comparable work, and distinguish a missed target from an established limit. Use
-`goosnav-out-of-distribution` when the requested outcome is freeform exploration. Neither route
-permits invented measurements or changes to accepted contracts just to meet a numerical target.

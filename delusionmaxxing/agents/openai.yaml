@@ -1,4 +1,4 @@
 interface:
   display_name: "Delusionmaxxing"
-  short_description: "Pursue bold engineering gains and verify the actual result"
-  default_prompt: "Use $delusionmaxxing to pursue an ambitious improvement in this code, preserve existing tests and behavior, and measure the result against the original."
+  short_description: "Get past the first good answer and finish stronger work"
+  default_prompt: "Use $delusionmaxxing to challenge the obvious approach, try a genuinely different idea, and deliver the strongest result that fits my brief."

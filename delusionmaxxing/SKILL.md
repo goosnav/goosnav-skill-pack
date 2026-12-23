@@ -1,87 +1,46 @@
 ---
 name: delusionmaxxing
-description: Pursue unusually ambitious, measurable software improvements with preserved behavior, unchanged existing tests, and before/after evidence. Use for stretch targets such as major speedups, substantial code reduction, converting bug history into regression properties, or challenging an unsupported engineering limit. Set a bold target, investigate structural changes, and report what was actually achieved.
+description: Push past a merely adequate answer in design, product work, writing, analysis or engineering. Use when the user asks for exceptional work, says the result feels generic or stuck, wants to break out of a local optimum, or challenges a supposed limit. Reconsider the approach, try a serious alternative and finish the strongest result within the brief.
 ---
 
 # Delusionmaxxing
 
-Give the engineering work an ambitious target and make the result answer to evidence. A request
-for a dramatic improvement can reveal a different algorithm, representation, or amount of work
-than a request to tidy the current implementation. Keep that ambition through investigation;
-neither confidence nor a disappointing first attempt establishes what is possible.
+Treat the first version that satisfies the brief as a candidate. It can pass every check and still be forgettable, awkward, or built around the wrong idea. Be ambitious about what the user could get from this exact assignment. Be skeptical of the limits you supplied yourself.
 
-The core method is a stretch target plus three conditions: preserve existing tests, measure the
-original and candidate, and substantiate any claimed limit. The name describes a prompting and
-engineering technique. It does not make invented results acceptable.
+## Imagine the result before accepting the approach
 
-## Set the challenge
+Start with the person on the receiving end. Inspect the real material, their request, any current attempt and the conditions in which they'll use it. **If you had never seen this draft, what would you wish you could give them?** Describe the difference in terms they would notice. For a new project, use the obvious first solution as the comparison. You don't need to build a mediocre version first.
 
-Read the actual code, project instructions, user changes, and relevant callers. Identify the
-unit of work and the observable outcome. Preserve the user's requested target; if it is vague,
-choose a concrete provisional target tied to their task and state it. A 100× example is a
-challenge, not a universal requirement or promised result. A read-only request stays read-only.
+Separate the requirements from the habits. Keep the user's facts, scope, style, permissions, accepted contracts and resource limits. Question the template, default workflow, first explanation, library convention or level of finish you assumed. When a seemingly impossible outcome would be valuable, identify what would have to be true and check it before ruling it out.
 
-Record a compact contract in the existing task notes:
+Look beyond repairing flaws. What could make this particular work worth choosing over an already competent alternative? Find something distinctive in the material and make it central. A type specimen can show a beautiful alphabet. If the buyer is choosing a face for a newspaper, let them see how the same awkward headline breaks at their actual column width. That may be worth more than an entire gallery.
 
-- **Target and scope:** the function, user journey, module, or bug set; metric and representative
-  inputs; desired improvement and relevant resource limits.
-- **Preservation:** outputs, ordering, errors, validation, precision, side effects, persistence,
-  public interfaces, and platform/security guarantees that apply to this change.
-- **Evidence:** the baseline revision/tree, existing tests and benchmark, environment, and the
-  check that would show the improvement is real.
-- **Experiment budget:** a bounded initial round appropriate to the task or the user's limit.
-  Continue promising, distinct experiments within authorized scope; do not retry indefinitely.
+Anchor your judgment in something specific. A standout example, a user's actual complaint, a difficult input or a moment of confusion can reveal the gap. A reader who can decide whether to migrate after the opening paragraph is a clearer aim than “make the writing 10× better.”
 
-Do not weaken the goal merely because it looks hard. Investigate what would have to change.
-Do not silently enlarge scope, change the contract, spend money, or publish to hit the number.
+## Get out of a false optimum
 
-## Execute the challenge
+You can spot a false optimum before making another revision. Imagine perfecting the current approach. If the same disappointment would remain, change direction. Name what all your attempts have taken for granted. **Give the strongest competing idea a fair trial.** If it worked, what would it change for the recipient?
 
-1. **Measure the real starting point.** Run relevant existing correctness checks and measure the
-   requested operation before editing it. Inspect benchmark setup and what it includes. Record
-   commands, inputs, versions, repetitions and results. Keep existing failures distinct from
-   introduced ones. If execution is unavailable, prepare supported work and mark results unmeasured.
-2. **Find the expensive assumption.** Profile or otherwise trace the work. Ask which repeated
-   scans, transformations, allocations, calls, abstractions, or decisions the result actually
-   requires. Consider structural alternatives before polishing constants. Removing unnecessary
-   parsing is valid only if the contract does not require its validation or other effects.
-3. **Try a material change.** State why it could move the target, implement it in an isolated or
-   otherwise reviewable change, and test that explanation. Preserve unrelated edits. Do not
-   replace a real result with a fixture, cached answer for one input, approximation, or less work
-   outside the agreed semantics. Measure memory, startup or other relevant costs of the trade.
-4. **Keep the correctness bar intact.** Do not edit, skip, delete, weaken, or suppress existing
-   tests to meet the target. Preserve their fixtures, assertions and coverage. Add focused
-   regression/property cases where the new approach exposes a gap. If an existing test is wrong
-   or its contract must change, report that separately; do not count the optimization as verified.
-5. **Compare honestly.** Re-run the same correctness checks and comparable measurement on the
-   final candidate. Use representative and boundary inputs, not only the original favorable
-   sample. Confirm that the intended work and output are still included. Keep the best verified
-   candidate; reject regressions even if a headline metric improves.
-6. **Challenge the stopping claim.** Missing the target is a reason to inspect the remaining
-   bottleneck and try a genuinely different hypothesis when the budget permits. Before calling
-   a limit unavoidable, test the assumption behind it. Report a best observed result, a measured
-   bottleneck, and a justified bound as different things. End when the target is verified, the
-   stated budget is reached, or further work needs a material scope/contract change; give the
-   remaining gap and the most useful next experiment without declaring an unproved impossibility.
+- For a comic reader, prettier pagination can still spoil a reveal. Try composing the sequence around what the reader can see before the turn. Check the actual panels at phone width and across a two-page spread.
+- For a launch announcement, every polished draft might still open with the company. Try opening with a specific moment the reader recognizes and the new thing they can do. Check each promise against the release.
+- For a bug that keeps coming back, another guard can pass the same tests. Recreate the sequence that produces the invalid state. Try making that state impossible to represent, then check recovery and existing callers.
 
-Use [measurement and limits](references/measurement-and-limits.md) for benchmark comparability,
-code-size goals, bug/property work, and evidence of bounds. Use [prompt patterns](references/prompt-patterns.md)
-when framing the challenge for yourself or another authorized coding agent. A prompt-writing
-request produces a tailored prompt; an implementation request carries the experiment through.
+Develop the part that would settle the choice. Render the difficult spread, write the actual opening, run the failing sequence. Compare the alternatives on the same material, at comparable fidelity, against the same user needs. Give the familiar solution credit for what it already does well. Keep it if it wins. A different approach can pay off by revealing exactly what to cut or refine.
 
-## Report the actual outcome
+## Do the work the first pass avoided
 
-Give the target, change, unchanged behavior/test evidence, baseline and final measurements,
-achieved improvement, relevant tradeoffs, and remaining gap. Include the exact reproducible
-commands and scope. State **target met**, **improved but target missed**, **no verified improvement**,
-or **unmeasured** as supported. A useful partial gain is worth keeping without relabeling it 100×.
-Avoid both automatic praise and unsupported pessimism.
+Choose the strongest direction and carry it through the requested deliverable. Resolve the difficult detail you were tempted to explain away, mock, defer, or hand back to the user. Spend effort where it changes the experience. Respect a request for ideas, a prompt, or a read-only critique. When asked to implement, deliver working changes.
 
-Use this as a focused engineering method. `goosnav-out-of-distribution`, when available, helps
-generate unfamiliar approaches; this skill holds a concrete challenge to its measurements.
-PufferLib refactoring, linting, strict modular contracts, and productization may support the actual
-task but do not become mandatory or lose their accepted boundaries. No provider or model is required.
+Inspect the result as the recipient encounters it, without your explanation beside it. Open the exported file, read the finished piece aloud, try the real workflow, or challenge the conclusion with the strongest contrary evidence. **What would still disappoint someone who already knew it met the requirements?** Fix the most consequential remaining weakness and check the whole result again. If the weakness survives several variations, revisit the premise.
 
-For maintenance, read the [source and adaptations](references/source-and-scope.md), run the pack
-and skill validators, and exercise [review cases](references/review-cases.md). The source reel's
-reported gains are not this skill's guaranteed performance.
+Keep going while you can identify a credible, in-scope change that would make a meaningful difference. Stop when the result holds up and the next change would be a matter of preference or extra scope. Honor real limits and explicit stop conditions. Extra features, more prose, more attempts and higher complexity earn no credit on their own.
+
+## Judge the result on its own terms
+
+Use direct observations for matters of craft and judgment. Point to the moment, passage, comparison or behavior that supports your choice. Distinguish your judgment from actual user feedback. Preserve facts and disclose unresolved tradeoffs. Never invent a score, research finding or capability.
+
+For measurable engineering goals, preserve existing tests, fixtures and behavior. Check the original and final work under comparable conditions, including relevant edge cases and costs. Never weaken a check to hit a target. Separate the best result observed from a proven limit. Use [measurement and limits](references/measurement-and-limits.md) for performance, simplification, regression properties and proofs.
+
+Lead with the finished work. Give only the rationale, checks and remaining limitations that help the user judge it. Keep discarded drafts and process notes out of the deliverable unless requested.
+
+Use [prompt examples](references/prompt-patterns.md) when framing a request. For maintenance, see [behavioral cases](references/review-cases.md) and [source and scope](references/source-and-scope.md).
