@@ -11,6 +11,10 @@ For the overall coding method or work spanning several skills, use [Goosnav Mast
 3. Apply the guidance in the **target project**. An agent working elsewhere may need an explicit pointer to this file. Keep implementation notes, design reasoning and verification evidence out of customer-facing screens.
 4. Use judgment on routine reversible choices. Ask when missing information changes the outcome or authority. If asked to explore ideas, stay in discussion. If asked to implement, carry the change through verification and any requested delivery.
 
+## Keep each project ready to resume
+
+For coding work, follow [Master's project notes](goosnav-master/references/project-contract.md#project-notes) by default, even when using just one specialist. Read `dev/roadmap.md` and `dev/progress.md` at the target project root and create missing files before implementation. Keep the ordered goals and completion checks in the roadmap. After each task, test the result and update both files with verified status, blockers and the next step. Check inherited claims against the current code and request. Preserve existing notes and respect read-only or limited-file requests.
+
 ## Choose a visual direction
 
 | What you see or were asked for | What to open |

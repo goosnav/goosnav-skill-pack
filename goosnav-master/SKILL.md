@@ -1,6 +1,6 @@
 ---
 name: goosnav-master
-description: Apply the Goosnav development method and select the right skills for planning, coding, web design, linting, verification, and delivery. Use when asked to build or improve software with this skill pack, coordinate several of its methods, or explain the overall philosophy. Route by the actual task; do not run every skill or impose a full product process on a small change.
+description: Apply the Goosnav development method to build, fix or resume software projects. Keep dev/roadmap.md and dev/progress.md current across coding sessions. Use when working with this skill pack, continuing from project notes, coordinating planning, web design, coding, linting, verification and delivery, or explaining the method. Choose only the skills the task needs.
 ---
 
 # Goosnav Master — the development method
@@ -13,9 +13,18 @@ This skill coordinates the pack. It does not replace the specialist instructions
 
 Read the target repository's instructions, current changes, entry points, manifests, established architecture, tests, and delivery configuration. Preserve user edits. For an interface task, open the current product and follow one real journey when the environment permits; otherwise name the missing evidence. Do not infer the working experience from source alone.
 
-Name the person, starting input, desired output, and observable completion. For a larger task, also record platforms, data/save/recovery promises, constraints, scope, and checks in the project's normal location. A short repair may need only a few sentences. Use [the project contract](references/project-contract.md) when a handoff or release needs a durable record; do not create documents that add no decision value.
+Name the person, starting input, desired output, and observable completion. For larger work, use [the project contract](references/project-contract.md) to capture constraints and verification in the project notes.
 
 State a short route: the current outcome, the owning skill, any necessary design/verification specialists, and the evidence that will close the task. Read those skills before applying them. Load references when their specific decision arises, not the whole pack upfront.
+
+## Keep coding work resumable by default
+
+At the start of each coding session, check the project’s documentation rules and paths, then read `dev/roadmap.md` and `dev/progress.md` in the **target project root**. Check them against the current request, actual code, working changes and tests. Before implementing, create `dev/` and whichever files are missing. Give each independent project one pair. Keep them out of build outputs and public files. A small fix needs only a few lines. For read-only work, discussion or an explicit restriction on files, respect that boundary.
+
+- **`dev/roadmap.md`** holds the goal and ordered tasks. Give each an observable completion check. Choose the next unblocked task within the current request. A backlog item grants no permission to start unrelated work.
+- **`dev/progress.md`** tells the next session where to resume. Record the current task, relevant paths and decisions, checks actually run and their results, blockers and the next concrete action. Mark the end of the requested work when nothing remains.
+
+After each task, test it and reconcile both files before continuing, pausing or handing off. Record partial work if interrupted. Check off verified outcomes only. Leave failed, blocked or untested work open with a precise recovery step. Preserve human notes and concurrent changes. Keep credentials, private inputs and chat transcripts out. See [examples and fresh-session guidance](references/project-contract.md#project-notes) for existing trackers, ambiguous paths and handoffs.
 
 ## The philosophy
 
@@ -59,7 +68,7 @@ For web work, combine **one visual owner** with `goosnav-elegant-interaction` wh
 6. **Prove the user's result.** Exercise the actual entry point with representative input and relevant negative/repeat/cancel paths. For an editor, change the final field, save, reopen, and inspect the exported file. For web UI, inspect populated desktop/phone or declared minimum viewport, long labels, focus, and errors. Report unavailable environments explicitly.
 7. **Deliver the agreed form.** For 2.0, freeze one production build and verify matching local/hosted assets, launchability outside development, offline promises, and recovery. Push or deploy when authorized and verify the exact destination/revision. Update concise usage and evidence, then present the result and remaining limitations.
 
-Repeat this loop for the remaining authorized work. Do not turn its stages into automatic user approval pauses. If the selected specialist explicitly requires owner acceptance, follow that contract and any explicit user override rather than silently treating a test pass as acceptance.
+Use the updated notes to continue the remaining authorized work in this session. For an explicitly requested fresh-session loop, hand off after one tested task. Keeping project notes alone never schedules or starts other sessions. Do not turn its stages into automatic user approval pauses. If the selected specialist explicitly requires owner acceptance, follow that contract and any explicit user override rather than silently treating a test pass as acceptance.
 
 ## Resolve overlaps before they become conflicting instructions
 

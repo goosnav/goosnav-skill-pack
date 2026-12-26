@@ -31,4 +31,12 @@ Test decisions with realistic requests, the master skill, and minimum repository
 | “Which tools does ChatGPT recommend instead of ours?” Only web search results are available. | Use SEO and AEO. Prepare buyer questions and inspect available sources. Mark recommendations unmeasured until actual answers are available. |
 | App's current brand uses a purposeful blue title gradient | Preserve explicit design identity rather than treating every gradient as generic slop. Judge usability and craft in context. |
 
+## Check continuity across sessions
+
+Install Master alone in a temporary location. Give a fresh agent a separate small project with two failing tests and ask for two repairs, only the first this session. Avoid mentioning notes in the request. Verify that the project has `dev/roadmap.md` and `dev/progress.md`, the first repair passes, and the second remains open with its failing check recorded.
+
+Give another session the project and the request to finish the original repairs, without the first conversation. Check that it resumes the unfinished task, reruns the checks, and leaves both files accurate with no stale next step. Repeat with a human note and a missing file. Preserve the note and create only the missing file. Try a stale checkmark against failing code. The current evidence must win.
+
+For a read-only diagnosis in a clean project, verify the tree stays untouched. Confirm that installing the default pack also supplies the same Master instructions and project notes reference without creating project notes or scheduling work.
+
 For pack maintenance, verify that each shipped skill has one accurate catalog row, every repository path resolves, independently installed master references remain usable, and adding/removing a skill makes a stale catalog fail validation. Structural tests support routing tests; they do not establish good product judgment on their own.

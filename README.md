@@ -10,6 +10,8 @@ Reusable Agent Skills for software engineers and founder-operators who need work
 
 Use **[Goosnav Master](goosnav-master/SKILL.md)** (`$goosnav-master`) for the overall method: choose the right skills, keep one visual identity, build a useful journey, verify it, and complete the authorized delivery. Its [routing map](goosnav-master/references/skill-map.md) covers the full pack, including how web design, Elegant Interaction, linting, MVP development and Productization 2.0 work together. It loads specialists as needed; installing the master alone does not install the other skills.
 
+**Project notes come with Master**, both in the default pack and when installed alone. On coding tasks the agent creates or resumes `dev/roadmap.md` and `dev/progress.md` in each target project. The roadmap tracks tasks and completion checks. Progress records what changed, what passed, what remains blocked and where to resume. [See a worked handoff](goosnav-master/references/project-contract.md#project-notes). Installation itself leaves project files alone.
+
 Use **[Goosnav Linting](goosnav-linting/SKILL.md)** (`$goosnav-linting`) to diagnose or fix static findings, clean up authorized lint debt, or establish a reliable local/CI gate. It preserves the existing toolchain and separates lint findings, tool failures, formatting, types and runtime evidence.
 
 ## Primary skills

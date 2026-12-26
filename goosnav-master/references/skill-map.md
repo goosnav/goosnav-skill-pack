@@ -6,7 +6,7 @@ The table is the maintained catalog. Its first two columns are validated against
 
 | Skill | Repository path | Use when / handoff | Important boundary |
 | --- | --- | --- | --- |
-| `goosnav-master` | `goosnav-master/SKILL.md` | Choose the method, primary owner, and evidence for a multi-part development task. | This entry point routes onward; do not recurse through it or load every skill. |
+| `goosnav-master` | `goosnav-master/SKILL.md` | Start or resume coding with dev/roadmap.md and dev/progress.md. Choose the relevant skills and verify each result. | Keep read-only requests read-only. The notes confer no authority to run a backlog or schedule sessions. |
 | `goosnav-linting` | `goosnav-linting/SKILL.md` | Diagnose/fix static findings or establish a reliable local/CI gate; hand off commands, checked scope, and remaining debt. | No toolchain migration, broad rewrite, or runtime/security certification from lint alone. |
 | `goosnav-mvp-delivery` | `goosnav-mvp-delivery/SKILL.md` | Turn an idea into one real launchable journey through a shared core, useful interface, and verified output. | Fixtures are labeled; CLI is added only when useful/required; avoid secondary scaffolding. |
 | `goosnav-codebase-upgrade` | `goosnav-codebase-upgrade/SKILL.md` | Repair a broadly deficient existing product through evidence-led triage, focused fixes, and final user-path proof. | Not a default full audit for one small change; preserve the actual architecture. |
