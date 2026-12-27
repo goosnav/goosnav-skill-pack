@@ -15,7 +15,7 @@ metadata:
     related_skills:
       - goosnav-mvp-delivery
       - goosnav-local-first-workbench
-      - goosnav-software-productization
+      - goosnav-software-productization-2-0
 ---
 
 # Overview

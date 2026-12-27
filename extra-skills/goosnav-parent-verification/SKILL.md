@@ -15,7 +15,7 @@ metadata:
     related_skills:
       - goosnav-mvp-delivery
       - goosnav-agentic-orchestration
-      - goosnav-software-productization
+      - goosnav-software-productization-2-0
 ---
 
 # Overview
@@ -107,7 +107,7 @@ Bad evidence includes “looks correct,” “the child said it passed,” a scr
 - [ ] Every intended changed file received semantic review.
 - [ ] Agent claims are mapped to current evidence or marked unverified.
 - [ ] Canonical and boundary-specific checks ran on the final tree.
-- [ ] The actual user launch path and clean shutdown were exercised.
+- [ ] For app releases, apply `goosnav-software-productization-2-0`. Inspect `run.sh`, `run.command`, `run.cmd`, `run.ps1` in the project root and extracted download. Exercise each applicable route, the graphical first run and shutdown as a standard user without developer tools. Terminal setup, password prompts for prerequisites or security overrides block release. Keep untested systems explicit.
 - [ ] Changed UI workflows received an interactive browser smoke and console check.
 - [ ] Persistence/export artifacts were reopened or parsed.
 - [ ] Fixture evidence is visibly distinct from live evidence.

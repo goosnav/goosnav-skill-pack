@@ -13,6 +13,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent
 REQUIRED_PRIMARY_SKILLS = {
     "goosnav-master",
+    "goosnav-software-productization-2-0",
     "goosnav-linting",
     "goosnav-codebase-upgrade",
     "goosnav-fieldwork",
@@ -131,6 +132,9 @@ def main() -> int:
     missing = REQUIRED_PRIMARY_SKILLS - primary_names
     if missing:
         errors.append(f"missing required primary skills: {', '.join(sorted(missing))}")
+    if "goosnav-software-productization" in {skill.name for skill in skills}:
+        errors.append("retired productization skill must stay in archive/")
+
     if not primary_skills:
         errors.append("no primary skill directories found")
 
@@ -147,6 +151,12 @@ def main() -> int:
     if master_validator.is_file():
         run_check([sys.executable, str(master_validator)], "pack: master routing catalog", errors)
 
+    delivery = ROOT / "goosnav-software-productization-2-0" / "scripts"
+    if (delivery / "validate_skill.py").is_file():
+        run_check([sys.executable, str(delivery / "validate_skill.py")], "pack: productization", errors)
+        run_check([sys.executable, "-m", "unittest", "discover", "-s", str(delivery), "-p", "test_*.py"],
+                  "pack: productization tests", errors)
+
     for required in ("README.md", "install-all.sh", "install-all.ps1"):
         if not (ROOT / required).is_file():
             errors.append(f"pack: missing {required}")
@@ -157,7 +167,8 @@ def main() -> int:
 
     pwsh = shutil.which("pwsh")
     if pwsh:
-        ps_files = [ROOT / "install-all.ps1", *(skill / "install.ps1" for skill in skills)]
+        ps_files = [ROOT / "install-all.ps1", delivery.parent / "assets/browser/run.ps1",
+                    *(skill / "install.ps1" for skill in skills)]
         for path in ps_files:
             if path.is_file():
                 escaped = str(path).replace("'", "''")

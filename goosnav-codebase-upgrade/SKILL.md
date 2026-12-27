@@ -121,6 +121,8 @@ Use the remediation prompt contract in `references/specialist-contracts.md`. Sec
 
 ### 7. Prove the product as a user
 
+For app startup, packaging and release work, apply `goosnav-software-productization-2-0`. Trace the actual customer download separately from the checkout. Check root `run.sh`, `run.command`, `run.cmd`, `run.ps1` in both. Exercise the GUI and each applicable launcher on clean target systems. Treat security blocks, dependency installs, requests for admin credentials and required terminal interaction as release failures. Bundle what the app needs and provide graphical recovery. Keep developer commands out of the customer's first steps.
+
 After focused repairs, launch through the documented user entrypoint using fresh isolated state. Exercise the primary happy path and meaningful negative path. Verify loading, success, empty, validation, and operational-error states where applicable. Check logs, browser console, network failures, persistence/reopen, import/export, clean shutdown, and that controls call real shared behavior rather than canned responses.
 
 For web UI, use a real browser and inspect screenshots critically at narrow mobile, standard desktop, and wide layouts when responsive behavior matters. Pair screenshots with interaction and console/network/output evidence. Check clipping, overflow, occlusion, contrast, hierarchy, density, focus visibility, broken media, stale or contradictory data, discoverability, and visible fixture/live status.

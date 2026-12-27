@@ -1,18 +1,15 @@
 ---
 name: goosnav-software-productization-2-0
-description: "Productize a browser-first app as a free, openly accessible local application and hosted website from one repo and shared static build. Use for dual local/web delivery, double-click launchers, portable release archives, Cloudflare or other static hosting, offline readiness, and customer workflow verification. Add account/payment gating only in a separately requested later iteration; ship no dormant commercial restrictions in the open release."
+description: "Default Goosnav method for starting, building, packaging or repairing browser apps and MVPs. Deliver one shared app as a portable GUI and hosted-ready build. Use for clean-machine launch, first-run setup, double-click and shell entry points, OS trust, save and recovery, and release verification. Preserve existing product contracts and explicit scope."
 ---
 
 # Goosnav Software Productization 2.0
 
-Deliver one useful product in two convenient forms: open a website, or extract a
-local package and launch it. The first release is free to use without an account.
-Keep it open indefinitely unless the owner explicitly requests a different model.
+Design for the second computer from day one. A person with a supported OS and browser should be able to open the app, do real work, keep the result and come back tomorrow. Pick that first click before choosing a runtime. Verify it with the first useful feature and again from the final download.
 
-This is the browser-first successor to the original Python-backed M1a protocol.
-It is independently installable and does not require that skill's runtime,
-launcher templates, later SaaS milestones, or proprietary-product defaults.
-The display version is **2.0**; the installable name uses **2-0**.
+**Default for a new app or MVP:** one shared build, a local GUI and a hosted-ready site. Respect explicit local-only, web-only, existing backend or narrower repair scopes. New tools start free and usable without accounts. Leave existing commercial and data contracts intact.
+
+Read [local distribution](references/local-distribution.md) and [release checks](references/verification-and-release.md) now for any local product. Build and test the actual first run. A plan, a command that works on the author's computer or a compiled launcher alone leaves delivery open.
 
 ## Product contract
 
@@ -27,10 +24,8 @@ The display version is **2.0**; the installable name uses **2-0**.
 4. **Prepare through ordinary boundaries.** Keep domain logic, UI, persistence,
    file handling, and environment adapters distinct. Those useful boundaries allow
    later changes without adding speculative access-control infrastructure now.
-5. **Thin local launcher.** Resolve adjacent prebuilt assets, serve them on loopback,
-   wait for readiness, and open the browser. No domain logic in the local server.
-   Customers should not install Node, Python, a compiler, or build dependencies.
-6. **Hosting is part of the first iteration.** Commit a reproducible static-host
+5. **Zero manual setup.** Prefer a self-contained browser file if the real workflow passes from disk. Otherwise ship a trusted graphical launcher and bundle its runtime. Keep startup independent of any developer environment. If a necessary component cannot ship in the package, provide an already runnable graphical setup wizard. No terminal interaction, password prompts for setup, package managers or disabling OS protections.
+6. **Prepare hosting by default.** Commit a reproducible static-host
    configuration and deployment instructions. Deploy when requested and authorized;
    distinguish deployment-ready, uploaded, and live-browser-verified results.
 7. **The work belongs to the user.** Provide editable save/open, usable exports,
@@ -71,11 +66,11 @@ Use `PLANNED → ACTIVE → CANDIDATE_FOR_ACCEPTANCE → USER_ACCEPTED`. Only th
 sets `USER_ACCEPTED`. Passing a bounded module or slice does not accept the product.
 Do not impose a new approval pause between already authorized slices or pushes.
 
-Complete the two delivery forms in this milestone:
+Unless the user explicitly limits the scope, cover both delivery forms in this milestone.
 
 | Form | Required outcome |
 | --- | --- |
-| Local | Clear launch files and the matching native executables/runtime, prebuilt app, customer instructions, licenses, checksums, and target-system launch evidence |
+| Local | Direct GUI plus all four root scripts in project and extracted package, frozen assets, necessary runtime, notices, checksums and fresh-machine proof |
 | Hosted-ready | Reproducible static output, explicit provider configuration, clean-build and provider-preview checks, correct headers/routing, and deployment instructions |
 | Live hosted, when included in the request | Successful deployment for the exact revision plus the customer journey at the actual URL |
 
@@ -87,9 +82,9 @@ missing evidence UNTESTED/BLOCKED. Never invent a URL or mark a dry run deployed
 
 Recommended order:
 
-1. Make the primary browser workflow work with a real editable file and export.
+1. Choose the first click and prove the highest-risk operation in that environment. Complete the main browser workflow with real input and output.
 2. Establish one reproducible production build and the shared artifact inventory.
-3. Implement the local static launcher and customer package.
+3. Package the production GUI and test all four launch paths outside the checkout.
 4. Configure the chosen host against the same build; verify actual responses.
 5. Prove save/reopen, recovery, offline behavior when promised, and update safety.
 6. Produce the release evidence, deliver/push within authorization, and present the
@@ -107,7 +102,7 @@ domain core + application commands + browser UI/adapters
                            |
               one versioned static artifact
                      /             \
-     local loopback launcher       static web host
+    HTML or bundled launcher       static web host
              |                         |
              +----- same browser app --+
 ```
@@ -124,24 +119,12 @@ workers, WASM, fonts, icons, and lazy-loaded engines. The helper
 [audit_static_build.py](scripts/audit_static_build.py) compares complete file trees
 and checks a supplied host size limit; it does not certify runtime usability.
 
-## Local product
+## Local delivery is a release gate
 
-Read [local distribution](references/local-distribution.md) before writing launchers.
-Provide clearly named `.command` on macOS, `.cmd` on Windows, and `.sh` on Linux
-where supported, backed by bundled native launchers or a pinned bundled runtime.
-Also provide directly launchable native forms for the claimed targets, such as a
-Windows `.exe` or macOS `.app`; never rename a script to impersonate a binary.
-
-Default to a universal ZIP when it stays understandable; clearly labeled platform
-downloads are acceptable when they reduce customer mistakes. Build only the
-promised target matrix and smoke-test every claimed target. Choose one obvious
-recommended launch action per OS. Scripts and native forms call the same launcher
-protocol, not separate startup implementations.
-
-A production package contains prebuilt files and runs without a developer checkout.
-A source helper that downloads npm packages and builds on first launch can be useful
-for contributors, but is not equivalent to that consumer package. Avoid extra
-desktop frameworks when a small static server and browser meet the requirement.
+- Give the customer one obvious item to open. Start with a self-contained `Open.html` when possible. If workers, model files, browser policies, persistent origins or native features require it, ship an actual GUI with a bundled loopback host. Keep the same working app. A working website alone leaves any promised local edition incomplete.
+- Provide **`run.sh`, `run.command`, `run.cmd` and `run.ps1` at the top level of both the project and extracted customer package**. Every script starts the same product without prompting. `run.sh` must work directly on macOS and Linux even if `run.command` is absent. Windows users can open the GUI or `run.cmd` without PowerShell. Move developer bootstraps out of the customer path.
+- For a single HTML build, use the [portable packager](scripts/local_release.py) and its [build recipe](references/local-distribution.md#portable-html). For heavier apps implement the [native route](references/local-distribution.md#bundled-launcher) and [graphical setup](references/local-distribution.md#when-setup-is-unavoidable) if required. Preserve substantive features. Never ship an incomplete static preview in place of the app.
+- Add `local_release.py check` to the project's release verification, covering both roots. Use the [fresh-machine matrix](references/verification-and-release.md#first-run-evidence) to exercise every applicable route on the actual download. Missing files, a setup shell, OS trust blocks, or success only with developer tools are release failures. Treat unavailable machines and signing as open items. Repair and retest before claiming support.
 
 ## Hosted product
 

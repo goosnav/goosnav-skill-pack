@@ -46,4 +46,46 @@ foreach ($Installer in $Installers) {
     }
 }
 
+# Retire the matching previous pack copy without deleting it or touching custom installs.
+function Get-ProductizationInventory([string]$Path) {
+    foreach ($File in Get-ChildItem -LiteralPath $Path -Recurse -Force) {
+        if ($File.Attributes -band [IO.FileAttributes]::ReparsePoint) { throw "Linked legacy content" }
+        $Relative = $File.FullName.Substring($Path.Length)
+        if ($File.PSIsContainer) { "directory $Relative" }
+        else { "$((Get-FileHash -LiteralPath $File.FullName).Hash) $Relative" }
+    }
+}
+
+function Move-RetiredProductization([string]$Base) {
+    $Agents = Join-Path $Base ".agents"
+    $Skills = Join-Path $Agents "skills"
+    $Archive = Join-Path $Agents "archive"
+    $Old = Join-Path $Skills "goosnav-software-productization"
+    if (-not (Test-Path -LiteralPath $Old -PathType Container)) { return }
+    $Reference = Join-Path $PackRoot "archive/goosnav-software-productization"
+    $Backup = Join-Path $Archive "goosnav-software-productization"
+    try {
+        foreach ($Path in @($Agents, $Skills, $Archive, $Old, $Reference)) {
+            if ((Test-Path -LiteralPath $Path) -and ((Get-Item -Force -LiteralPath $Path).Attributes -band [IO.FileAttributes]::ReparsePoint)) {
+                throw "Linked directory"
+            }
+        }
+        if (-not (Test-Path -LiteralPath (Join-Path $Reference "SKILL.md") -PathType Leaf)) { throw "Archive source unavailable" }
+        if (Test-Path -LiteralPath $Backup) { throw "Existing archive" }
+        $Expected = @(Get-ProductizationInventory $Reference)
+        $Current = @(Get-ProductizationInventory $Old)
+        if (-not $Expected.Count -or (Compare-Object $Expected $Current -CaseSensitive)) {
+            throw "Directory differs from the archived copy"
+        }
+        New-Item -ItemType Directory -Path $Archive -Force | Out-Null
+        [IO.Directory]::Move($Old, $Backup)
+        Write-Host "Archived retired skill: $Backup"
+    } catch {
+        Write-Warning "Retained $Old. Use goosnav-software-productization-2-0 for apps. $_"
+    }
+}
+
+if ($Scope -eq "Repo") { Move-RetiredProductization $ResolvedRepo }
+else { Move-RetiredProductization $HOME }
+
 Write-Host "Installed $($Installers.Count) primary Goosnav skills. Supplemental skills under extra-skills are opt-in."

@@ -14,7 +14,7 @@ metadata:
       - visual-qa
     related_skills:
       - goosnav-mvp-delivery
-      - goosnav-software-productization
+      - goosnav-software-productization-2-0
       - goosnav-parent-verification
 ---
 
@@ -37,7 +37,7 @@ Keep canonical state on the server or in a versioned project artifact. Client st
 
 Use for local research desks, simulation controls, content or dataset review tools, founder operations consoles, structured editors, batch processors with human review, and GUI wrappers around capable local services. It fits when privacy, offline use, direct file access, or zero-account startup matters.
 
-Do not use it to disguise a command-line-only job with a decorative page. If no meaningful interaction exists, a CLI may be better. Use the software-productization skill when the main challenge is shipping the workbench as a universal customer artifact; use MVP Delivery when product scope and first vertical slice remain undefined.
+Do not use it to disguise a command-line-only job with a decorative page. If no meaningful interaction exists, a CLI may be better. Use `goosnav-software-productization-2-0` from the start for app delivery; use MVP Delivery when product scope and first vertical slice remain undefined.
 
 ## Workflow
 
@@ -61,13 +61,13 @@ Do not use it to disguise a command-line-only job with a decorative page. If no 
 
 10. **Make artifacts first-class.** Export a documented versioned artifact, not a screenshot of the UI. Include manifest, normalized inputs/configuration, substantive results, provenance, and checksums where integrity matters. Support reopen/import or supply a validator. Exclude secrets, absolute local paths, logs, caches, and unrelated source material by default.
 
-11. **Add launch and lifecycle behavior.** Launchers resolve their own location, select a safe port atomically, open the browser, wait for readiness, reuse an existing healthy instance, surface logs/recovery, and supervise shutdown. Do not depend on the caller’s working directory. Claim only platforms actually exercised.
+11. **Build the clean-machine launch.** Prefer direct browser opening if every feature works from disk. Otherwise bundle the runtime and a trusted GUI, bind a stable loopback origin atomically, wait for readiness before opening the browser, reuse only a verified owned instance and provide graphical recovery and quit. Put `run.sh`, `run.command`, `run.cmd` and `run.ps1` beside the GUI in both roots. Resolve relative to the launcher. Test each route after extraction without developer tools, admin setup, terminal input or security overrides.
 
 12. **Perform functional and visual QA.** Drive the real browser through create/import-edit-run-export-reopen. Inspect console and failed network calls. Capture representative states at narrow laptop and normal desktop widths. Check hierarchy, clipped controls, long names, focus, keyboard traversal, contrast, reduced motion, and zoom. Aesthetic quality is part of usability, but never substitutes for artifact correctness.
 
 13. **Verify interruption and recovery.** Kill or cancel during import, save, and a long run. Confirm no canonical half-state, that temporary work is cleaned or recoverable, and that the next launch explains recovery. Test stale revision, corrupt project, read-only source, invalid export destination, and disk/permission failures proportionately.
 
-14. **Document ownership.** State exact launch command, supported platforms, data and log paths, backup/export behavior, whether telemetry exists, how to quit, and how to reset safely. Keep secrets and user content outside the source repository.
+14. **Document ownership.** State the exact GUI action, supported platforms, data and log paths, backup/export behavior, whether telemetry exists, how to quit, and how to reset safely. Keep secrets and user content outside the source repository.
 
 ## State and Artifact Contract
 
@@ -134,6 +134,6 @@ Recipe: build a local experiment-review workbench.
 3. Expose loopback routes for project reads, revision-checked edits, start/cancel run, and whitelist export. Require a launch-session header and same-origin mutation requests.
 4. Build a table/canvas with persistent selection and an inspector for annotations. Show dirty/saved/conflict status; require explicit Run because scoring is meaningful. Add first-run fixture import visibly labeled fictional.
 5. Export `review-bundle-v1.zip` containing a versioned manifest, normalized CSV, annotations, run config/results, and SHA-256 inventory. Write a validator that rejects extra files and reopens the project in a temporary directory.
-6. Add launch scripts that choose a port, wait for readiness, open the browser, and use a temporary data root in verification.
+6. Package the GUI and all four launchers. Wait for readiness, open the browser and use an isolated data root in verification.
 7. Browser-smoke fixture import, edit, run, annotate, export, refresh, and reopen. Inspect console and network; then cancel during a run and force interruption during save to validate recovery.
 8. Capture visual QA at 1280×800 and 1536×960 with long observation names, an empty project, a conflict, and an operational error. Record only tested platform launch claims.

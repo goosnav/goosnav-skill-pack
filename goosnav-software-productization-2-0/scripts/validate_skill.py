@@ -31,6 +31,12 @@ required = (
     "references/optional-commercialization.md",
     "references/verification-and-release.md",
     "references/behavior-cases.md",
+    "scripts/local_release.py",
+    "scripts/test_local_release.py",
+    "assets/browser/run.command",
+    "assets/browser/run.sh",
+    "assets/browser/run.ps1",
+    "assets/browser/run.cmd",
     "scripts/audit_static_build.py",
     "scripts/test_audit_static_build.py",
     "references/sources.md",
@@ -90,7 +96,7 @@ for relative in ("install.sh", "install.ps1"):
     require(f'"{ROOT.name}"' in content, f"{relative} must declare the exact skill name")
 bash = shutil.which("bash")
 if bash:
-    for relative in ("install.sh", "install.command"):
+    for relative in ("install.sh", "install.command", "assets/browser/run.sh", "assets/browser/run.command"):
         result = subprocess.run([bash, "-n", str(ROOT / relative)], capture_output=True, text=True)
         require(result.returncode == 0, f"{relative} syntax: {result.stderr.strip()}")
 else:
@@ -100,4 +106,4 @@ for error in errors:
     print(f"ERROR: {error}", file=sys.stderr)
 if errors:
     raise SystemExit(1)
-print(f"PASS: {ROOT.name} metadata, local references, audit helper packaging, and installers")
+print(f"PASS: {ROOT.name} metadata, local references, launcher and audit resources, and installers")

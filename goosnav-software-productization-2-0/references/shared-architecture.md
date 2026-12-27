@@ -40,7 +40,7 @@ Do not mistake speculative commercial infrastructure for modularity.
 ## One artifact, two consumers
 
 Produce the frontend once from a locked clean build, inventory every file with
-relative path, size, and digest, then use those bytes for both shells. A launcher
+relative path, size, and digest, then use those bytes for both shells. A single-file build can ship byte-for-byte as `Open.html`. For a bundled server, the launcher
 serves an adjacent replaceable `app/` payload; avoid embedding the changing frontend
 inside each executable. Hosting configuration may live outside the tree, but it
 must not change the app's behavior or insert another copy of the UI.
@@ -50,7 +50,7 @@ independent of a developer filesystem and hard-coded production origin. Decide
 whether root-only hosting is acceptable; if promising a subpath deployment, test it.
 Do not regenerate a changing bundle while another check consumes the candidate.
 
-The release audit helper verifies exact trees and a selected per-file limit:
+For a single-file build use the [portable HTML check](local-distribution.md#portable-html). For a served payload the release audit helper verifies exact trees and a selected per-file limit:
 
 ```sh
 python3 path/to/skill/scripts/audit_static_build.py \
@@ -77,7 +77,7 @@ share file formats, not magically shared IndexedDB, permissions, or file handles
 Tell users how to move a project between them. Do not introduce accounts or sync
 to hide that difference in the open release.
 
-Keep a stable local origin across launches and app updates. Choose a fixed product
+For direct HTML opening, rely on explicit portable files and test actual browser behavior. If stable origin storage is required, use the bundled launcher. Keep a stable local origin across launches and app updates. Choose a fixed product
 port or persist a first successful bound port. Reuse a verified owned instance;
 on collision, do not silently switch ports and make existing recovery look lost.
 Offer readable recovery and an explicit change/migration path. Bind atomically

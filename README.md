@@ -10,6 +10,8 @@ Reusable Agent Skills for software engineers and founder-operators who need work
 
 Use **[Goosnav Master](goosnav-master/SKILL.md)** (`$goosnav-master`) for the overall method: choose the right skills, keep one visual identity, build a useful journey, verify it, and complete the authorized delivery. Its [routing map](goosnav-master/references/skill-map.md) covers the full pack, including how web design, Elegant Interaction, linting, MVP development and Productization 2.0 work together. It loads specialists as needed; installing the master alone does not install the other skills.
 
+**[Productization 2.0](goosnav-software-productization-2-0/SKILL.md) is the default for apps.** Start with the first click on a fresh computer. Build one browser app for local use and hosting. Ship a graphical entry point plus `run.sh`, `run.command`, `run.cmd` and `run.ps1` in both the project and extracted folder. [Local distribution](goosnav-software-productization-2-0/references/local-distribution.md) includes a portable HTML packager, launcher checks, graphical setup guidance and clean-machine tests. Commands in the skill are for the builder.
+
 **Project notes come with Master**, both in the default pack and when installed alone. On coding tasks the agent creates or resumes `dev/roadmap.md` and `dev/progress.md` in each target project. The roadmap tracks tasks and completion checks. Progress records what changed, what passed, what remains blocked and where to resume. [See a worked handoff](goosnav-master/references/project-contract.md#project-notes). Installation itself leaves project files alone.
 
 Use **[Goosnav Linting](goosnav-linting/SKILL.md)** (`$goosnav-linting`) to diagnose or fix static findings, clean up authorized lint debt, or establish a reliable local/CI gate. It preserves the existing toolchain and separates lint findings, tool failures, formatting, types and runtime evidence.
@@ -21,8 +23,7 @@ Use **[Goosnav Linting](goosnav-linting/SKILL.md)** (`$goosnav-linting`) to diag
 | `goosnav-master` | A project needs the overall Goosnav philosophy, skill selection, coordination and delivery method without applying every workflow to every change. |
 | `goosnav-linting` | Lint or formatting fails, static checks need setup, old lint debt needs a bounded cleanup, or local and CI quality gates disagree. |
 | [`delusionmaxxing`](delusionmaxxing/SKILL.md) | The work meets the brief but feels generic, a better result seems out of reach, or you want the agent to push beyond its first good answer. |
-| `goosnav-software-productization` | A working local product needs gated cross-platform distribution, later SaaS/mobile expansion, or the existing M1a launcher protocol. |
-| `goosnav-software-productization-2-0` | A browser-first tool should ship as an open local application and hosted website from one repo/build, with convenient launchers, static hosting, and verified customer workflows. Accounts/payments are a later opt-in development path. |
+| [`goosnav-software-productization-2-0`](goosnav-software-productization-2-0/SKILL.md) | The default for building and delivering apps. One browser build, a clean first run, a portable download and a hosted-ready site. |
 | `goosnav-mvp-delivery` | An idea must become a complete, launchable vertical slice with a shared core, GUI/CLI, fixtures, verifier, and proof. |
 | `goosnav-codebase-upgrade` | A partially working MVP needs adversarial health audits, specialist repairs, end-user/browser proof, security hardening, honest docs, and GitHub readiness. |
 | [`goosnav-website-legal-audit`](goosnav-website-legal-audit/SKILL.md) | Review a website before launch. Trace privacy claims, child data, fonts, replay, marketing mail, recurring billing and user uploads to source and provider behavior. |
@@ -68,13 +69,7 @@ Use the narrowest skill that owns the immediate outcome. Combine skills through 
 
 Use `$pufferlib-refactoring` for a focused source-simplification pass within the existing architecture. It retains the ordered method and C/CUDA preferences from PufferAI's `SKILL_ISSUES.md`, with an unchanged upstream copy and MIT notice. See the [source and adaptation scope](pufferlib-refactoring/references/source-and-scope.md).
 
-Choose **Software Productization 2.0** for a shared browser app delivered locally
-and on the web in its first release. Its installable name uses `2-0` to follow
-skill naming rules. The original productization skill remains available for its
-Python-backed M1a protocol. The [2.0 workflow](goosnav-software-productization-2-0/SKILL.md)
-keeps the open product free of account, payment, and dormant restriction scaffolding;
-later commercialization requires an explicit new request. It includes local/hosted
-release contracts, an asset parity/size auditor, and behavior review cases.
+The [original Python-backed productization method](archive/goosnav-software-productization/SKILL.md) is archived for reference. It is excluded from active routing and new pack installs. A full pack upgrade moves an unchanged copy in `.agents/skills/` to `.agents/archive/` when that destination is free. Customized, linked and separately synced copies stay in place. Use the exact 2.0 name even when an older copy is still listed.
 
 Use `goosnav-video-to-skill` to turn a tutorial into an evidence-backed specification and reusable skill. It works with available video tools and clearly reports missing evidence; it does not bundle or install a video downloader or external-model service.
 
@@ -142,7 +137,7 @@ The former embedded `evangelion-ui.zip` snapshot has been retired so there is on
 
 ## Layout
 
-Each skill directory is independently installable and contains `SKILL.md`, `install.sh`, `install.ps1`, and a local validator under `scripts/`. Detailed guidance lives in each skill's `references/`; the software-productization directory also carries its launcher assets. Pack-level installers intentionally discover only top-level skill directories, so supplemental skills are not installed unless selected explicitly.
+Each skill directory is independently installable and contains `SKILL.md`, `install.sh`, `install.ps1`, and a local validator under `scripts/`. Detailed guidance lives in each skill's `references/`; Productization 2.0 includes browser launcher assets. Pack-level installers intentionally discover only top-level skill directories, so supplemental skills are not installed unless selected explicitly.
 
 ```text
 goosnav-skill-pack/
@@ -155,7 +150,7 @@ goosnav-skill-pack/
 ├── goosnav-master/
 ├── goosnav-linting/
 ├── delusionmaxxing/
-├── goosnav-software-productization/
+├── archive/              # retired methods, excluded from installation
 ├── goosnav-software-productization-2-0/
 ├── goosnav-mvp-delivery/
 ├── goosnav-codebase-upgrade/
@@ -218,7 +213,9 @@ To install one primary or supplemental skill, run the corresponding script from 
 
 ```bash
 python3 validate-pack.py
+python3 test_install_pack.py
 python3 goosnav-master/scripts/test_catalog.py
+python3 -m unittest discover -s goosnav-software-productization-2-0/scripts -p 'test_*.py'
 python3 goosnav-website-legal-audit/scripts/test_locate_flows.py
 python3 goosnav-seo-optimization/scripts/test_seo.py
 for validator in */scripts/validate_skill.py; do python3 "$validator"; done
@@ -228,4 +225,4 @@ find extra-skills -mindepth 2 -maxdepth 2 -name install.sh -exec bash -n {} \;
 git diff --check
 ```
 
-The pack validator also checks that the master routing map covers every shipped skill at its actual path. The catalog tests exercise additions, removals, moves, duplicate identities and standalone validation. PowerShell parser checks run automatically from `validate-pack.py` when `pwsh` is available.
+The pack validator runs Productization 2.0 packaging tests and checks that the master routing map covers every shipped skill at its actual path. The catalog tests exercise additions, removals, moves, duplicate identities and standalone validation. PowerShell parser checks run automatically from `validate-pack.py` when `pwsh` is available.

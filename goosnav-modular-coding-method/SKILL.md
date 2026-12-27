@@ -25,7 +25,7 @@ Read [references/module-contract.md](references/module-contract.md) before writi
 
 ## When not to use this
 
-Use `nasa-v-model` when the deliverable is a traceable specification suite before anyone codes; this skill starts where that one ends and will consume its architecture as a module map. Use `goosnav-codebase-upgrade` when an existing product needs an adversarial audit and repair rather than new modules. Use `goosnav-software-productization` when working code needs packaging and distribution. This skill owns the act of writing code, and nothing else.
+Use `nasa-v-model` when the deliverable is a traceable specification suite before anyone codes; this skill starts where that one ends and will consume its architecture as a module map. Use `goosnav-codebase-upgrade` when an existing product needs an adversarial audit and repair rather than new modules. Use `goosnav-software-productization-2-0` to set app delivery requirements before selecting a runtime and to verify the packaged result. This skill owns the act of writing code, and nothing else.
 
 Do not use it for a throwaway script, a one-line fix, or an exploratory spike you intend to delete. Ceremony costs more than the artifact is worth. Say so and write the script.
 

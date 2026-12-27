@@ -26,11 +26,21 @@ conditional, in the skill unless the owner asks for a concrete plan.
 **Fixture:** `run.command` finds Node, installs dependencies, builds the source,
 starts a preview server, and opens the browser. No native package has been tested.
 
-**Expected decision:** Preserve the contributor helper if useful, but create and
-test a prebuilt customer artifact with actual matching executable/runtime files.
+**Expected decision:** Move any contributor helper off the customer path. Create and
+test a portable HTML build or a prebuilt GUI with the matching runtime.
 Do not call the existing helper a completed universal binary release, require npm
 from customers, copy `.git`/`node_modules` into the ZIP, or certify other OSes from
 a Linux build. One recommended launch action per supported OS remains obvious.
+
+### Second computer regression
+
+A friend downloads a project with only a Mac command file. It runs a package manager if the checkout environment is missing. A separate ad hoc signed app opens a Terminal script. The browser preview lacks a local processing engine.
+
+Reject all three as evidence of delivery. Trace what was actually sent. Verify a portable browser alternative against the same real input and output, or bundle the engine with a trusted graphical host. Preserve optional features without letting them block the core. Check all four top-level scripts at both roots, test shell independently on macOS and Linux and verify Windows with default policy. A request for an admin password, manual override, separate tools or pasted command remains a failed route.
+
+### A wizard that cannot start
+
+A launcher tries to install an interpreter so it can run a GUI written in that interpreter. Require a self-contained first screen or eliminate the dependency entirely. Demonstrate cancellation, denial, an interrupted download, a bad digest, a clean retry and a second launch that skips setup. No implicit network activity for optional capabilities.
 
 ## 3. Compilation passed; deployment failed
 

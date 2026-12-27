@@ -13,7 +13,7 @@ metadata:
       - verification
       - launchers
     related_skills:
-      - goosnav-software-productization
+      - goosnav-software-productization-2-0
       - goosnav-parent-verification
       - goosnav-local-first-workbench
 ---
@@ -38,7 +38,7 @@ Every arrow must run. A TODO, disabled button, hard-coded success response, or u
 
 Use this skill when the user asks to turn an idea into an MVP, finish an incomplete application, make a prototype launchable, create a sellable first version, or prove a complete workflow. It is especially useful when multiple interfaces must agree, an AI/provider integration needs an offline demonstration mode, or prior agents created broad scaffolding without a usable happy path.
 
-Do not use it merely to brainstorm product ideas or to plan distant scale. Use `goosnav-software-productization` when the primary problem is formal cross-platform packaging and gated commercial distribution. Use `goosnav-parent-verification` when implementation already exists and the main job is independent reconciliation.
+For browser apps, use `goosnav-software-productization-2-0` from the first slice. Its local launch, shared build and delivery checks apply even when the request only says “build an MVP.” Preserve narrower requests. Use `goosnav-parent-verification` for independent reconciliation.
 
 ## Workflow
 
@@ -46,7 +46,7 @@ Do not use it merely to brainstorm product ideas or to plan distant scale. Use `
 
 2. **Reconnoiter before changing code.** Read repository instructions, status, build manifests, lockfiles, entrypoints, routes, tests, and existing docs. Run the current launch and verifier if available. Record what actually works, what is missing, and which user changes must be preserved. Never infer completeness from filenames.
 
-3. **Write a thin acceptance ledger.** Give each acceptance item an evidence source: command, browser action, file, screenshot, structured output, or fixture hash. Include launch from a clean-ish environment, the primary workflow, persistence/reopen where applicable, one expected failure, export, and shutdown. Mark unsupported platforms as untested rather than supported.
+3. **Write a thin acceptance ledger.** Give each acceptance item an evidence source: command, browser action, file, screenshot, structured output, or fixture hash. Include launch from an extracted build on a fresh standard account without developer tooling, the primary workflow, persistence/reopen where applicable, one expected failure, export, and shutdown. Mark unsupported platforms as untested rather than supported.
 
 4. **Choose the smallest coherent architecture.** Put validation and business rules in the domain/application layer. Make UI routes and CLI commands adapters. Put persistence, filesystem, provider SDKs, clocks, randomness, and network access behind narrow ports. A direct function call is a valid port; do not manufacture frameworks or dependency injection containers.
 
@@ -58,7 +58,7 @@ Do not use it merely to brainstorm product ideas or to plan distant scale. Use `
 
 8. **Add CLI parity only where valuable or required.** Map commands to the same application services. Document exit codes and offer stable machine-readable output such as `--json`. Do not create a separate batch implementation. A GUI-only MVP is valid when automation is not part of the user contract.
 
-9. **Provide launchers and concise docs.** Supply native-feeling `install`/`run` entrypoints for supported developer platforms and a customer launch path proportionate to the request. Launchers resolve paths relative to themselves, surface failures, avoid credentials, and open the GUI. README instructions start with the exact launch command, primary workflow, data/export locations, recovery, and limitations.
+9. **Deliver the first click.** Provide one double-click GUI and root `run.sh`, `run.command`, `run.cmd`, `run.ps1` in the project and extracted download. Test each applicable route independently. Prefer a browser-only file when feasible, otherwise bundle the runtime and use a trusted native launcher. A required setup must itself work graphically on a clean machine. Any dependence on a terminal, admin password, disabling protections or user-installed developer tools blocks delivery. Lead customer docs with the item to open, primary workflow, data locations and recovery. Separate contributor commands.
 
 10. **Create one canonical verifier.** A single command should compose fast static checks, domain tests, fixture integration, API/CLI contract checks, and a browser smoke or equivalent UI exercise. It must exit nonzero on failure, create temporary state outside the source tree, clean it, and print a concise evidence summary. Keep focused commands available for diagnosis.
 
@@ -75,7 +75,7 @@ Keep these small and repository-native:
 - safe deterministic fixtures and their provenance label;
 - one representative exported artifact;
 - tests around shared services and adapter contracts;
-- launch scripts for platforms actually supported;
+- tested launchers and the extracted customer package for local delivery;
 - a short evidence record, release note, or handoff.
 
 Do not commit credentials, live customer input, warm caches, local databases, test screenshots by default, or generated artifacts that can be reproduced cheaply. Use temporary directories for verification.
@@ -125,5 +125,5 @@ Recipe: deliver a local document-triage MVP from a partial Python repository.
 4. Add `fixtures/inbox-small/` containing non-sensitive invented documents. Fixture source returns them in stable order and the fixed clock is `2030-01-02T03:04:05Z`. Render a visible “Fixture data” badge.
 5. Make the GUI import the fixture folder, allow priority edits, save a project manifest atomically, reload after restart, and export `triage-result.schema-v1.json`.
 6. Add `scripts/verify.py` that checks formatting/static rules, runs domain tests, starts the server with a temporary data root, calls readiness, drives the primary browser flow, validates the exported JSON schema and nonempty items, then shuts down and deletes temporary state.
-7. Run `python3 scripts/verify.py`, launch manually, perform import-edit-export-restart, and record the output artifact hash. Run once with an invalid input path and verify the UI explains the error without writing partial state.
+7. Run `python3 scripts/verify.py`, bundle the runtime, open the extracted GUI without Python installed, perform import-edit-export-restart, and record the output artifact hash. Run once with an invalid input path and verify the UI explains the error without writing partial state.
 8. Report fixture coverage separately from live ingestion: the MVP is complete for the accepted local-fixture contract; email ingestion remains unimplemented and is not implied.

@@ -1,4 +1,4 @@
 interface:
   display_name: "Goosnav Master"
   short_description: "Choose and apply the Goosnav software development method"
-  default_prompt: "Use $goosnav-master to build or resume this project, keep dev/roadmap.md and dev/progress.md current, verify the work and complete the authorized delivery."
+  default_prompt: "Use $goosnav-master and Productization 2.0 to build or resume this app, maintain dev/ notes, and verify that someone on a fresh computer can open it and complete the main task."

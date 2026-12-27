@@ -45,4 +45,25 @@ for installer in "${installers[@]}"; do
   bash "$installer" "${INSTALL_ARGS[@]}"
 done
 
+# Retire only a pristine copy from a previous pack install, outside skill discovery.
+# Leave linked, customized, synced and previously archived copies alone.
+archive_old_productization() {
+  local base="$1" old reference backup links
+  old="$base/.agents/skills/goosnav-software-productization"
+  reference="$PACK_ROOT/archive/goosnav-software-productization"
+  backup="$base/.agents/archive/goosnav-software-productization"
+  [[ -d "$old" ]] || return 0
+  if [[ ! -L "$base/.agents" && ! -L "$base/.agents/skills" && ! -L "$base/.agents/archive" &&
+        ! -e "$backup" && ! -L "$backup" && -f "$reference/SKILL.md" && ! -L "$old" ]] &&
+      links="$(find "$old" "$reference" -type l -print)" && [[ -z "$links" ]] &&
+      diff -qr "$reference" "$old" >/dev/null; then
+    mkdir -p "$base/.agents/archive"
+    mv "$old" "$backup"
+    echo "Archived retired skill: $backup"
+  else
+    echo "Retained existing $old. Use goosnav-software-productization-2-0 for apps." >&2
+  fi
+}
+archive_old_productization "${INSTALL_ARGS[1]:-$HOME}"
+
 echo "Installed ${#installers[@]} primary skills. Supplemental skills under extra-skills are opt-in."

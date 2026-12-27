@@ -1,6 +1,6 @@
 ---
 name: goosnav-master
-description: Apply the Goosnav development method to build, fix or resume software projects. Keep dev/roadmap.md and dev/progress.md current across coding sessions. Use when working with this skill pack, continuing from project notes, coordinating planning, web design, coding, linting, verification and delivery, or explaining the method. Choose only the skills the task needs.
+description: Apply the Goosnav development method to start, improve, resume or ship software. Use Productization 2.0 from the start of browser apps, including MVPs, local launch, packaging and first-run repair. Coordinate design, implementation, linting, verification and delivery. Keep dev/roadmap.md and dev/progress.md current across coding sessions.
 ---
 
 # Goosnav Master — the development method
@@ -9,13 +9,24 @@ Build something a person can use, understand, and keep. Start with their task, f
 
 This skill coordinates the pack. It does not replace the specialist instructions or make every specialist mandatory. Repository instructions and the user's current objective determine scope. Existing authorization remains valid; a skill does not grant new permission to publish, spend, contact people, or change unrelated systems.
 
+## Build for the person opening it on another computer
+
+**Productization 2.0 is the default method for Goosnav apps.** Before choosing a stack or implementing a new app, MVP, conversion, distribution or launch fix, open `goosnav-software-productization-2-0/SKILL.md` and its `references/local-distribution.md` and `references/verification-and-release.md`. Resolve the exact name from the pack or installed skills. If only Master is installed, use the [official 2.0 source](https://github.com/goosnav/goosnav-skill-pack/tree/main/goosnav-software-productization-2-0) at one revision. An older installed productization skill is obsolete. If the source is unavailable, apply the essentials below and disclose the missing checks.
+
+1. **Decide how someone starts before building.** Default to one browser app, a portable local download and a hosted-ready build from the same assets. Test the hardest feature outside the dev server early. Preserve existing service and data requirements. Publish only when authorized. Respect narrower work such as a website only, a library, a discussion or a single bug fix. Keep existing launch paths working during routine changes.
+2. **Give people one obvious click.** Offer the verified website when available. For local use, open a self-contained HTML app directly if the entire workflow works from disk. Otherwise ship a trusted graphical launcher with its own runtime. No Terminal, prerequisites to hunt down, passwords for setup, or security workarounds. Where setup is unavoidable, implement a graphical first-run wizard that itself starts on a clean machine.
+3. **Provide all four working alternatives at both roots.** Put `run.sh`, `run.command`, `run.cmd` and `run.ps1` directly in the project and the extracted customer folder. The shell file must run independently on macOS and Linux, even without the command file. Windows has a direct route even when PowerShell scripts are restricted. All open the same product. Keep contributor bootstraps elsewhere.
+4. **Block a bad release.** Download and extract the actual artifact under default security as a standard user without developer tools. Run the builder-side 2.0 `scripts/local_release.py check` against both roots separately from the clean-machine trial. Test the GUI and each applicable script on each target, complete the main job, inspect output and reopen after restart. A missing launcher, terminal dependency, trust block or broken first run fails delivery. Report unavailable platforms as untested. Never substitute a developer checkout for the download.
+
+Record the first click, local and web scope, target systems and evidence in the project notes. Keep Productization responsible for delivery while specialists handle their part.
+
 ## Start with the product in front of you
 
 Read the target repository's instructions, current changes, entry points, manifests, established architecture, tests, and delivery configuration. Preserve user edits. For an interface task, open the current product and follow one real journey when the environment permits; otherwise name the missing evidence. Do not infer the working experience from source alone.
 
 Name the person, starting input, desired output, and observable completion. For larger work, use [the project contract](references/project-contract.md) to capture constraints and verification in the project notes.
 
-State a short route: the current outcome, the owning skill, any necessary design/verification specialists, and the evidence that will close the task. Read those skills before applying them. Load references when their specific decision arises, not the whole pack upfront.
+State which skill owns the result, the specific work each supporting skill contributes and the evidence needed to finish. For apps, name the actual first click, the packaging method and how you will test the download. Read those skills before applying them. Load references when their specific decision arises, not the whole pack upfront.
 
 ## Keep coding work resumable by default
 
@@ -45,12 +56,11 @@ The [complete skill map](references/skill-map.md) covers every skill shipped in 
 | Freeform exploration of code or design | Use `goosnav-out-of-distribution` to question assumptions and pursue unfamiliar approaches. Judge the result by what it lets the user do. |
 | “This works but feels generic,” “push further,” or a supposedly impossible goal | Apply `delusionmaxxing` alongside the relevant craft or engineering skill. Challenge the premise, try a serious alternative and finish the best result. Judge it in use. Measure when the goal calls for it. |
 | Small feature or bug in a working app | Existing project conventions plus the narrow relevant specialist. No automatic MVP rebuild, audit, formal spec suite, or release process. |
-| Idea to first working journey | `goosnav-mvp-delivery`; add a visual family for UI and `goosnav-linting` for static quality. Use `goosnav-local-first-workbench` when persistent local workflows are part of the contract. |
+| Idea to first working journey | Productization 2.0 sets delivery requirements first. Use `goosnav-mvp-delivery` to build the first complete task, plus design, linting and local-first skills as relevant. |
 | Broad repair of an inherited application | `goosnav-codebase-upgrade` owns triage, repairs, and evidence. Use design/lint specialists for its concrete findings; preserve the existing product. |
 | Website legal or liability review | Use `goosnav-website-legal-audit` to check privacy promises and the six conditional launch risks. Separate observed behavior, applicable law, authorized repairs and owner decisions. |
 | SEO, AEO, GEO or search engine setup | Use `goosnav-seo-optimization` for robots.txt, sitemaps, search appearance, buyer-question research and hands-on console setup. Preserve private routes and verify each provider outcome separately. |
-| Browser app delivered locally and on the web | `goosnav-software-productization-2-0` owns the release: one app/build, consumer local package, hosted readiness, and live verification when publishing is requested. |
-| Original M1a/Python distribution or an existing gated productization plan | `goosnav-software-productization`; do not combine its release architecture and milestones with 2.0 by default. |
+| Browser app, new MVP, portable download or first-run repair | Start with `goosnav-software-productization-2-0`. Verify clean launch and the real workflow from the distributed build. |
 | Formal specification before code | `nasa-v-model`; the deliverable is a traceable specification and verification plan, not an implementation. |
 | Explicit brick-by-brick development | `goosnav-modular-coding-method`; use its contracts, testbenches, assembly ladder, and human acceptance cadence. |
 | Focused source simplification | `pufferlib-refactoring`; preserve behavior and boundaries. It is not a reason to rewrite an app or optimize for line count. |
@@ -66,7 +76,7 @@ For web work, combine **one visual owner** with `goosnav-elegant-interaction` wh
 4. **Refine the interaction within its identity.** Remove unnecessary steps, repeated headings, and decorative status. A symbol needs recognition at actual phone size as well as an accessible name. Preserve keyboard order, focus, contrast, hit areas, meaningful titles, required notices, and the user's content.
 5. **Check the code and the seam.** Use repository-native static checks through the linting method; run affected tests/builds and integration checks. Do not silence diagnostics or weaken tests to obtain green output. Re-run broader checks when shared configuration or interfaces affect more than the local files.
 6. **Prove the user's result.** Exercise the actual entry point with representative input and relevant negative/repeat/cancel paths. For an editor, change the final field, save, reopen, and inspect the exported file. For web UI, inspect populated desktop/phone or declared minimum viewport, long labels, focus, and errors. Report unavailable environments explicitly.
-7. **Deliver the agreed form.** For 2.0, freeze one production build and verify matching local/hosted assets, launchability outside development, offline promises, and recovery. Push or deploy when authorized and verify the exact destination/revision. Update concise usage and evidence, then present the result and remaining limitations.
+7. **Deliver the agreed form.** For apps, apply the 2.0 release checks to the frozen download and hosted build. Start the report with the exact file to open or verified URL, then give target results, limitations and recovery. Push or deploy only as authorized and verify the destination.
 
 Use the updated notes to continue the remaining authorized work in this session. For an explicitly requested fresh-session loop, hand off after one tested task. Keeping project notes alone never schedules or starts other sessions. Do not turn its stages into automatic user approval pauses. If the selected specialist explicitly requires owner acceptance, follow that contract and any explicit user override rather than silently treating a test pass as acceptance.
 
@@ -76,7 +86,7 @@ Use the updated notes to continue the remaining authorized work in this session.
 | --- | --- |
 | General modular design vs the strict Modular Coding Method | Small contracts and bounded changes are the general philosophy. Loading the strict method adds its one-brick cadence, accepted-contract protection, and explicit batch rules; select it when that method is wanted, not for every small edit. |
 | Modular size caps vs PufferLib's tolerance of long functions | Preserve the chosen architecture and accepted public contracts. Do not inline across accepted module boundaries or impose brick caps on an unrelated refactor. Ask only if an actual required contract conflicts. |
-| MVP vs Productization 2.0 | MVP establishes the useful journey; 2.0 owns browser-first local/web release. Do not add a CLI, backend, or runtime bootstrap solely because another skill offers one. Handoff working code and evidence, not a second architecture. |
+| MVP and Productization 2.0 | MVP defines the useful slice within the delivery contract. Verify the first packaged slice early, then retest the final artifact. Keep developer commands separate from customer instructions. |
 | 2.0's open-first model vs an existing paid/backend product | Do not remove existing accounts, billing, or backend behavior. Establish compatible scope. Open-first applies to the selected open release; free access does not choose a source license. No dormant commercialization scaffolding for a new open release. |
 | Interaction simplification vs brand/accessibility/legal meaning | Keep one identity and the words/controls that support understanding, accessibility, consent, or recovery. Removing text is a judgment, not a word-count target. |
 | Audit-only request vs an implementation specialist | Keep the user's read-only scope. Do not use an audit-and-fix skill's default to overwrite it. |

@@ -6,10 +6,10 @@ scheme. Each criterion needs a concrete check and evidence, not just a checkbox.
 
 | ID | Required outcome | Verification |
 | --- | --- | --- |
-| DUAL-001 | One repo/core and the same frontend in both forms | Review architecture; compare every path/byte of frozen web and packaged app trees |
+| DUAL-001 | One repo/core and the same frontend in both forms | Review architecture; compare packaged Open.html to frozen index.html, or compare full served asset trees |
 | DUAL-002 | First release freely usable without account/payment restrictions | Fresh-profile journey plus review source, dependencies, env templates, routes, schemas, flags, and customer UI for speculative commerce |
-| DUAL-003 | Convenient, self-contained local launch | Extract final archive on every claimed OS/architecture without developer tools; launch through its promised script/native paths |
-| DUAL-004 | Local static serving and safe lifecycle | Verify loopback/Host/path/method boundaries, MIME/headers, readiness, owned-instance reuse, stop, collision, and error recovery |
+| DUAL-003 | No manual prerequisites | Check both root sets. Test the exact GUI and each applicable alternative on every claimed platform using the first-run evidence below. |
+| DUAL-004 | For bundled hosts, local static serving and safe lifecycle | Verify loopback/Host/path/method boundaries, MIME/headers, readiness, owned-instance reuse, stop, collision, and error recovery |
 | DUAL-005 | Reproducible hosted readiness | Clean locked build; explicit provider config; asset size inventory; actual provider-preview HTTP/browser checks |
 | DUAL-006 | Real usable website when deployment is in scope | Record exact deploy revision/status and perform the customer journey at the live URL |
 | DUAL-007 | Portable editable files and usable output | Create/import/edit, save, reopen in both editions, inspect real exports, validate corrupt/unsupported files |
@@ -23,6 +23,23 @@ Scope conditions must be explicit. For example, a readiness-only request leaves
 DUAL-006 UNTESTED/not requested; do not call live deployment PASS. If offline was
 not promised, record it as not in scope and do not advertise offline operation.
 Missing access to a required target does not automatically remove that target.
+
+## First-run evidence
+
+Add a failing release check for missing or broken launchers to the app's existing verifier. Use the [builder recipe](local-distribution.md) with independent project and extracted roots. Keep the tests in the product so a future rebuild cannot drop the shell or PowerShell file unnoticed. Verify a negative case by removing one launcher in a disposable copy and observing failure.
+
+For each OS, CPU and browser claimed, record the artifact digest, download source, OS build, architecture, browser version, security prompts, required clicks, time to usable UI, observed output and status. Use one result per route.
+
+| Target | Primary graphical route | Independent alternatives |
+| --- | --- | --- |
+| macOS | Finder opens the actual HTML or trusted app | `run.command` and `run.sh` separately, including shell with the command file absent in a test copy |
+| Windows | Explorer opens HTML or the GUI executable | `run.cmd` under stock policy plus `run.ps1` where permitted. Record policy blocks explicitly. |
+| Linux | File manager opens HTML or the desktop app | Direct `run.sh` and POSIX shell invocation |
+
+1. Start with a fresh standard account or clean VM snapshot and a normal browser. No prior app, credentials, build tools, language runtimes added for the app, caches, terminal setup or warmed servers. Download normally and use the default extractor. Restore fresh state between first-run tests. Run from outside the checkout. Record the initial GUI launch before trying any script.
+2. Complete a real task, inspect the saved result and reopen it after a full quit. Try a second launch and an upgrade. For a self-contained local app test the first use disconnected, including previously untouched features. For an unavoidable wizard, test cancel, failure, retry, completion and the next launch. Observe child processes and outbound requests. A wizard must not hide a dependency installer in Terminal.
+3. Verify script behavior independently with a folder containing spaces and Unicode, an unrelated working directory and no interactive input. Test failure without a required file. For native products check the actual signed artifact and helpers. A working app on the developer machine, a copied build without download metadata or a browser launched with protections relaxed provides diagnostic evidence only.
+4. Mark the route **FAIL** on security refusal, manual prerequisite, password for setup, terminal interaction, blank page, broken output or missing file. Keep **BLOCKED** for missing signing access and **UNTESTED** for unavailable target runs. Repair and retest. Do not claim universal readiness from a different passing route. Provide a tested alternative and name the remaining gaps.
 
 ## Build and evidence discipline
 
@@ -93,7 +110,7 @@ Present `CANDIDATE_FOR_ACCEPTANCE` only for the agreed verified scope. Give the 
 
 1. The exact local archive/launch file and hosted-ready instructions or tested URL.
 2. One short primary workflow, expected output, and save/reopen check.
-3. Any required trust step, supported/untested target boundaries, and recovery help.
+3. Observed system prompts, supported/untested target boundaries and graphical recovery help.
 4. A concise pass/fail/untested table with commands and observed results.
 
 Only the owner accepts. Do not call the whole application finished when a bounded
