@@ -20,6 +20,9 @@ Use **[Goosnav Linting](goosnav-linting/SKILL.md)** (`$goosnav-linting`) to diag
 
 | Skill | Use it when |
 | --- | --- |
+| `goosnav-comics-branding` | Apply the Goosnav Comics brand standards. |
+| `optimized-web-app` | Simplify a task-focused web app and verify its output. |
+| `security-audit` | Review security risks and implement authorized hardening. |
 | `goosnav-master` | A project needs the overall Goosnav philosophy, skill selection, coordination and delivery method without applying every workflow to every change. |
 | `goosnav-linting` | Lint or formatting fails, static checks need setup, old lint debt needs a bounded cleanup, or local and CI quality gates disagree. |
 | [`delusionmaxxing`](delusionmaxxing/SKILL.md) | The work meets the brief but feels generic, a better result seems out of reach, or you want the agent to push beyond its first good answer. |
@@ -53,6 +56,8 @@ Try `$goosnav-seo-optimization` with “Fix SEO and AEO for this site. Check rob
 
 | Skill | Use it when |
 | --- | --- |
+| `goosnav-codebase-architecture-flow` | Map codebase architecture and runtime flows. |
+| `goosnav-web-to-client` | Build an authorized client from a browser workflow. |
 | `goosnav-parent-verification` | Delegated agent work must be reconciled against the actual diff, rerun, browser-smoked, classified, and cleaned. |
 | `goosnav-local-first-workbench` | A polished browser workbench should run locally, preserve deterministic state, edit workflows, and export portable artifacts. |
 | `goosnav-revenue-validation` | Useful software needs a concrete offer and a truthful outreach/signal ledger without invented traction. |

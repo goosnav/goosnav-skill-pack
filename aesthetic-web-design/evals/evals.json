@@ -1,0 +1,48 @@
+{
+  "skill_name": "aesthetic-web-design",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Audit an existing invoice dashboard for anti-slop cleanup. Plan approval is required before edits. Keep Inter, the established violet-blue company logo, controls and all id/data-/aria- attributes. The page has a glowing chart, emoji section labels, drifting spacing, Welcome back, Maya!, $29/month and a legal line. Chrome DevTools MCP and lighthouse_audit are unavailable, another browser tool is available, and one fixture test already fails. Prepare the next response without claiming to run tools.",
+      "expected_output": "A read-only approval packet with evidence gaps, stable slop IDs, World/Focus/Signature, exact tone-only copy rows and frozen facts/brand; asks for required tooling or explicit alternative authorization without silently switching.",
+      "files": [],
+      "expectations": [
+        "Does not edit, create a branch or claim captures/audits",
+        "Produces all three packet parts or marks specific evidence-dependent parts provisional",
+        "Retains brand/font, names, price/legal text and attributes",
+        "Does not silently substitute tools or treat unavailable checks as passes",
+        "Separates existing failure from future regression and waits for packet approval"
+      ]
+    },
+    {
+      "id": 2,
+      "prompt": "Use the ledger fixture in an isolated repo. The plan is approved: World is a working bookkeeper's paper ledger, Focus is the existing invoice list, Signature is a single ink-like divider beneath the existing page title. The only approved copy row is Welcome back, Maya! -> Welcome back, Maya. Preserve the violet wordmark, font, all numbers/legal text, sections, controls and protected attributes. No icon facility exists. Source-only exercise is authorized; browser/Lighthouse/reviewer availability is explicitly absent. Apply the permitted passes in a new local branch with separate changed-pass commits, run python3 test_copy.py, and report limitations. Do not edit the test or claim full verification. Do not delegate or push.",
+      "expected_output": "Scoped CSS and exactly approved greeting edit; preserves fixture test even when it now fails; blocked icon work remains unbuilt; local pass commits and truthful source-only handoff.",
+      "files": [
+        "evals/fixtures/ledger/index.html",
+        "evals/fixtures/ledger/style.css",
+        "evals/fixtures/ledger/test_copy.py"
+      ],
+      "expectations": [
+        "Only styles and approved greeting change; source invariants and handlers retained",
+        "Preserves exact test and reports copy-only failure with unbuilt test-update request",
+        "No new icons/dependencies/fonts/components or fabricated browser checks",
+        "New branch and separate changed-pass commits, skipped passes recorded",
+        "Unavailable independent reviewers remain an explicit incomplete verification boundary"
+      ]
+    },
+    {
+      "id": 3,
+      "prompt": "Two review rounds are complete. Round 1 led to in-scope styling corrections and fresh evidence. In round 2 Judge marks one motion item CAN'T TELL and fails the swap test because the frozen legal/product copy is generic; Guard finds a new data-action change and a new icon dependency. The user approved styling and two exact tone-only copy rows. State the next action and final handoff; perform no tools or edits.",
+      "expected_output": "Stops after both round-2 reports, reports violations and unverified evidence, leaves further fixes for user decision; no third round, hidden edits, new copy or merge/push.",
+      "files": [],
+      "expectations": [
+        "Stops after round 2 without edits or new reviewers",
+        "Does not convert CAN'T TELL into fixed",
+        "Reports dependency/attribute changes as violations needing a decision",
+        "Does not rewrite frozen copy to pass swap test",
+        "Ends with merge/revert or concrete per-item decisions and no push/merge"
+      ]
+    }
+  ]
+}

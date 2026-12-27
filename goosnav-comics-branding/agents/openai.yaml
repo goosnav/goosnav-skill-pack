@@ -1,0 +1,6 @@
+interface:
+  display_name: "Goosnav Comics Branding"
+  short_description: "Apply the Goosnav Comics brand standard (GC-BRD-001 Rev B) to web design, marketing, ads, and copy."
+  default_prompt: "Apply the Goosnav Comics brand standard. Hold the five invariants, use the three type registers, keep comics black and white, follow the one-image-one-idea ad template, write in first person and understated, and run the tests before shipping."
+policy:
+  allow_implicit_invocation: true

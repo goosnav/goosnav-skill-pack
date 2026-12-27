@@ -6,6 +6,11 @@ The table is the maintained catalog. Its first two columns are validated against
 
 | Skill | Repository path | Use when / handoff | Important boundary |
 | --- | --- | --- | --- |
+| `goosnav-codebase-architecture-flow` | `extra-skills/goosnav-codebase-architecture-flow/SKILL.md` | Map codebase structure and runtime flows using repository evidence. | Distinguish inferred relationships from verified ones. |
+| `goosnav-web-to-client` | `extra-skills/goosnav-web-to-client/SKILL.md` | Turn an authorized browser workflow into a client using sanitized traffic and fixtures. | Preserve authorization and avoid exposing credentials. |
+| `goosnav-comics-branding` | `goosnav-comics-branding/SKILL.md` | Apply the Goosnav Comics brand to relevant design and communications. | Preserve the applicable product identity. |
+| `optimized-web-app` | `optimized-web-app/SKILL.md` | Improve a task-focused web app and verify its output. | Keep the existing visual identity and useful controls. |
+| `security-audit` | `security-audit/SKILL.md` | Review and improve security when relevant or requested. | Match the depth and changes to the authorized task. |
 | `goosnav-master` | `goosnav-master/SKILL.md` | Start or resume coding with dev/roadmap.md and dev/progress.md. Choose the relevant skills and verify each result. | Keep read-only requests read-only. The notes confer no authority to run a backlog or schedule sessions. |
 | `goosnav-linting` | `goosnav-linting/SKILL.md` | Diagnose/fix static findings or establish a reliable local/CI gate; hand off commands, checked scope, and remaining debt. | No toolchain migration, broad rewrite, or runtime/security certification from lint alone. |
 | `goosnav-mvp-delivery` | `goosnav-mvp-delivery/SKILL.md` | Implement one complete journey within the Productization 2.0 delivery contract. | Fixtures are labeled. Add a CLI only when useful or required. |

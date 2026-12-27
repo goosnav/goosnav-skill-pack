@@ -1,0 +1,18 @@
+{
+  "repository": "https://github.com/cloudflare/security-audit-skill",
+  "commit": "c1c8a8c1471069fb0e188eeaff69b8e8db6564a8",
+  "path": "skills/security-audit",
+  "license": "MIT",
+  "local_additions": [
+    "install.sh",
+    "install.ps1",
+    "install.command",
+    "scripts/validate_skill.py",
+    "UPSTREAM.json",
+    "LICENSE",
+    "WEBSITE-RISK-AND-HARDENING.md"
+  ],
+  "local_modifications": [
+    "SKILL.md"
+  ]
+}

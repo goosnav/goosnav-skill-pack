@@ -1,0 +1,6 @@
+interface:
+  display_name: "Aesthetic and Anti-Slop Web Design"
+  short_description: "Design distinctive pages or audit and remove visual slop"
+  default_prompt: "Use $aesthetic-web-design to audit this page for visual slop and propose a styling-only cleanup for my approval."
+policy:
+  allow_implicit_invocation: true
