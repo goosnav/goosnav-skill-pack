@@ -9,6 +9,10 @@
     "install.command",
     "scripts/validate_skill.py",
     "UPSTREAM.json",
-    "LICENSE"
+    "LICENSE",
+    "WEBSITE-RISK-AND-HARDENING.md"
+  ],
+  "local_modifications": [
+    "SKILL.md"
   ]
 }

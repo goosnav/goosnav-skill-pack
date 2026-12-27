@@ -1,6 +1,6 @@
 ---
 name: security-audit
-description: Security guidance and vulnerability review for codebases, APIs, services, CLI tools, libraries, and daemons. Use for security questions, focused reviews, vulnerability research, security audits, or pen tests. Run the complete workflow only for explicit codebase audit or pen-test requests, full/comprehensive/end-to-end reviews, or requested report artifacts.
+description: Security guidance, website risk checks and authorized hardening, and vulnerability review for codebases, APIs, services, CLI tools, libraries, and daemons. Use for security questions, website launch risks, focused reviews, vulnerability research, security audits, or pen tests. Run the complete audit workflow only for explicit codebase audit or pen-test requests, full/comprehensive/end-to-end reviews, or requested audit report artifacts.
 ---
 
 # Security Audit
@@ -13,8 +13,9 @@ This skill is guidance by default. Loading it does not authorize the complete au
 
 - **Guidance mode**: For security questions, focused reviews, methodology, triage, or investigation of specific findings, use only the relevant parts of this skill. Do not automatically run all six phases, create an output directory, or write audit artifacts. You may launch focused agents when useful; they return results to the current task.
 - **Full audit mode**: Use the complete workflow when the user explicitly asks to audit or pen-test a codebase, asks for a full, comprehensive, or end-to-end security review, or requests report artifacts. Run all six phases and write the files defined below.
+- **Website hardening mode**: When the user asks to fix website security risks, read [WEBSITE-RISK-AND-HARDENING.md](WEBSITE-RISK-AND-HARDENING.md). The parent may make narrowly scoped source changes within that authorization. A focused hardening request does not start the complete audit workflow. For an explicit full audit **and** fixes, finish the read-only audit at its recorded source revision, then perform a separate hardening pass and validate the changed revision.
 
-If the request could mean either mode, ask one focused question before creating files or starting the complete workflow.
+For website-risk questions or reviews, use the same companion as a source-only checklist in guidance mode. Choose the mode from the user's words and existing authorization; ask one focused question only when ambiguity prevents useful scoped work.
 
 ## Platform terminology
 
@@ -30,7 +31,7 @@ Use equivalent platform capabilities while preserving role, write-isolation, pro
 
 ## Universal execution safety
 
-These rules apply in both operating modes. Source inspection is read-only. Run target-controlled builds, tests, processes, browsers, emulators, fuzzers, and fixture processing only inside an OS-enforced sandbox that provides all of these controls:
+These rules apply in every operating mode. Source inspection and audit agents are read-only; only the parent's explicitly authorized hardening pass may edit target source. Run target-controlled builds, tests, processes, browsers, emulators, fuzzers, and fixture processing only inside an OS-enforced sandbox that provides all of these controls:
 
 - no external network; use only an isolated loopback namespace when the check needs local client/server traffic;
 - an empty environment populated from an explicit allowlist with safe values, with scratch-local `HOME`, temporary directories, and caches;
@@ -163,7 +164,7 @@ The high/medium discriminator: does the demonstrated result fully defeat an expl
 
 ### Recommend the smallest effective source fix
 
-For each confirmed finding, identify the invariant the code must enforce and the narrowest source change that enforces it at the last trusted decision point. Prefer specific repository-relative changes and regression tests over generic hardening advice. The audit describes fixes; it does not modify target source.
+For each confirmed finding, identify the invariant the code must enforce and the narrowest source change that enforces it at the last trusted decision point. Prefer specific repository-relative changes and regression tests over generic hardening advice. The audit describes fixes; it does not modify target source. Apply authorized website fixes only in the separate hardening mode above.
 
 ## Full audit workflow
 
