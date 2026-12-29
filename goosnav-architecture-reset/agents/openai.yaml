@@ -1,0 +1,4 @@
+interface:
+  display_name: "Goosnav Architecture Reset"
+  short_description: "Challenge a failing design against the customer’s goal"
+  default_prompt: "Use $goosnav-architecture-reset to work back from what the customer needs, test our assumptions and find the simplest design that delivers it reliably."

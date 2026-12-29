@@ -17,3 +17,12 @@ Marketing handles campaign work from private files. Marketing Infrastructure add
 - All 37 skill validators, pack validation, eight catalog tests and the Bash install test passed on Linux. PowerShell received structural checks only because pwsh was unavailable.
 - All eight tests in `python3 test_marketing.py` passed from the source and isolated Bash installations. Fictional trials verified a backup and restore, suppressed domain aliases and a profitable but undersampled creative.
 - The local workflows are complete. Live connectors, schedules and channel writes remain environment-specific. No provider account or actual campaign was used.
+
+## Architecture Reset
+
+Added `goosnav-architecture-reset` as a primary skill. Master routes repeated failures and design feasibility questions to it. The worked examples cover coloring existing art, a staffing report and an offline inventory scanner.
+
+- The standalone Bash and PowerShell installers produced identical copies on Linux. The macOS command wrapper ran under Bash on Linux. Native macOS and Windows were untested.
+- In isolated trials, agents replaced a lossy staffing calculation (2 of 8 independent checks passed before, 8 of 8 after), corrected a stale badge print without changing the renderer and identified the missing source photo in a planning request.
+- A spot ink trial checked exact winners for 1,092 vote sequences and verified that no call reached the simulated generative fallback.
+- All 38 skill validators, `python3 validate-pack.py`, both pack install tests and all eight Master catalog tests passed. The installed skill and Master matched their sources.

@@ -29,6 +29,7 @@ Use **[Goosnav Linting](goosnav-linting/SKILL.md)** (`$goosnav-linting`) to diag
 | [`delusionmaxxing`](delusionmaxxing/SKILL.md) | The work meets the brief but feels generic, a better result seems out of reach, or you want the agent to push beyond its first good answer. |
 | [`goosnav-software-productization-2-0`](goosnav-software-productization-2-0/SKILL.md) | The default for building and delivering apps. One browser build, a clean first run, a portable download and a hosted-ready site. |
 | `goosnav-mvp-delivery` | An idea must become a complete, launchable vertical slice with a shared core, GUI/CLI, fixtures, verifier, and proof. |
+| [`goosnav-architecture-reset`](goosnav-architecture-reset/SKILL.md) | Patches keep failing customers, or you want to challenge a proposed design before building it. Work back from the required result to find what to keep, repair or replace. |
 | `goosnav-codebase-upgrade` | A partially working MVP needs adversarial health audits, specialist repairs, end-user/browser proof, security hardening, honest docs, and GitHub readiness. |
 | [`goosnav-website-legal-audit`](goosnav-website-legal-audit/SKILL.md) | Review a website before launch. Trace privacy claims, child data, fonts, replay, marketing mail, recurring billing and user uploads to source and provider behavior. |
 | [`goosnav-marketing`](goosnav-marketing/SKILL.md) | Select a buyer, produce a campaign, rank sourced prospects, tag creative variants and review outcomes. Works directly from private CSV exports. |
@@ -48,6 +49,8 @@ Use **[Goosnav Linting](goosnav-linting/SKILL.md)** (`$goosnav-linting`) to diag
 | `goosnav-early-web-design` | A Goosnav interface should echo early-web catalogs or XP-inspired tools, with customer-centered workflows, clear Save/export choices, recognizable icons, and modern interaction quality. |
 | `minimal-html-web-design` | A page should be built from plain, semantic HTML with little or no CSS — highly functional, fast, accessible, and still sensibly organized. |
 | `evangelion-ui` | An interface should be art-directed in the classic Neon Genesis Evangelion instrument language — NERV/MAGI panels, analog CRT rendering, functional information design. |
+
+Try `$goosnav-architecture-reset` with “We've tuned the fill tool three times and it still paints outside the jacket. Fix it. I need editable colors under my original ink. No generative AI.” The [worked examples](goosnav-architecture-reset/references/worked-examples.md) show how to distinguish a bad mask from a stale write and how to test an idea before writing code.
 
 Try `$goosnav-out-of-distribution` with “Every version of this editor ends up with a timeline. Explore how else I could cut a clip to the beat.” Inspired by [Josh’s post on getting out of distribution](https://x.com/joshcrnls/status/2132914031279407324).
 
@@ -161,6 +164,7 @@ goosnav-skill-pack/
 ├── archive/              # retired methods, excluded from installation
 ├── goosnav-software-productization-2-0/
 ├── goosnav-mvp-delivery/
+├── goosnav-architecture-reset/
 ├── goosnav-codebase-upgrade/
 ├── goosnav-website-legal-audit/
 ├── goosnav-seo-optimization/
