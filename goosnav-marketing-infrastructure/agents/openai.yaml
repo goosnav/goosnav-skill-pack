@@ -1,0 +1,4 @@
+interface:
+  display_name: "Goosnav Marketing Infrastructure"
+  short_description: "Set up portable, private marketing data workflows"
+  default_prompt: "Use $goosnav-marketing-infrastructure to set up a private marketing workspace and verify a repeatable import and export."

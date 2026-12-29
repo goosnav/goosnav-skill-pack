@@ -1,0 +1,4 @@
+interface:
+  display_name: "Goosnav Marketing"
+  short_description: "Research buyers, run campaigns and evaluate results"
+  default_prompt: "Use $goosnav-marketing to choose one audience and offer, produce the first campaign and define the decision rule."

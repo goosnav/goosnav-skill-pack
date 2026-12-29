@@ -9,3 +9,11 @@ Master now selects Productization 2.0 at the start of app work. The old skill li
 ## Decisions skill
 
 Created Goosnav Decisions to separate user directions from agent choices. Validated pack, catalog, skill structure and an isolated installation. Review cases cover supersession, scope, private records, read-only work and missing alternatives.
+
+## Marketing
+
+Marketing handles campaign work from private files. Marketing Infrastructure adds optional, portable SQLite snapshots. Each installs alone. Master, the catalog and the pack entry points route both.
+
+- All 37 skill validators, pack validation, eight catalog tests and the Bash install test passed on Linux. PowerShell received structural checks only because pwsh was unavailable.
+- All eight tests in `python3 test_marketing.py` passed from the source and isolated Bash installations. Fictional trials verified a backup and restore, suppressed domain aliases and a profitable but undersampled creative.
+- The local workflows are complete. Live connectors, schedules and channel writes remain environment-specific. No provider account or actual campaign was used.

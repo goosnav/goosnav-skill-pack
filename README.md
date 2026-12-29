@@ -31,6 +31,8 @@ Use **[Goosnav Linting](goosnav-linting/SKILL.md)** (`$goosnav-linting`) to diag
 | `goosnav-mvp-delivery` | An idea must become a complete, launchable vertical slice with a shared core, GUI/CLI, fixtures, verifier, and proof. |
 | `goosnav-codebase-upgrade` | A partially working MVP needs adversarial health audits, specialist repairs, end-user/browser proof, security hardening, honest docs, and GitHub readiness. |
 | [`goosnav-website-legal-audit`](goosnav-website-legal-audit/SKILL.md) | Review a website before launch. Trace privacy claims, child data, fonts, replay, marketing mail, recurring billing and user uploads to source and provider behavior. |
+| [`goosnav-marketing`](goosnav-marketing/SKILL.md) | Select a buyer, produce a campaign, rank sourced prospects, tag creative variants and review outcomes. Works directly from private CSV exports. |
+| [`goosnav-marketing-infrastructure`](goosnav-marketing-infrastructure/SKILL.md) | Set up private SQLite snapshots, replay imports, verify exports and plan interchangeable connectors or recurring jobs. |
 | [`goosnav-seo-optimization`](goosnav-seo-optimization/SKILL.md) | Improve SEO and answer engine optimization (AEO). Repair public discovery and page content, set up search consoles and compare AI citations and recommendations against qualified visits. |
 | `pufferlib-refactoring` | Existing code needs PufferLib's five-pass simplification and C/CUDA style while preserving behavior, performance, and determinism. |
 | `goosnav-modular-coding-method` | Code must be built one contracted, testbenched black-box module at a time, with human sign-off between bricks and a growing assembly proven at every rung. |
@@ -223,6 +225,7 @@ python3 test_install_pack.py
 python3 goosnav-master/scripts/test_catalog.py
 python3 -m unittest discover -s goosnav-software-productization-2-0/scripts -p 'test_*.py'
 python3 goosnav-website-legal-audit/scripts/test_locate_flows.py
+python3 test_marketing.py
 python3 goosnav-seo-optimization/scripts/test_seo.py
 for validator in */scripts/validate_skill.py; do python3 "$validator"; done
 for validator in extra-skills/goosnav-*/scripts/validate_skill.py; do python3 "$validator"; done

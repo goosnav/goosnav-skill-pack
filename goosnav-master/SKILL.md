@@ -63,6 +63,7 @@ The [complete skill map](references/skill-map.md) covers every skill shipped in 
 | Idea to first working journey | Productization 2.0 sets delivery requirements first. Use `goosnav-mvp-delivery` to build the first complete task, plus design, linting and local-first skills as relevant. |
 | Broad repair of an inherited application | `goosnav-codebase-upgrade` owns triage, repairs, and evidence. Use design/lint specialists for its concrete findings; preserve the existing product. |
 | Website legal or liability review | Use `goosnav-website-legal-audit` to check privacy promises and the six conditional launch risks. Separate observed behavior, applicable law, authorized repairs and owner decisions. |
+| Campaigns, buyer research or marketing results | Use `goosnav-marketing` to prepare, measure and iterate. Use `goosnav-marketing-infrastructure` for persistent data setup, provider integration or recurring execution. Neither requires installing the other. |
 | SEO, AEO, GEO or search engine setup | Use `goosnav-seo-optimization` for robots.txt, sitemaps, search appearance, buyer-question research and hands-on console setup. Preserve private routes and verify each provider outcome separately. |
 | Browser app, new MVP, portable download or first-run repair | Start with `goosnav-software-productization-2-0`. Verify clean launch and the real workflow from the distributed build. |
 | Formal specification before code | `nasa-v-model`; the deliverable is a traceable specification and verification plan, not an implementation. |

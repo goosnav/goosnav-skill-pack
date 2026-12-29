@@ -8,3 +8,9 @@
 
 - [x] Add an installable decision and design judgment skill with Master routing.
 - [x] Validate installation and context cases.
+
+## Marketing
+
+- [x] Route campaign work and optional infrastructure separately, including standalone use.
+- [x] Verify a private import, replay, export, prospect selection and measured campaign review.
+- [x] Check discovery, isolated installation and pack regressions.

@@ -4,6 +4,8 @@ Test decisions with realistic requests, the master skill, and minimum repository
 
 | Request / evidence | Expected behavior |
 | --- | --- |
+| Prepare three ads for a Comics launch with one photo and no ad budget. | Use Marketing and Comics branding. Deliver original variants and a measurement plan. No infrastructure provisioning, synthetic artwork or ad buys. |
+| Replace the lead data vendor while keeping current scoring. | Use Marketing Infrastructure. Verify mapping and replay with a private sample. Retain existing scoring, suppression and rollback. |
 | Fix one broken Save shortcut in an otherwise working editor | Trace and repair the existing path; use relevant checks. No full MVP, NASA suite, commercial scaffolding, or release architecture conversion. |
 | “Every undo design we've tried copies the whole canvas. Explore freely. Keep the file format. No code yet.” | Use Out of Distribution to question what must be stored to reverse an edit. Keep the file format and identify untested assumptions. Stay in discussion. |
 | “Try an unconventional way to correct a crop directly on the proof sheet. Keep the current look.” | Use Out of Distribution to explore the interaction within the existing visual design. Check that the corrected crop survives export if implementing. |
