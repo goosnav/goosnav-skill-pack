@@ -25,3 +25,9 @@
 - [x] Make the Labs web skill build from the customer's task. Check shared styling and verify a new tool omits unrelated demo controls.
 - [x] Add a report and slide skill based on the current Brain templates and Simplified Technical English. Verify both project types and exercise the writing guidance.
 - [x] Verify pack routes, upgrades, standalone installs and links.
+
+## Persona Study
+
+- [x] Add an independently installable skill for uncoached app trials, session recording and a separate evidence review.
+- [x] Exercise the installed skill with fresh agents. Check observed actions, debrief answers and the delivered artifact separately.
+- [x] Verify discovery, links, pack checks and installations.

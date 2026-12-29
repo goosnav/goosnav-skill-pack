@@ -34,3 +34,11 @@ Renamed Fieldwork to `goosnav-labs-webdesign`. Checked the design repository at 
 - An independent registration tool used one input, a count and a download. Offline Chrome checks at 1280, 375 and 320 pixels verified nine downloads. The installed editor and archive examples passed draft, edition and download checks.
 - `goosnav-labs-report-design` uses the Brain's December templates. The importer reproduced 13 report and 11 slide files exactly. A trial report and briefing preserved a failed test and its conditions. Reviewed the supplied PDF proofs and their embedded fonts. The trial TeX sources were uncompiled. XeLaTeX and the specified fonts were unavailable.
 - Pack validation, 39 local validators, eight catalog tests, four importer tests and Bash and PowerShell upgrades passed on Linux. Native Windows, macOS and physical phones remain untested.
+
+## Persona Study
+
+Added `goosnav-persona-study` for independent first-use trials. It includes a participant brief, an interview, an outcome review and optional recording tools.
+
+- A fresh lead ran two uncoached desktop sessions on a fictional workshop roster in offline Chrome. Both participants expected the badge name Bee. The lead found Beatrice in both files and confirmed the error with a separate replay. A missed click also occurred on a plain dropdown. The study kept that observation separate from the verified export defect.
+- All 40 skill validators, pack validation, eight catalog tests, both pack installer tests and four recorder tests passed on Linux. Standalone Bash and PowerShell copies matched the source. A browser test exceeded its original 20-second launch limit. It passed with a 60-second allowance.
+- The exercise covered simulated users. For a product decision about human behavior, follow up with people using that product. Native macOS and Windows were untested.

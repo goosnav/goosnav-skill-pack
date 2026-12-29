@@ -57,6 +57,7 @@ The [complete skill map](references/skill-map.md) covers every skill shipped in 
 
 | Current job | Owner and additions |
 | --- | --- |
+| Can a newcomer complete a task without guidance? | Use `goosnav-persona-study` for simulated first encounters. Keep implementation knowledge out of the participant brief. Independently verify each outcome and report the limits. |
 | Repeated fixes miss the result, or a proposed architecture needs a reality check | Use `goosnav-architecture-reset` to recover the customer's goal, test the disputed assumption and decide how much must change. Verify any repair through the real entry point. |
 | Freeform exploration of code or design | Use `goosnav-out-of-distribution` to question assumptions and pursue unfamiliar approaches. Judge the result by what it lets the user do. |
 | “This works but feels generic,” “push further,” or a supposedly impossible goal | Apply `delusionmaxxing` alongside the relevant craft or engineering skill. Challenge the premise, try a serious alternative and finish the best result. Judge it in use. Measure when the goal calls for it. |
@@ -91,6 +92,7 @@ Use the updated notes to continue the remaining authorized work in this session.
 
 | Overlap | Resolution |
 | --- | --- |
+| Persona Study vs interface changes | The study lead observes the existing product. Keep the build stable during the round. If repairs are requested, use the findings to guide the changes and retest discovery with someone new. |
 | General modular design vs the strict Modular Coding Method | Small contracts and bounded changes are the general philosophy. Loading the strict method adds its one-brick cadence, accepted-contract protection, and explicit batch rules; select it when that method is wanted, not for every small edit. |
 | Modular size caps vs PufferLib's tolerance of long functions | Preserve the chosen architecture and accepted public contracts. Do not inline across accepted module boundaries or impose brick caps on an unrelated refactor. Ask only if an actual required contract conflicts. |
 | MVP and Productization 2.0 | MVP defines the useful slice within the delivery contract. Verify the first packaged slice early, then retest the final artifact. Keep developer commands separate from customer instructions. |

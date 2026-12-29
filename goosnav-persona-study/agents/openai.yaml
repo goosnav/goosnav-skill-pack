@@ -1,0 +1,4 @@
+interface:
+  display_name: "Goosnav Persona Study"
+  short_description: "Watch fresh agents try an app and verify their results"
+  default_prompt: "Use $goosnav-persona-study to run independent first-use sessions on this app, review what each agent did and verify what they actually achieved."

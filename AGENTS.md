@@ -55,6 +55,7 @@ Reject a design that needs a paragraph to explain its ordinary controls. Restore
 
 | Assignment | Starting point |
 | --- | --- |
+| Find out whether someone new can use the product without coaching | Use [Persona Study](goosnav-persona-study/SKILL.md). Give independent agents the task, record what they do and check what they actually get. Keep the participants separate from the product team and label the study as simulated. |
 | Repeated patches miss the customer's goal, or a proposed design rests on a shaky assumption | Use [Architecture Reset](goosnav-architecture-reset/SKILL.md). Define an acceptable result, test the assumption on a case that separates competing explanations and repair or replace the part that prevents it. |
 | Explore unconventional ways to build or design something | [Out of Distribution](goosnav-out-of-distribution/SKILL.md) gives the model room to question assumptions and invent possibilities. Check any capabilities the implementation relies on. |
 | Push beyond a first pass that technically works but falls short | [Delusionmaxxing](delusionmaxxing/SKILL.md) challenges the assumption holding the work back. Try a different approach on the hardest part and finish the strongest version within the brief. |
