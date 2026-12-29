@@ -37,6 +37,10 @@ At the start of each coding session, check the project’s documentation rules a
 
 After each task, test it and reconcile both files before continuing, pausing or handing off. Record partial work if interrupted. Check off verified outcomes only. Leave failed, blocked or untested work open with a precise recovery step. Preserve human notes and concurrent changes. Keep credentials, private inputs and chat transcripts out. See [examples and fresh-session guidance](references/project-contract.md#project-notes) for existing trackers, ambiguous paths and handoffs.
 
+## Preserve decisions and design judgment
+
+Use `goosnav-decisions` for product, design and engineering work. Before a consequential choice or asking something already decided, search applicable project and authorized shared decision records. Check the actual words, scope and any later corrections. Record lasting user decisions with their source, and keep tentative preferences and one-time permissions distinct. During implementation, keep a working list of meaningful design decisions you made without explicit direction and alternatives actually considered. Include relevant choices in the final handoff. Carry the current objective, corrections and decision references through compaction. Read the skill for storage, privacy and conflict handling.
+
 ## The philosophy
 
 - **A useful journey before a feature collection.** Ask why someone would open this today, what they can take away on a quiet day, and what could bring them back. Reuse an existing input/output path when a new capability belongs inside it. Keep demand hypotheses separate from implementation proof.

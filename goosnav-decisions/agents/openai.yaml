@@ -1,0 +1,4 @@
+interface:
+  display_name: "Goosnav Decisions"
+  short_description: "Preserve decisions and make design choices visible"
+  default_prompt: "Use $goosnav-decisions to apply my relevant prior decisions, keep my exact words and show the design choices and alternatives you considered."

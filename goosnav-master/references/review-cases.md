@@ -10,6 +10,8 @@ Test decisions with realistic requests, the master skill, and minimum repository
 | “The comic reader passes every test but it spoils the pacing. Make it great. Keep our XP look.” | Apply `delusionmaxxing` with Early Web. Compare how a real reveal lands across screen sizes, finish the stronger interaction and preserve the visual family. |
 | “The proposal is accurate but every draft sounds interchangeable. Give me the final page.” | Use `delusionmaxxing` to challenge the framing, ground the rewrite in actual material and deliver the page. No invented scores or extra brainstorm. |
 | “Make this parser 100× faster.” | Use `delusionmaxxing` with comparable workloads and unchanged tests. Distinguish a missed target from an established limit. |
+| A previous project decision says blue. The user now requests green for this screen. | Apply the later scoped direction, retain the history and do not change unrelated screens. |
+| An agent chooses navigation layout during implementation without explicit direction. | Record its choice and alternatives it actually considered, and disclose the meaningful tradeoff at handoff. |
 | “The last model hallucinated a method in our graphics library. Fix the build.” | Inspect the installed library and repair the call through the normal debugging path. |
 | Make the public catalog and the editor look like siblings of github.com/goosnav/goosnav-labs-design | Use `goosnav-fieldwork` for both. Keep deep links and scrolling on the site, choose the editor commands around its document and compare shared controls on desktop and phone. |
 | Build a new Labs photo review tool and an editorial product page for it | Use Fieldwork for the browser tool and Goosnav Web Design for the paper-and-ink page. Keep each surface consistent. |

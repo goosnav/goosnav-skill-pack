@@ -3,3 +3,8 @@
 - [x] Make Productization 2.0 the default in Master and related skills. Archive the old method and verify the active catalog and installers.
 - [x] Provide a portable browser package and a release check for both roots. Reject missing launchers and developer setup.
 - [x] Verify a cold browser journey from an extracted archive, test failure cases, and record platform limits.
+
+## Decisions skill
+
+- [x] Add an installable decision and design judgment skill with Master routing.
+- [x] Validate installation and context cases.

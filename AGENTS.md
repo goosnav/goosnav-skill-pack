@@ -19,6 +19,10 @@ For new apps, MVPs, launch repairs and releases, open [Productization 2.0](goosn
 
 For coding work, follow [Master's project notes](goosnav-master/references/project-contract.md#project-notes) by default, even when using just one specialist. Read `dev/roadmap.md` and `dev/progress.md` at the target project root and create missing files before implementation. Keep the ordered goals and completion checks in the roadmap. After each task, test the result and update both files with verified status, blockers and the next step. Check inherited claims against the current code and request. Preserve existing notes and respect read-only or limited-file requests.
 
+## Preserve decisions
+
+Use [Goosnav Decisions](goosnav-decisions/SKILL.md) to find applicable prior directions before consequential choices, retain durable user decisions in their actual words and make the agent's own meaningful design choices and considered alternatives visible at handoff. Keep decisions separate from progress notes and respect privacy and scope.
+
 ## Choose a visual direction
 
 | What you see or were asked for | What to open |
