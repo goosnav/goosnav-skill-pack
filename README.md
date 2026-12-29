@@ -43,7 +43,8 @@ Use **[Goosnav Linting](goosnav-linting/SKILL.md)** (`$goosnav-linting`) to diag
 | [`goosnav-out-of-distribution`](goosnav-out-of-distribution/SKILL.md) | You want to explore unconventional approaches to code or design. Let the model imagine capabilities freely, then test the ideas that depend on them. |
 | `nasa-v-model` | An idea must become a complete, traceable specification suite (ConOps → requirements → architecture → detailed design → V&V, with a traceability matrix) before anyone writes code. |
 | `aesthetic-web-design` | A web page or app needs deliberate art direction and intuitive controls. Fix unclear grouping, placement and symbols before adding explanatory text; remove AI filler while retaining useful labels and meaning. |
-| [`goosnav-fieldwork`](goosnav-fieldwork/SKILL.md) | Create a website or app in the [goosnav-labs-design](https://github.com/goosnav/goosnav-labs-design) family. Adapt Fieldwork or Heraldry to the task with the bundled fonts, icons, website and editor. |
+| [`goosnav-labs-webdesign`](goosnav-labs-webdesign/SKILL.md) | Apply the [Labs visual language](https://github.com/goosnav/goosnav-labs-design) to a site or app. Choose the workflow and controls for the customer first. |
+| [`goosnav-labs-report-design`](goosnav-labs-report-design/SKILL.md) | Write a technical paper or briefing in Simplified Technical English. Use the Goosnav Brain's report and slide layouts. |
 | `goosnav-web-design` | A Labs site or existing interface needs the editorial style with strong type, paper and ink, crisp rules, and purposeful primary-color accents. |
 | `goosnav-elegant-interaction` | A working UI needs the Goosnav Steve Jobs-style simplification pass. Decide which steps, titles and labels earn space within the existing visual identity. |
 | `goosnav-early-web-design` | A Goosnav interface should echo early-web catalogs or XP-inspired tools, with customer-centered workflows, clear Save/export choices, recognizable icons, and modern interaction quality. |
@@ -122,16 +123,18 @@ Choose one primary design skill for a screen. Keep its typography, geometry, and
 
 | Direction | Character | Example request | Working specimen |
 | --- | --- | --- | --- |
-| **Labs Fieldwork** | Gray panes, illustrated icons, compact menus and an optional Heraldry edition. | `Use $goosnav-fieldwork to build a Labs photo review tool.` | [Pattern Archive site](goosnav-fieldwork/examples/patterns/index.html) · [Field Notes app](goosnav-fieldwork/assets/index.html) |
+| **Labs Web Design** | Fieldwork Screen, gray surfaces, square controls and optional Heraldry. | `Use $goosnav-labs-webdesign to build a registration list tool.` | [Component CSS](goosnav-labs-webdesign/assets/labs.css) · [Pattern Archive](goosnav-labs-webdesign/examples/patterns/index.html) · [Field Notes](goosnav-labs-webdesign/examples/field-notes.html) |
 | **Goosnav core** | Editorial engineering: strong sans headings, Times prose, white space, ruled task regions, square controls; selective red, blue, and yellow. | `Use $goosnav-web-design to design an editorial Labs product page.` | [Local workbench](goosnav-web-design/assets/workbench.html) |
 | **Goosnav early web** | Searchable catalogs, visible categories, compact navigation, restrained blue title bars, inset fields, and shallow bevels. Choose a coherent early-web or desktop family for the task. | `Use $goosnav-early-web-design for a refined early-internet software catalog.` | [Searchable catalog](goosnav-early-web-design/assets/catalog.html) |
 | **Evangelion instruments** | Condensed instrument type, precise framing, semantic luminous color, optional CRT texture, and real product state. Select explicitly for this direction. | `Use $evangelion-ui to style this JSON workbench with subtle analog effects.` | [JSON inspector](evangelion-ui/assets/inspector.html) and [screen recipes](evangelion-ui/assets/templates/index.html) |
 
 For the Comics Windows XP look, use the [4snav recipe with desktop and phone captures](goosnav-early-web-design/references/4snav-luna.md). For the interaction decisions behind that design, use [Elegant Interaction](goosnav-elegant-interaction/SKILL.md) with any existing visual identity. Productization 2.0 includes [lessons on recurring customer value and proof](goosnav-software-productization-2-0/references/4snav-product-decisions.md).
 
-Use `$goosnav-fieldwork` when the brief points to goosnav-labs-design, including public websites. Compare the [Pattern Archive](goosnav-fieldwork/examples/patterns/index.html) with the [Field Notes editor](goosnav-fieldwork/assets/index.html). The archive uses ordinary links and downloadable tiles. The editor uses a toolbar and a persistent draft. Both use the same type, controls and surfaces.
+Use `$goosnav-labs-webdesign` for [Goosnav Labs design](https://github.com/goosnav/goosnav-labs-design), Fieldwork or Heraldry. A single-file converter can use the [fixed styles](goosnav-labs-webdesign/assets/labs.css), fonts and one button. A photo browser may need navigation and an inspector. Start with the task and compare only the relevant components to the demos.
 
-Fieldwork bundles the unchanged starter assets from [goosnav-labs-design at 7ba5612](https://github.com/goosnav/goosnav-labs-design/blob/7ba56128ab8c4bddb38979d200ebc9613b42ed35/public/goosnav-fieldwork.zip). For updates, refresh `assets/`, review changes in upstream instructions and metadata against the pack adaptations, and update the source revision and archive digest. Preserve the pack examples, guidance, installers and validators. Check the download with `python3 goosnav-fieldwork/scripts/validate_skill.py --archive /path/to/goosnav-fieldwork.zip` and run the [adaptation cases](goosnav-fieldwork/references/review-cases.md).
+The former `goosnav-fieldwork` name is retired. Use the new invocation in saved prompts. A full pack upgrade moves an unchanged copy of the previous skill to `.agents/archive/` when that slot is free. Linked or customized copies remain in place.
+
+The [adaptation cases](goosnav-labs-webdesign/references/review-cases.md) distinguish the current design repository from the deployed example version. To verify the example assets, run `python3 goosnav-labs-webdesign/scripts/validate_skill.py --archive /path/to/goosnav-fieldwork.zip` against the [pinned starter](https://github.com/goosnav/goosnav-labs-design/blob/7ba56128ab8c4bddb38979d200ebc9613b42ed35/public/goosnav-fieldwork.zip).
 
 The core and early-web source notes distinguish current Labs/3D Comic Engine implementation, documented brand rules, and the owner's October 23, 2026 extension for controlled primary-color accents and refined early-web chrome. Comics artwork, lettering, and assigned product colors keep their own rules. Evangelion remains an optional direction rather than the default Goosnav identity.
 
@@ -145,6 +148,10 @@ cover editors; the catalog specimen keeps its browsing focus.
 To inspect the specimens, open their HTML files from your local checkout in a browser. They include their local CSS/JavaScript resources and need no build step. GitHub's file view displays the source. Install from the source folders to get the current skill, references, and assets.
 
 The former embedded `evangelion-ui.zip` snapshot has been retired so there is one current version of that skill. The folder and its installers include the updated application example.
+
+## Labs reports and presentations
+
+Try `$goosnav-labs-report-design` with “Use these test results to prepare an editable report and a short briefing. Explain whether the release criteria were met.” The skill covers [writing](goosnav-labs-report-design/references/writing.md), [technical papers](goosnav-labs-report-design/references/reports.md) and [slide layouts](goosnav-labs-report-design/references/slides.md). It includes an [offline importer](goosnav-labs-report-design/scripts/start_project.py) for the reviewed ShareLaTeX and Beamer projects. Exact projects require an authorized Brain checkout or original ZIP. Private templates and licensed fonts stay outside this pack.
 
 ## Layout
 
@@ -176,7 +183,8 @@ goosnav-skill-pack/
 ├── goosnav-out-of-distribution/
 ├── nasa-v-model/
 ├── aesthetic-web-design/
-├── goosnav-fieldwork/
+├── goosnav-labs-webdesign/
+├── goosnav-labs-report-design/
 ├── goosnav-web-design/
 ├── goosnav-elegant-interaction/
 ├── goosnav-early-web-design/
@@ -230,6 +238,7 @@ python3 goosnav-master/scripts/test_catalog.py
 python3 -m unittest discover -s goosnav-software-productization-2-0/scripts -p 'test_*.py'
 python3 goosnav-website-legal-audit/scripts/test_locate_flows.py
 python3 test_marketing.py
+python3 goosnav-labs-report-design/scripts/test_start_project.py
 python3 goosnav-seo-optimization/scripts/test_seo.py
 for validator in */scripts/validate_skill.py; do python3 "$validator"; done
 for validator in extra-skills/goosnav-*/scripts/validate_skill.py; do python3 "$validator"; done

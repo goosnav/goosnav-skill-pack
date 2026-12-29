@@ -1,0 +1,4 @@
+interface:
+  display_name: "Goosnav Labs Report Design"
+  short_description: "Write clear Labs reports and technical slide decks"
+  default_prompt: "Use $goosnav-labs-report-design to turn this evidence into a Goosnav Labs report or briefing in Simplified Technical English."

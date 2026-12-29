@@ -6,8 +6,9 @@ from tempfile import TemporaryDirectory
 import unittest
 
 ROOT = Path(__file__).resolve().parent
-OLD = "goosnav-software-productization"
-CURRENT = OLD + "-2-0"
+PRODUCTIZATION = "goosnav-software-productization-2-0"
+WEB_DESIGN = "goosnav-labs-webdesign"
+RETIRED = ("goosnav-software-productization", "goosnav-fieldwork")
 
 
 class InstallTests(unittest.TestCase):
@@ -16,36 +17,56 @@ class InstallTests(unittest.TestCase):
             repo = Path(temp) / "target project"
             repo.mkdir()
             active = repo / ".agents/skills"
-            legacy = active / OLD
-            backup = repo / ".agents/archive" / OLD
+            archive = repo / ".agents/archive"
 
             def install():
                 result = subprocess.run([*command, str(repo)], cwd=ROOT, capture_output=True, text=True)
                 self.assertEqual(result.returncode, 0, result.stdout + result.stderr)
-                self.assertTrue((active / "goosnav-master/SKILL.md").is_file())
-                for name in ("SKILL.md", "scripts/local_release.py", "assets/browser/run.sh",
+                for name in ("goosnav-master", PRODUCTIZATION, WEB_DESIGN, "goosnav-labs-report-design"):
+                    self.assertEqual((active / name / "SKILL.md").read_bytes(), (ROOT / name / "SKILL.md").read_bytes())
+                for name in ("scripts/local_release.py", "assets/browser/run.sh",
                              "assets/browser/run.ps1", "assets/browser/run.command", "assets/browser/run.cmd"):
-                    self.assertEqual((active / CURRENT / name).read_bytes(), (ROOT / CURRENT / name).read_bytes())
+                    self.assertEqual((active / PRODUCTIZATION / name).read_bytes(), (ROOT / PRODUCTIZATION / name).read_bytes())
 
             install()
-            self.assertFalse(legacy.exists())
-            self.assertFalse(backup.exists())
-            original = ROOT / "archive" / OLD
-            shutil.copytree(original, legacy)
-            note = legacy / "changes.txt"
-            note.write_text("keep my edits")
+            for name in RETIRED:
+                self.assertFalse((active / name).exists())
+                self.assertFalse((archive / name).exists())
+                shutil.copytree(ROOT / "archive" / name, active / name)
+                (active / name / "changes.txt").write_text("keep my edits")
             install()
-            self.assertEqual(note.read_text(), "keep my edits")
-            self.assertFalse(backup.exists())
-            note.unlink()
+            for name in RETIRED:
+                note = active / name / "changes.txt"
+                self.assertEqual(note.read_text(), "keep my edits")
+                self.assertFalse((archive / name).exists())
+                note.unlink()
+
+            # An otherwise identical directory linked from elsewhere stays put.
+            old = active / "goosnav-fieldwork"
+            external = repo / "custom location"
+            old.rename(external)
+            try:
+                old.symlink_to(external, target_is_directory=True)
+            except OSError:  # Symlinks may be unavailable on Windows.
+                external.rename(old)
+            else:
+                install()
+                self.assertTrue(old.is_symlink())
+                self.assertFalse((archive / old.name).exists())
+                old.unlink()
+                external.rename(old)
+
             install()
-            self.assertFalse(legacy.exists())
-            self.assertEqual((backup / "SKILL.md").read_bytes(), (original / "SKILL.md").read_bytes())
-            (backup / "notes").touch()
-            shutil.copytree(original, legacy)
+            for name in RETIRED:
+                self.assertFalse((active / name).exists())
+                original = ROOT / "archive" / name
+                self.assertEqual((archive / name / "SKILL.md").read_bytes(), (original / "SKILL.md").read_bytes())
+                (archive / name / "notes").touch()
+                shutil.copytree(original, active / name)
             install()
-            self.assertTrue((backup / "notes").is_file())
-            self.assertTrue((legacy / "SKILL.md").is_file())
+            for name in RETIRED:
+                self.assertTrue((archive / name / "notes").is_file())
+                self.assertTrue((active / name / "SKILL.md").is_file())
 
     @unittest.skipUnless(shutil.which("bash"), "no Bash")
     def test_bash(self):

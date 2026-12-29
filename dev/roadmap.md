@@ -19,3 +19,9 @@
 
 - [x] Add a standalone skill for questioning existing and proposed designs against the customer's required result. Check discovery and isolated installation.
 - [x] Exercise the skill on repairs and planning with independent agents. Verify the resulting behavior and pack checks.
+
+## Labs design skills
+
+- [x] Make the Labs web skill build from the customer's task. Check shared styling and verify a new tool omits unrelated demo controls.
+- [x] Add a report and slide skill based on the current Brain templates and Simplified Technical English. Verify both project types and exercise the writing guidance.
+- [x] Verify pack routes, upgrades, standalone installs and links.

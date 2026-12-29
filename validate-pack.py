@@ -16,7 +16,8 @@ REQUIRED_PRIMARY_SKILLS = {
     "goosnav-software-productization-2-0",
     "goosnav-linting",
     "goosnav-codebase-upgrade",
-    "goosnav-fieldwork",
+    "goosnav-labs-webdesign",
+    "goosnav-labs-report-design",
     "goosnav-web-design",
     "goosnav-early-web-design",
 }
@@ -132,8 +133,9 @@ def main() -> int:
     missing = REQUIRED_PRIMARY_SKILLS - primary_names
     if missing:
         errors.append(f"missing required primary skills: {', '.join(sorted(missing))}")
-    if "goosnav-software-productization" in {skill.name for skill in skills}:
-        errors.append("retired productization skill must stay in archive/")
+    for retired in {"goosnav-software-productization", "goosnav-fieldwork"}:
+        if retired in {skill.name for skill in skills}:
+            errors.append(f"retired {retired} must stay in archive/")
 
     if not primary_skills:
         errors.append("no primary skill directories found")

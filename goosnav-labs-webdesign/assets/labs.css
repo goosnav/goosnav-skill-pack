@@ -1,0 +1,83 @@
+/* Fixed Fieldwork appearance. Scope to the product surface. No layout or runtime. */
+@font-face {
+  font-family: "Fieldwork Screen";
+  src: url("fonts/screen-regular.woff2") format("woff2");
+  font-weight: 400;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Fieldwork Screen";
+  src: url("fonts/screen-bold.woff2") format("woff2");
+  font-weight: 700;
+  font-display: swap;
+}
+.labs {
+  color-scheme: light;
+  --ink: #202020;
+  --muted: #555;
+  --paper: #fafafa;
+  --chrome: #e8e8e8;
+  --line: #aaa;
+  --accent: #145a42;
+  --fw-heading-bg: #e6e6e6;
+  --fw-rail: #f7f7f7;
+  --raised: inset 1px 1px #fff, inset -1px -1px #cccecc, 0 1px 1px #0002;
+  color: var(--ink);
+  background: var(--paper);
+  font: 12px/16px "Fieldwork Screen", Tahoma, Arial, sans-serif;
+}
+.labs .fw-heading {
+  font: inherit;
+  font-weight: 400;
+  text-transform: uppercase;
+  padding: 3px 7px;
+  margin: 0;
+  background: var(--fw-heading-bg);
+  border-block-end: 1px solid var(--line);
+  box-shadow: inset 0 1px #fafafa;
+}
+.labs :where(button, .button, input, textarea, select) {
+  box-sizing: border-box;
+  font: inherit;
+  color: inherit;
+  max-inline-size: 100%;
+  border-radius: 0;
+}
+.labs :where(button, .button) {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  min-block-size: 23px;
+  padding: 1px 9px;
+  border: 1px solid #8b8b8b;
+  background: var(--chrome);
+  box-shadow: var(--raised);
+  text-decoration: none;
+  cursor: pointer;
+}
+.labs :where(button, .button)[hidden] { display: none; }
+.labs :where(button, .button):hover:not(:disabled) { background: #f3f3f3; border-color: #707070; }
+.labs :where(button, .button):is(:active, [aria-pressed="true"]):not(:disabled) {
+  background: #d7d7d7;
+  box-shadow: inset 1px 1px 1px #0003;
+}
+.labs :where(button, .button).primary { border-color: #565656; font-weight: 700; }
+.labs button:disabled { color: var(--muted); box-shadow: none; cursor: default; }
+.labs :where(input:not([type=checkbox],[type=radio],[type=range],[type=color],[type=file],[type=submit],[type=button],[type=reset],[type=image]), select, textarea) {
+  min-block-size: 23px;
+  padding: 1px 4px;
+  border: 1px solid #888;
+  background: var(--paper);
+  box-shadow: inset 1px 1px 1px #0002;
+}
+.labs a { color: inherit; }
+.labs [aria-current]:not([aria-current=false]) { text-decoration: underline; }
+.labs :focus-visible { outline: 2px solid currentColor; outline-offset: 1px; }
+@media (max-width: 600px), (pointer: coarse) {
+  .labs :where(button, .button, select, textarea, input:not([type=checkbox],[type=radio])) {
+    min-inline-size: 44px;
+    min-block-size: 44px;
+  }
+  .labs :where(input, select, textarea) { font-size: max(1rem, 16px); }
+}

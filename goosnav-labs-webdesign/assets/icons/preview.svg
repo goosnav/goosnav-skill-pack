@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" stroke-linejoin="round" stroke-linecap="round">
+<defs>
+<linearGradient id="leaf" x1=".25" y1="0" x2=".56" y2="1">
+<stop offset="0" stop-color="#d7f876"/>
+<stop offset="0.36" stop-color="#84ce41"/>
+<stop offset="0.73" stop-color="#46a02b"/>
+<stop offset="1" stop-color="#237e2b"/>
+</linearGradient>
+<linearGradient id="pine" x1=".25" y1="0" x2=".56" y2="1">
+<stop offset="0" stop-color="#9bdd8b"/>
+<stop offset="0.36" stop-color="#47a961"/>
+<stop offset="0.73" stop-color="#197349"/>
+<stop offset="1" stop-color="#0c593c"/>
+</linearGradient>
+<linearGradient id="sky" x1=".25" y1="0" x2=".56" y2="1">
+<stop offset="0" stop-color="#52a5de"/>
+<stop offset="0.36" stop-color="#83d5fc"/>
+<stop offset="0.73" stop-color="#e8fbff"/>
+<stop offset="1" stop-color="#ffffff"/>
+</linearGradient>
+<linearGradient id="paper" x1=".25" y1="0" x2=".56" y2="1">
+<stop offset="0" stop-color="#ffffff"/>
+<stop offset="0.36" stop-color="#fdfdf6"/>
+<stop offset="0.73" stop-color="#e6edf2"/>
+<stop offset="1" stop-color="#c1d0de"/>
+</linearGradient>
+</defs>
+<ellipse cx="16" cy="28" rx="12" ry="1.3" fill="#20302b44" stroke="none" stroke-width="1.3"/>
+<rect x="2" y="5" width="28" height="22" rx="1" fill="url(#paper)" stroke="#405a65" stroke-width="1.3"/>
+<rect x="4.5" y="7.5" width="23" height="16" rx="0" fill="url(#sky)" stroke="#39586d" stroke-width="1"/>
+<ellipse cx="22" cy="11" rx="2" ry="2" fill="#ffec69" stroke="none" stroke-width="1.3"/>
+<path d="M5 21L12 10L17 17L20 14L27 21V23H5Z" fill="url(#pine)" stroke="none" stroke-width="1.3"/>
+<path d="M9 15L12 10L15 15L12 13L11 15Z" fill="white" stroke="none" stroke-width="1.3"/>
+<path d="M5 21Q14 16 21 19L27 17V23H5Z" fill="url(#leaf)" stroke="none" stroke-width="1.3"/>
+<path d="M16 20L23 20L17 23H10Z" fill="#acedff" stroke="none" stroke-width="1.3"/>
+<path d="M6 25H22" fill="none" stroke="#fff" stroke-width="1.3"/>
+</svg>

@@ -26,3 +26,11 @@ Added `goosnav-architecture-reset` as a primary skill. Master routes repeated fa
 - In isolated trials, agents replaced a lossy staffing calculation (2 of 8 independent checks passed before, 8 of 8 after), corrected a stale badge print without changing the renderer and identified the missing source photo in a planning request.
 - A spot ink trial checked exact winners for 1,092 vote sequences and verified that no call reached the simulated generative fallback.
 - All 38 skill validators, `python3 validate-pack.py`, both pack install tests and all eight Master catalog tests passed. The installed skill and Master matched their sources.
+
+## Labs design skills
+
+Renamed Fieldwork to `goosnav-labs-webdesign`. Checked the design repository at `8330b33` and verified the example assets against the deployed `7ba5612` ZIP. The fixed component stylesheet works without a demo or appearance runtime.
+
+- An independent registration tool used one input, a count and a download. Offline Chrome checks at 1280, 375 and 320 pixels verified nine downloads. The installed editor and archive examples passed draft, edition and download checks.
+- `goosnav-labs-report-design` uses the Brain's December templates. The importer reproduced 13 report and 11 slide files exactly. A trial report and briefing preserved a failed test and its conditions. Reviewed the supplied PDF proofs and their embedded fonts. The trial TeX sources were uncompiled. XeLaTeX and the specified fonts were unavailable.
+- Pack validation, 39 local validators, eight catalog tests, four importer tests and Bash and PowerShell upgrades passed on Linux. Native Windows, macOS and physical phones remain untested.

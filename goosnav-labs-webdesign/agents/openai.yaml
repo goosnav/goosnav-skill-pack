@@ -1,0 +1,5 @@
+interface:
+  display_name: "Goosnav Labs Web Design"
+  short_description: "Apply the Labs visual style to a task-specific interface"
+  brand_color: "#145A42"
+  default_prompt: "Use $goosnav-labs-webdesign to design this product around the user's task. Apply Fieldwork styling and omit unrelated demo features."

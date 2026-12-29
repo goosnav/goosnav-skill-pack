@@ -47,7 +47,7 @@ foreach ($Installer in $Installers) {
 }
 
 # Retire the matching previous pack copy without deleting it or touching custom installs.
-function Get-ProductizationInventory([string]$Path) {
+function Get-SkillInventory([string]$Path) {
     foreach ($File in Get-ChildItem -LiteralPath $Path -Recurse -Force) {
         if ($File.Attributes -band [IO.FileAttributes]::ReparsePoint) { throw "Linked legacy content" }
         $Relative = $File.FullName.Substring($Path.Length)
@@ -56,24 +56,25 @@ function Get-ProductizationInventory([string]$Path) {
     }
 }
 
-function Move-RetiredProductization([string]$Base) {
+function Move-RetiredSkill([string]$Base, [string]$Name, [string]$Replacement) {
     $Agents = Join-Path $Base ".agents"
     $Skills = Join-Path $Agents "skills"
     $Archive = Join-Path $Agents "archive"
-    $Old = Join-Path $Skills "goosnav-software-productization"
+    $Old = Join-Path $Skills $Name
     if (-not (Test-Path -LiteralPath $Old -PathType Container)) { return }
-    $Reference = Join-Path $PackRoot "archive/goosnav-software-productization"
-    $Backup = Join-Path $Archive "goosnav-software-productization"
+    $Reference = Join-Path $PackRoot "archive/$Name"
+    $Backup = Join-Path $Archive $Name
     try {
         foreach ($Path in @($Agents, $Skills, $Archive, $Old, $Reference)) {
             if ((Test-Path -LiteralPath $Path) -and ((Get-Item -Force -LiteralPath $Path).Attributes -band [IO.FileAttributes]::ReparsePoint)) {
                 throw "Linked directory"
             }
         }
+        if (-not (Test-Path -LiteralPath (Join-Path $Skills "$Replacement/SKILL.md") -PathType Leaf)) { throw "Replacement unavailable" }
         if (-not (Test-Path -LiteralPath (Join-Path $Reference "SKILL.md") -PathType Leaf)) { throw "Archive source unavailable" }
         if (Test-Path -LiteralPath $Backup) { throw "Existing archive" }
-        $Expected = @(Get-ProductizationInventory $Reference)
-        $Current = @(Get-ProductizationInventory $Old)
+        $Expected = @(Get-SkillInventory $Reference)
+        $Current = @(Get-SkillInventory $Old)
         if (-not $Expected.Count -or (Compare-Object $Expected $Current -CaseSensitive)) {
             throw "Directory differs from the archived copy"
         }
@@ -81,11 +82,12 @@ function Move-RetiredProductization([string]$Base) {
         [IO.Directory]::Move($Old, $Backup)
         Write-Host "Archived retired skill: $Backup"
     } catch {
-        Write-Warning "Retained $Old. Use goosnav-software-productization-2-0 for apps. $_"
+        Write-Warning "Retained $Old. Use $Replacement for new work. $_"
     }
 }
 
-if ($Scope -eq "Repo") { Move-RetiredProductization $ResolvedRepo }
-else { Move-RetiredProductization $HOME }
+$Base = if ($Scope -eq "Repo") { $ResolvedRepo } else { $HOME }
+Move-RetiredSkill $Base "goosnav-software-productization" "goosnav-software-productization-2-0"
+Move-RetiredSkill $Base "goosnav-fieldwork" "goosnav-labs-webdesign"
 
 Write-Host "Installed $($Installers.Count) primary Goosnav skills. Supplemental skills under extra-skills are opt-in."
