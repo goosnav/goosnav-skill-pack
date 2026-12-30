@@ -53,8 +53,11 @@ Reject a design that needs a paragraph to explain its ordinary controls. Restore
 
 ## Choose the engineering or product skill by the job
 
+Before adding a layer, name what would fail without it. Start with a direct path through the tools the project already uses. Count the work to run and recover the result, including any burden passed to the customer. Apply the same test to extra agents, tools and instructions.
+
 | Assignment | Starting point |
 | --- | --- |
+| A working system is overbuilt, or a proposal adds services and agents before they have a job | Use [Simple Systems](goosnav-simple-systems/SKILL.md). Try the direct route on the case most likely to justify the extra machinery. Keep the protections that matter. |
 | Find out whether someone new can use the product without coaching | Use [Persona Study](goosnav-persona-study/SKILL.md). Give independent agents the task, record what they do and check what they actually get. Keep the participants separate from the product team and label the study as simulated. |
 | Repeated patches miss the customer's goal, or a proposed design rests on a shaky assumption | Use [Architecture Reset](goosnav-architecture-reset/SKILL.md). Define an acceptable result, test the assumption on a case that separates competing explanations and repair or replace the part that prevents it. |
 | Explore unconventional ways to build or design something | [Out of Distribution](goosnav-out-of-distribution/SKILL.md) gives the model room to question assumptions and invent possibilities. Check any capabilities the implementation relies on. |

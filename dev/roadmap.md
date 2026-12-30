@@ -31,3 +31,9 @@
 - [x] Add an independently installable skill for uncoached app trials, session recording and a separate evidence review.
 - [x] Exercise the installed skill with fresh agents. Check observed actions, debrief answers and the delivered artifact separately.
 - [x] Verify discovery, links, pack checks and installations.
+
+## Simple Systems
+
+- [x] Add a standalone skill for choosing a direct design and removing unnecessary complexity from software and agent workflows.
+- [x] Try it on an existing system and a proposed design. Verify that simplification preserves the hard requirements.
+- [x] Verify pack discovery, reference links, tests and isolated installation.

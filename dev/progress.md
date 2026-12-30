@@ -42,3 +42,11 @@ Added `goosnav-persona-study` for independent first-use trials. It includes a pa
 - A fresh lead ran two uncoached desktop sessions on a fictional workshop roster in offline Chrome. Both participants expected the badge name Bee. The lead found Beatrice in both files and confirmed the error with a separate replay. A missed click also occurred on a plain dropdown. The study kept that observation separate from the verified export defect.
 - All 40 skill validators, pack validation, eight catalog tests, both pack installer tests and four recorder tests passed on Linux. Standalone Bash and PowerShell copies matched the source. A browser test exceeded its original 20-second launch limit. It passed with a 60-second allowance.
 - The exercise covered simulated users. For a product decision about human behavior, follow up with people using that product. Native macOS and Windows were untested.
+
+## Simple Systems
+
+Added `goosnav-simple-systems` and linked the original discussion, the two quoted posts and three replies in its worked examples. The infrastructure choices are independent. Master distinguishes simplification from diagnosing a design that fails the customer.
+
+- In a temporary stockroom project, an independent agent replaced seven classes with two functions. The original and simplified commands both passed five external checks, including an open file reader and a partial write failure. No physical printer was involved.
+- A voicemail planning trial retained team access, durable audio and duplicate protection without three proposed agents. A separate review of fictional invoice results retained deterministic checks and human release. Neither trial used a live provider.
+- Pack validation, all 41 skill validators, eight catalog tests and both pack installer tests passed on Linux. The standalone Bash and PowerShell installs matched the source. The macOS wrapper ran under Bash on Linux. Native macOS and Windows were untested. No open implementation work remains.

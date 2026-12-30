@@ -30,6 +30,7 @@ Use **[Goosnav Linting](goosnav-linting/SKILL.md)** (`$goosnav-linting`) to diag
 | [`goosnav-software-productization-2-0`](goosnav-software-productization-2-0/SKILL.md) | The default for building and delivering apps. One browser build, a clean first run, a portable download and a hosted-ready site. |
 | `goosnav-mvp-delivery` | An idea must become a complete, launchable vertical slice with a shared core, GUI/CLI, fixtures, verifier, and proof. |
 | [`goosnav-persona-study`](goosnav-persona-study/SKILL.md) | Watch fresh agents try a working product without coaching. Compare what each one believes happened with the actual result. |
+| [`goosnav-simple-systems`](goosnav-simple-systems/SKILL.md) | A proposed stack looks overbuilt or a working system has too many moving parts. Find the simplest reliable route and test what can go. |
 | [`goosnav-architecture-reset`](goosnav-architecture-reset/SKILL.md) | Patches keep failing customers, or you want to challenge a proposed design before building it. Work back from the required result to find what to keep, repair or replace. |
 | `goosnav-codebase-upgrade` | A partially working MVP needs adversarial health audits, specialist repairs, end-user/browser proof, security hardening, honest docs, and GitHub readiness. |
 | [`goosnav-website-legal-audit`](goosnav-website-legal-audit/SKILL.md) | Review a website before launch. Trace privacy claims, child data, fonts, replay, marketing mail, recurring billing and user uploads to source and provider behavior. |
@@ -53,6 +54,8 @@ Use **[Goosnav Linting](goosnav-linting/SKILL.md)** (`$goosnav-linting`) to diag
 | `evangelion-ui` | An interface should be art-directed in the classic Neon Genesis Evangelion instrument language — NERV/MAGI panels, analog CRT rendering, functional information design. |
 
 Try `$goosnav-persona-study` with “Can a new volunteer get the right badge file for tomorrow’s workshop? Try two different perspectives, show me what they missed and leave the app alone.” Inspired by [taoki’s post](https://x.com/justalexoki/status/2137954436827791531). The [field guide](goosnav-persona-study/references/field-guide.md) provides a participant brief, recording options and a debrief. The [review method](goosnav-persona-study/references/review.md) checks the actual output. These are simulated usability trials. Human acceptance still belongs to the people using the product.
+
+Try `$goosnav-simple-systems` with “We use four agents, a search index and a queue to draft release notes. What could we remove without losing accuracy?” The [worked examples](goosnav-simple-systems/references/worked-examples.md) apply ideas from [Kerman Kohli’s thread](https://x.com/kermankohli/status/2138096901140721686) and [John Hwang’s reply](https://x.com/ainativefirm/status/2138018509812855158) to software and agent design.
 
 Try `$goosnav-architecture-reset` with “We've tuned the fill tool three times and it still paints outside the jacket. Fix it. I need editable colors under my original ink. No generative AI.” The [worked examples](goosnav-architecture-reset/references/worked-examples.md) show how to distinguish a bad mask from a stale write and how to test an idea before writing code.
 
@@ -175,6 +178,7 @@ goosnav-skill-pack/
 ├── goosnav-software-productization-2-0/
 ├── goosnav-mvp-delivery/
 ├── goosnav-persona-study/
+├── goosnav-simple-systems/
 ├── goosnav-architecture-reset/
 ├── goosnav-codebase-upgrade/
 ├── goosnav-website-legal-audit/

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Goosnav Simple Systems"
+  short_description: "Remove unnecessary layers and keep the guarantees"
+  default_prompt: "Use $goosnav-simple-systems to simplify this system. Show what each remaining layer protects and verify the result."
