@@ -1,0 +1,4 @@
+interface:
+  display_name: "Casanova"
+  short_description: "Read the exchange and draft a dating text in my voice"
+  default_prompt: "Use $casanova to read this exchange, tell me the move, and give me the text I’d actually send."
