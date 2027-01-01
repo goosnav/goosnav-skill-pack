@@ -1,0 +1,4 @@
+interface:
+  display_name: "Goosnav Viral Content Finder"
+  short_description: "Find breakout posts and audit what viewers watch or share"
+  default_prompt: "Use $goosnav-viral-content-finder to find repeatable breakout videos in my niche with direct links, comparisons and an original shoot idea."

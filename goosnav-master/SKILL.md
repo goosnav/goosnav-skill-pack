@@ -72,6 +72,7 @@ The [complete skill map](references/skill-map.md) covers every skill shipped in 
 
 | Current job | Owner and additions |
 | --- | --- |
+| Video game, animation or real-time scene | Use `goosnav-games-and-animation` to select existing tools, review any proposed dependency and test the playable build or exported shot. Productization 2.0 handles app delivery. |
 | Can a newcomer complete a task without guidance? | Use `goosnav-persona-study` for simulated first encounters. Keep implementation knowledge out of the participant brief. Independently verify each outcome and report the limits. |
 | Avoid overengineering or simplify an overbuilt system | Use `goosnav-simple-systems` to compare a direct path with the current or proposed stack. Keep the parts that protect a real requirement or reduce total work. |
 | Repeated fixes miss the result, or a proposed architecture needs a reality check | Use `goosnav-architecture-reset` to recover the customer's goal, test the disputed assumption and decide how much must change. Verify any repair through the real entry point. |
@@ -84,6 +85,8 @@ The [complete skill map](references/skill-map.md) covers every skill shipped in 
 | Broad repair of an inherited application | `goosnav-codebase-upgrade` owns triage, repairs, and evidence. Use design/lint specialists for its concrete findings; preserve the existing product. |
 | Website legal or liability review | Use `goosnav-website-legal-audit` to check privacy promises and the six conditional launch risks. Separate observed behavior, applicable law, authorized repairs and owner decisions. |
 | Campaigns, buyer research or marketing results | Use `goosnav-marketing` to prepare, measure and iterate. Use `goosnav-marketing-infrastructure` for persistent data setup, provider integration or recurring execution. Neither requires installing the other. |
+| Find viral posts, review performance, check trends or research competitor ads | Use `goosnav-viral-content-finder` for linked comparisons and individual post audits. Start with the user's analytics when supplied. Use AI UGC or Content Principles for requested production. |
+| AI UGC script, performance, motion rehearsal, video prompt or finished creator clip | Start with `goosnav-ai-ugc`. It routes to writing, presenter, facial performance, body motion and production guides as needed. Stop at the requested deliverable. General social copy belongs to `content-principles`. |
 | SEO, AEO, GEO or search engine setup | Use `goosnav-seo-optimization` for robots.txt, sitemaps, search appearance, buyer-question research and hands-on console setup. Preserve private routes and verify each provider outcome separately. |
 | Browser app, new MVP, portable download or first-run repair | Start with `goosnav-software-productization-2-0`. Verify clean launch and the real workflow from the distributed build. |
 | Goosnav Labs technical report or slide briefing | Use `goosnav-labs-report-design` for Simplified Technical English, evidence review and the Brain’s paper or slide layout. |

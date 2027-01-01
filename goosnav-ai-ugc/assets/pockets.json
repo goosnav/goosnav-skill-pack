@@ -1,0 +1,29 @@
+{
+  "duration": 10,
+  "ratio": "9:16",
+  "silent": true,
+  "overlay": "My one request\nfor the costume",
+  "setup": "Open directly on @Image1. A fictional adult stage performer is showing a friend the dress rehearsal outfit. Keep the short curls, cream shirt, deep blue full skirt, orange waistband tie at the left hip and the same dressing room. One continuous real-time shot on a phone propped on a shelf. Keep the door jamb fixed at screen right and the upper third of the picture clear for the bare wall. Side light from the window. She moves to change the framing. Let the smile develop naturally without mouthing words. No zoom, tracking, beauty filter or cuts.",
+  "beats": [
+    {
+      "end": 1.5,
+      "cue": "Close to the phone, she looks straight into the lens. One eyebrow goes up. She glances down and shifts her weight to step back."
+    },
+    {
+      "end": 3.75,
+      "cue": "Two steps back reveal the skirt to the knees. The loose ends of the orange tie bounce against her left hip. Her fingers find the two side seams."
+    },
+    {
+      "end": 5.75,
+      "cue": "Right hand slips into its side pocket, then the left into the other. Thumbs stay out. She pushes both pockets out from inside until the cloth tents on each side. Hold the shape long enough to see it."
+    },
+    {
+      "end": 7.5,
+      "cue": "She looks up with a pleased half-smile and pulls her hands free. The skirt drops, sways past center and settles as she turns back toward the phone."
+    },
+    {
+      "end": 10,
+      "cue": "Walk back in. Her smile breaks into a grin as if the two of them had won an argument. End as she reaches to stop recording."
+    }
+  ]
+}

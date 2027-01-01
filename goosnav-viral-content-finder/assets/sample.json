@@ -1,0 +1,113 @@
+[
+  {
+    "platform": "demo",
+    "format": "short",
+    "source": "public",
+    "creator": "ink",
+    "metric": "views",
+    "url": "https://example.org/post/line",
+    "value": 3200,
+    "published": "2026-10-24T12:00:00+00:00",
+    "observed": "2026-11-01T12:00:00+00:00",
+    "title": "The pen slipped"
+  },
+  {
+    "platform": "demo",
+    "format": "short",
+    "source": "public",
+    "creator": "ink",
+    "metric": "views",
+    "url": "https://example.org/post/0",
+    "value": 80,
+    "published": "2026-10-26T12:00:00+00:00",
+    "observed": "2026-11-01T12:00:00+00:00"
+  },
+  {
+    "platform": "demo",
+    "format": "short",
+    "source": "public",
+    "creator": "ink",
+    "metric": "views",
+    "url": "https://example.org/post/1",
+    "value": 120,
+    "published": "2026-10-25T12:00:00+00:00",
+    "observed": "2026-11-01T12:00:00+00:00"
+  },
+  {
+    "platform": "demo",
+    "format": "short",
+    "source": "public",
+    "creator": "ink",
+    "metric": "views",
+    "url": "https://example.org/post/2",
+    "value": 200,
+    "published": "2026-10-23T12:00:00+00:00",
+    "observed": "2026-11-01T12:00:00+00:00"
+  },
+  {
+    "platform": "demo",
+    "format": "short",
+    "source": "public",
+    "creator": "ink",
+    "metric": "views",
+    "url": "https://example.org/post/3",
+    "value": 500,
+    "published": "2026-10-22T12:00:00+00:00",
+    "observed": "2026-11-01T12:00:00+00:00"
+  },
+  {
+    "platform": "demo",
+    "format": "short",
+    "source": "public",
+    "creator": "ink",
+    "metric": "views",
+    "url": "https://example.org/post/4",
+    "value": 1000,
+    "published": "2026-10-19T12:00:00+00:00",
+    "observed": "2026-11-01T12:00:00+00:00"
+  },
+  {
+    "platform": "demo",
+    "format": "short",
+    "source": "public",
+    "creator": "other",
+    "metric": "views",
+    "url": "https://example.org/post/giant",
+    "value": 82000,
+    "published": "2026-10-24T12:00:00+00:00",
+    "observed": "2026-11-01T12:00:00+00:00"
+  },
+  {
+    "platform": "demo",
+    "format": "short",
+    "source": "public",
+    "creator": "ink",
+    "metric": "views",
+    "url": "https://example.org/post/new",
+    "value": 4000,
+    "published": "2026-11-01T00:00:00+00:00",
+    "observed": "2026-11-01T12:00:00+00:00"
+  },
+  {
+    "platform": "demo",
+    "format": "short",
+    "source": "ad",
+    "creator": "ink",
+    "metric": "views",
+    "url": "https://example.org/post/ad",
+    "value": 400000,
+    "published": "2026-10-27T12:00:00+00:00",
+    "observed": "2026-11-01T12:00:00+00:00"
+  },
+  {
+    "platform": "demo",
+    "format": "short",
+    "source": "public",
+    "creator": "ink",
+    "metric": "views",
+    "url": "https://example.org/post/unknown",
+    "value": null,
+    "published": "2026-10-23T12:00:00+00:00",
+    "observed": "2026-11-01T12:00:00+00:00"
+  }
+]

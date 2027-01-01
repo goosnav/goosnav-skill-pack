@@ -12,3 +12,7 @@ Greg Isenberg and Cody Schneider, [AI Agents for Marketing FULL COURSE (2027)](h
 | 1:01:10–1:16:47 | Specialize by customer problem. Save verified examples and corrections before considering training. |
 
 Compare [enrichment instructions](https://www.graphed.com/skills/enrichment-tables), [creative production](https://www.graphed.com/skills/ugc-studio) and [ad research](https://www.graphed.com/skills/ad-spy). Their vendor integrations, hosting and billing are optional. The score, CSV formats, local storage and review rules here are independent design choices.
+
+## TikTok slideshows
+
+[Gianmauric’s post](https://x.com/gianmauric/status/2138693893499555970) points to the author's [slideshow guide](https://x.com/gianmauric/status/2127134419232366595). The [app example](creative.md#tiktok-slideshows-for-apps) adapts its batch production, opening tests, visual proof and review of downstream actions. The guide promotes a tool. Its posting quotas, account counts, simulated browsing and missing-button diagnosis lack evidence as general rules. Use the account's own results and TikTok's notices.

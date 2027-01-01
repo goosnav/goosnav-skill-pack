@@ -8,6 +8,7 @@ import unittest
 ROOT = Path(__file__).resolve().parent
 PRODUCTIZATION = "goosnav-software-productization-2-0"
 WEB_DESIGN = "goosnav-labs-webdesign"
+GAMES = "goosnav-games-and-animation"
 RETIRED = ("goosnav-software-productization", "goosnav-fieldwork")
 
 
@@ -22,7 +23,7 @@ class InstallTests(unittest.TestCase):
             def install():
                 result = subprocess.run([*command, str(repo)], cwd=ROOT, capture_output=True, text=True)
                 self.assertEqual(result.returncode, 0, result.stdout + result.stderr)
-                for name in ("goosnav-master", PRODUCTIZATION, WEB_DESIGN, "goosnav-labs-report-design"):
+                for name in ("goosnav-master", PRODUCTIZATION, WEB_DESIGN, "goosnav-labs-report-design", GAMES):
                     self.assertEqual((active / name / "SKILL.md").read_bytes(), (ROOT / name / "SKILL.md").read_bytes())
                 for name in ("scripts/local_release.py", "assets/browser/run.sh",
                              "assets/browser/run.ps1", "assets/browser/run.command", "assets/browser/run.cmd"):
@@ -68,14 +69,47 @@ class InstallTests(unittest.TestCase):
                 self.assertTrue((archive / name / "notes").is_file())
                 self.assertTrue((active / name / "SKILL.md").is_file())
 
+    def check_game_files(self, command):
+        """Keep extra projects out and reject linked references before replacing a good install."""
+        with TemporaryDirectory() as temp:
+            source = shutil.copytree(ROOT / GAMES, Path(temp) / GAMES)
+            repo = Path(temp) / "game project"
+            repo.mkdir()
+            target = repo / ".agents/skills" / GAMES
+
+            def files(folder):
+                return {p.relative_to(folder): p.read_bytes() for p in folder.rglob("*")
+                        if p.is_file() and p.name != ".DS_Store" and "__pycache__" not in p.parts}
+
+            expected = files(source)
+            (source / "references" / "demo").mkdir()
+            (source / "references" / "demo" / "package.json").write_text("{}")
+            (source / "scripts" / "plugin.js").write_text("// inert fixture")
+            install = [*command, str(repo)]
+            subprocess.run(install, cwd=source, capture_output=True, check=True)
+            self.assertEqual(files(target), expected)
+
+            guide = source / "references" / "project-guide.md"
+            guide.unlink()
+            try:
+                guide.symlink_to(source / "SKILL.md")
+            except OSError:  # Missing input still has to leave the last good install intact.
+                pass
+            result = subprocess.run(install, cwd=source, capture_output=True)
+            self.assertNotEqual(result.returncode, 0)
+            self.assertEqual(files(target), expected)
+
     @unittest.skipUnless(shutil.which("bash"), "no Bash")
     def test_bash(self):
         self.exercise(["bash", "install-all.sh", "--repo"])
+        self.check_game_files(["bash", "install.sh", "--repo"])
 
     @unittest.skipUnless(shutil.which("pwsh"), "no PowerShell")
     def test_powershell(self):
         self.exercise(["pwsh", "-NoProfile", "-NonInteractive", "-File", "install-all.ps1",
                        "-Scope", "Repo", "-RepoPath"])
+        self.check_game_files(["pwsh", "-NoProfile", "-NonInteractive", "-File", "install.ps1",
+                               "-Scope", "Repo", "-RepoPath"])
 
 
 if __name__ == "__main__":

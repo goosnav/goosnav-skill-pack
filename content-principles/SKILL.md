@@ -17,6 +17,19 @@ Imagine one plausible recipient who would care, including what that person alrea
 
 **Aim specificity at the thing shown, not necessarily at the viewer's identity.** A clearly described product defect, peculiar object, observed moment, or concrete experiment can interest people beyond a narrow job title or demographic.
 
+## Give sharing a purpose
+
+When the brief calls for reach, try the first frame or line without the creator's name, earlier episodes or sound. Can someone from a neighboring audience recognize the situation? Show the red shadow beside a printed letter before explaining registration. Keep the exact technical detail that lets the printmaker solve the problem.
+
+Choose the reason this particular piece might travel. Use only the test that serves it.
+
+- **Use it again.** Name the future task. Could the viewer act on a screenshot of the final comparison or checklist alone? Make the example legible on a phone and keep any condition that changes the answer.
+- **Send it to someone.** Imagine the short note a person might send with it and the friend who would understand. Supply the missing context inside the piece. Let recognition, delight or practical help do the work. Leave the imagined note out of the copy.
+- **Join a discussion.** Take a defensible position on a real decision. Show the evidence and the strongest exception. Leave room for a useful counterexample without inventing a dispute.
+- **See for yourself.** When firsthand proof is the draw, show what changed, what stayed the same and where the result falls short. Keep the decisive moment visible.
+
+A satisfying story or a shared laugh can be the whole point. Preserve the ending. Skip a summary screen, engagement request or extra explanation that would spoil it.
+
 ## Make the opening earn attention
 
 In a feed, a person weighs possible payoff against attention required. Establish quickly why this particular moment might be worth the next few seconds. A compelling opening may be a surprising demonstration, a precise contradiction, an unfinished action, or an unusually clear fact—not necessarily a question or a bold slogan.
@@ -82,6 +95,7 @@ Do not expose these six steps as a template in the final content. They are a pri
 
 - Respect the creator's existing style, including deadpan, absurdism, understated delivery, documentary tone, or rigorous technical explanation. Do not impose motivational marketing language.
 - Never invent source facts, performance metrics, experience, audience reactions, or endorsements. Signal uncertainty when evidence matters.
+- For a performance audit or evidence about which examples spread, use `goosnav-viral-content-finder` when available. A creative review alone cannot establish what viewers did.
 - Do not apply this skill uninvited to unrelated software engineering, research, operational reporting, or long-form writing.
 - Pair with `goosnav-revenue-validation` when content is testing a commercial offer: this skill shapes the creative execution; revenue validation owns proof, approvals, measurement, and claims about demand.
 - Use [behavior cases](references/behavior-cases.md) to check whether an adaptation has preserved the method without turning it into a formula.

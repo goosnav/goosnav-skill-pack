@@ -1,0 +1,27 @@
+# Research competitor ads without inferring sales
+
+Pick a market, buyer, offer and objective. Search the brand, its legal or payer name, product line, domain and the problem in local language. Look for distinct creative families. Ten placements or caption variations of one clip are one underlying example.
+
+## Pick the library by the question
+
+| Question | Starting point | What to collect |
+| --- | --- | --- |
+| What is a competitor running? | [Meta Ad Library](https://www.facebook.com/ads/library/) → target country → All ads → brand or keyword. Check the correct Page, then narrow platform, language, video or image, active status and date where offered. | Open details. Copy the ad link, Library ID, advertiser, status, displayed start date, platforms, visible variation, offer, CTA and landing domain. Search the problem again across advertisers. |
+| Which paid openings held attention or earned clicks? | [TikTok Top Ads](https://ads.tiktok.com/business/creativecenter/inspiration/topads/pc/en) → keyword, market, industry, objective, period and similar runtime. [TikTok's guide](https://ads.tiktok.com/resources/help/article/how-to-use-the-top-ads-dashboard) limits signed-out viewing to five ads and explains the sorts. | Compare two- and six-second view rates for attention, CTR for clicks, reach for delivery, and conversion rate where comparable and shown. Click **See Analytics**. Align relative graph changes with scenes and cuts. Copy the detail link. |
+| How widely was a creative distributed in Europe? | [TikTok Commercial Content Library](https://library.tiktok.com/ads) → country, advertiser or keyword and published period. Sort by audience size, last shown or published date. [Coverage and fields](https://support.tiktok.com/en/account-and-privacy/personalized-ads-and-data/commercial-content-library?lang=bg) cover the EEA, UK and Switzerland without a TikTok account at review. | Record first and last shown, estimated audience range, advertiser and payer. Check **Other commercial content** separately for disclosed promotions TikTok wasn't paid to display. A commercial relationship can still exist. |
+| Where else is the message running? | [Google Ads Transparency Center](https://adstransparency.google.com/) → advertiser or website → location, date and format. Check video, search and display separately. | Capture creative, identity, payer and most recent showing where visible. [Additional information varies by region](https://support.google.com/adspolicy/answer/13733850?hl=en). Look for the same promise in a different execution. |
+| Which B2B claims and documents recur? | [LinkedIn Ad Library](https://www.linkedin.com/ad-library/home) → company, keyword or payer → market and dates. | Check the preview, format, offer, advertiser, payer and dates. [LinkedIn](https://www.linkedin.com/help/recruiter/answer/a1517918) retains ads for a year after the last impression and exposes additional EU information. |
+
+## Make the inference explicit
+
+**Meta.** [All active ads by Page](https://about.fb.com/news/2019/03/a-better-way-to-learn-about-ads/) are the starting point. Inactive coverage varies. [Ads delivered in the EU](https://about.fb.com/news/2023/08/new-features-and-additional-transparency-measures-as-the-digital-services-act-comes-into-effect/) have a one-year archive. Do not assume an exhaustive worldwide commercial history. Inspect available EU reach and targeting as distribution evidence. No ordinary ad card can tell you which competitor made money. A displayed start date can include pauses. A long-lived retargeting ad with a tiny audience can look more impressive than a recent launch.
+
+**TikTok.** Top Ads is a selected, advertiser-authorized collection. A “Top 9%” CTR label describes rank in a comparison set. It says nothing about the raw percentage of viewers who clicked. A conversion objective is a campaign setting. A relative graph peak does not tell you the number of sales. Compare within objective and region. A raw click count without impressions rewards spend.
+
+**When a dashboard is unavailable.** Search the public index for `site:ads.tiktok.com/business/creativecenter/topads/ "Ad performance" "drawing"`. Open the result itself. The [drawing example](field-test.md) was accessible this way. Check for a stale excerpt, absent date, changed percentile or wrong market. A URL filter such as `period=30` cannot date a creative. Use a permitted browser session or alternate library if scripts or authentication block access.
+
+## Extract a test
+
+Group ads by the action in the first seconds, proof, offer and ending. Record identical edits once, then list the variants that change a substantive element. Compare two similar cuts with one obvious difference. Check if the landing page supports the promise without submitting a form. Check for related public creator posts and count the same asset once. A second dated observation of the same ID confirms two sightings only.
+
+An example finding might be “Three advertisers put the stain under running water before showing the bottle. Two still had active variants on our second visit. Sales are unknown. Test a result-first rinse against the same fixed shot starting with the spill. Keep the real time to clean visible.” Measure the actual goal on an authorized campaign. For purchase claims, check spend, orders, attribution, margin and sample size. Keep production and media buying separate from discovery.

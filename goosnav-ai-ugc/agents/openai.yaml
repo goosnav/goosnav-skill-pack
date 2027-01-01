@@ -1,0 +1,4 @@
+interface:
+  display_name: "Goosnav AI UGC"
+  short_description: "Write, direct, generate and review creator-style video"
+  default_prompt: "Use $goosnav-ai-ugc to turn my idea into an original creator video with a filmable script and a timed generation prompt."

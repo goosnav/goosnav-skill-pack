@@ -1,0 +1,4 @@
+interface:
+  display_name: "Goosnav Games and Animation"
+  short_description: "Reuse game and animation tools and verify motion"
+  default_prompt: "Use $goosnav-games-and-animation to build a short playable sequence with my existing tools, then check the motion, controls and frame timing."

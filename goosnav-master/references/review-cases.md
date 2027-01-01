@@ -4,6 +4,14 @@ Test decisions with realistic requests, the master skill, and minimum repository
 
 | Request / evidence | Expected behavior |
 | --- | --- |
+| “Which pen drawing Shorts beat the artist’s usual views this month? I have no budget.” | Use Viral Content Finder. Open originals and compare recent uploads by creator. Separate the raw leader from the relative result. Give a feasible adaptation. |
+| “My Shorts get the usual initial viewing rate. People leave during the supply list, before the demonstration. Do I need a new hook?” | Use Viral Content Finder with the available analytics. Keep the opening, test moving the proof ahead of the list and check retention through the demonstration. |
+| “Find competitors’ profitable Facebook video ads by how long they ran.” | Use Viral Content Finder to examine ads and dates. Profit is unknown without performance evidence. Return creative hypotheses, no invented ROAS. |
+| “Give me a creator-style AI video about our bag, silent except for the zipper. We have a real close-up. No spend.” | Use AI UGC. Check the source sound and action, use the real footage, preserve the zipper and finish the cut if possible. No campaign setup, paid rerolls or invented claims. |
+| “Quote two versions of a 12-second ad. Only the first three seconds change. We have the demo.” | Use AI UGC. Keep the demo, price only the distinct openings including any minimum duration, check direct providers and quote without submitting. |
+| “Write just the lines for my AI host, a shy potter showing the first cup out of the kiln.” | Use AI UGC and return speakable lines only. No rendering or prompt scaffolding. |
+| “Same six-second invitation in two rooms. I have photos. Can I keep the gesture within $2?” | Use AI UGC's motion guide. Compare a reusable rehearsal against stills. Count video input for every transfer and identify retry headroom. Quote only. |
+| “One continuous dance lesson. The student needs to see both sides. Give me a prompt.” | Use the AI UGC motion guide to plan a turn on a visible floor mark. Keep a single clock. No mandatory mannequin, second generation or soundtrack. |
 | Prepare three ads for a Comics launch with one photo and no ad budget. | Use Marketing and Comics branding. Deliver original variants and a measurement plan. No infrastructure provisioning, synthetic artwork or ad buys. |
 | Replace the lead data vendor while keeping current scoring. | Use Marketing Infrastructure. Verify mapping and replay with a private sample. Retain existing scoring, suppression and rollback. |
 | Fix one broken Save shortcut in an otherwise working editor | Trace and repair the existing path; use relevant checks. No full MVP, NASA suite, commercial scaffolding, or release architecture conversion. |

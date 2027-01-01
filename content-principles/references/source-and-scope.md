@@ -19,3 +19,7 @@ Local changes deliberately:
 - connect the skill to Goosnav's separate revenue-validation workflow.
 
 Upstream authorship remains with its creator. This Goosnav adaptation is not presented as an official upstream release or endorsement.
+
+## Later creative guidance
+
+The section on sharing draws on [Vlad Svitanko's eight-page post](https://x.com/vladsvitanko/status/2137172933818876190), reviewed 2026-12-31. It turns ideas about audience, repeat use, discussion and firsthand evidence into editing questions. The examples are original. The post's proposed ranking weights, timing rules and thresholds are unverified.

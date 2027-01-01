@@ -1,0 +1,43 @@
+{
+  "duration": 13,
+  "ratio": "9:16",
+  "setup": "One continuous front-camera video message from a fictional older brother, Sam, to his sister. He is in his thirties, dark curls, a faded green work shirt, standing by his open fridge at dusk. He holds the phone in his left hand at arm’s length just below eye level. His right hand is on the fridge door, out of view. A cool strip of light from the fridge falls on his right cheek. Warm kitchen light behind him. Real-time, ordinary phone exposure, slightly off centre, no added text, cuts or music. One close conversational English voice with a soft northern English accent, a trace of fridge hum under it. He likes his dad. He thinks he’s sending a perfectly ordinary message.",
+  "beats": [
+    {
+      "end": 0.4,
+      "cue": "Already looking into the fridge. He turns his eyes to the lens, suppressing a laugh."
+    },
+    {
+      "end": 3.9,
+      "cue": "An amused aside. Quote the last word in Dad’s careful radio diction, still Sam’s voice.",
+      "speaker": "Sam",
+      "line": "Dad ends every video with the word ‘over’."
+    },
+    {
+      "end": 6.2,
+      "cue": "Lift one eyebrow. Aim the question at his sister, then glance down.",
+      "speaker": "Sam",
+      "line": "Who’s he talking to, air traffic control?"
+    },
+    {
+      "end": 7.25,
+      "cue": "He eases the door shut with his free hand. The cool patch on his cheek narrows and disappears with the seal’s soft thump. The phone stays put."
+    },
+    {
+      "end": 10.55,
+      "cue": "Attention back on his sister. Ordinary, practical, almost distracted now.",
+      "speaker": "Sam",
+      "line": "Anyway, grab some milk on your way home."
+    },
+    {
+      "end": 11.2,
+      "cue": "Automatic sign-off, low and unstressed. Let it follow directly.",
+      "speaker": "Sam",
+      "line": "Over."
+    },
+    {
+      "end": 13,
+      "cue": "His thumb starts toward stop. Halfway there, he hears what he just said. Eyes back to the lens, lips press together. A tiny grip shift. End before he laughs or explains."
+    }
+  ]
+}

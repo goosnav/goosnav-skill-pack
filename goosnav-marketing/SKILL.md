@@ -1,6 +1,6 @@
 ---
 name: goosnav-marketing
-description: Plan, produce and evaluate marketing for Goosnav or a client. Use for audience and offer research, launch plans, campaigns, B2B prospecting, lead enrichment, competitive ads, creative testing, email, retention, channel strategy, paid media and weekly performance decisions. Use goosnav-marketing-infrastructure for persistent data setup, integrations and recurring jobs.
+description: Plan, produce and evaluate marketing for Goosnav or a client. Use for audience and offer research, launch plans, campaigns, B2B prospecting, lead enrichment, competitive ads, creative testing, TikTok slideshows for apps, email, retention, channel strategy, paid media and weekly performance decisions. Use goosnav-marketing-infrastructure for persistent data setup, integrations and recurring jobs.
 ---
 
 # Goosnav Marketing
@@ -21,6 +21,7 @@ Choose one commercial objective. Produce the requested work at the current level
 | Strategy, launch, retention, weekly review, paid search | [Campaign workflow](references/workflow.md) | Prioritized experiment, finished first action, economics and next decision |
 | Labs or client prospecting | [Accounts](references/accounts.md) | Sourced shortlist, exclusions, discovery prompts and follow-up plan |
 | Competitor research, ads, email, organic, clips | [Creative](references/creative.md) | Evidence, original variants, production instructions and channel-ready drafts |
+| TikTok slideshows or app carousels | [Slideshow test](references/creative.md#tiktok-slideshows-for-apps) | Matched openings, ordered slides, caption and a way to measure the next action |
 | Rank a CSV, generate tracking links or evaluate results | [Tool contracts](references/tools.md) | Run [marketing.py](scripts/marketing.py) on a private copy, inspect output and explain exceptions |
 | Method provenance or adaptation | [Source notes](references/sources.md) | Distinguish demonstrated process, claims and local choices |
 

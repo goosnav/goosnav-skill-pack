@@ -1,0 +1,51 @@
+{
+  "duration": 15,
+  "ratio": "9:16",
+  "setup": "A fictional adult recording a private video for an older sibling on moving day. One continuous vertical selfie, phone in the left hand. Tight shoulders-up view, mostly still, soft window light from screen right. Behind her, an empty room and the edge of a wooden door. She's trying to stay composed. The lower eyelids already catch a little light. One close conversational English voice, slightly blocked nose, a quiet hollow room behind the words, no music, no text. Keep her eyes, voice and the same room through the change of subject.",
+  "beats": [
+    {
+      "end": 0.55,
+      "cue": "Looking past the phone at the door, lips together, draw a small breath."
+    },
+    {
+      "end": 4.55,
+      "cue": "Eyes come back to the lens. Almost steady until the end of the sentence.",
+      "speaker": "Mara",
+      "line": "I was fine till I saw the pencil marks on the doorframe."
+    },
+    {
+      "end": 5.4,
+      "cue": "A short breath through the nose. Eyes go back toward the marks."
+    },
+    {
+      "end": 8.4,
+      "cue": "Softer on the last two words. Let the final consonant clear.",
+      "speaker": "Mara",
+      "line": "Dad put the date next to every line."
+    },
+    {
+      "end": 9.85,
+      "cue": "Lips close. Right knuckle touches just below one eye once and drops clear. A small inhale. She spots one particular mark."
+    },
+    {
+      "end": 12.6,
+      "cue": "Look straight into the lens. Now matter-of-fact, still slightly nasal, eyes still damp.",
+      "speaker": "Mara",
+      "line": "That top one doesn't count."
+    },
+    {
+      "end": 13.1,
+      "cue": "One beat for the sibling to object."
+    },
+    {
+      "end": 14.7,
+      "cue": "Quietly certain. The corner of her mouth lifts on the last word.",
+      "speaker": "Mara",
+      "line": "You had your skates on."
+    },
+    {
+      "end": 15,
+      "cue": "Short exhale. End while she is still looking at them."
+    }
+  ]
+}

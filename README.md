@@ -47,6 +47,7 @@ Use **[Goosnav Linting](goosnav-linting/SKILL.md)** (`$goosnav-linting`) to diag
 | [`delusionmaxxing`](delusionmaxxing/SKILL.md) | The work meets the brief but feels generic, a better result seems out of reach, or you want the agent to push beyond its first good answer. |
 | [`goosnav-software-productization-2-0`](goosnav-software-productization-2-0/SKILL.md) | The default for building and delivering apps. One browser build, a clean first run, a portable download and a hosted-ready site. |
 | `goosnav-mvp-delivery` | An idea must become a complete, launchable vertical slice with a shared core, GUI/CLI, fixtures, verifier, and proof. |
+| [`goosnav-games-and-animation`](goosnav-games-and-animation/SKILL.md) | Build a video game or animated scene with compatible tools. Test the controls, motion, frame timing and final output. |
 | [`goosnav-persona-study`](goosnav-persona-study/SKILL.md) | Watch fresh agents try a working product without coaching. Compare what each one believes happened with the actual result. |
 | [`goosnav-simple-systems`](goosnav-simple-systems/SKILL.md) | A proposed stack looks overbuilt or a working system has too many moving parts. Find the simplest reliable route and test what can go. |
 | [`goosnav-architecture-reset`](goosnav-architecture-reset/SKILL.md) | Patches keep failing customers, or you want to challenge a proposed design before building it. Work back from the required result to find what to keep, repair or replace. |
@@ -60,6 +61,8 @@ Use **[Goosnav Linting](goosnav-linting/SKILL.md)** (`$goosnav-linting`) to diag
 | `goosnav-video-to-skill` | A video tutorial should become a reusable skill through timestamped evidence, independent reads, conflict resolution, and behavior tests. |
 | `heartbeat-scratchpad-loop` | A monitor, recurring check-in, or long-running task should wake in a thread, advance one focused step, rewrite compact working memory, and stop at an explicit condition. |
 | `content-principles` | Reels, TikTok, Shorts, social posts, and brief ads need psychologically compelling writing without recycled hook formulas or invented specifics. |
+| [`goosnav-viral-content-finder`](goosnav-viral-content-finder/SKILL.md) | Find viral Shorts, TikToks, Reels, competitor ads and other posts. Audit your own results, check for format fatigue and choose an original idea to test. |
+| [`goosnav-ai-ugc`](goosnav-ai-ugc/SKILL.md) | Write original creator scripts, direct an AI performance, prepare timed prompts and subtitles, or generate, edit and review a finished video. |
 | [`goosnav-out-of-distribution`](goosnav-out-of-distribution/SKILL.md) | You want to explore unconventional approaches to code or design. Let the model imagine capabilities freely, then test the ideas that depend on them. |
 | `nasa-v-model` | An idea must become a complete, traceable specification suite (ConOps → requirements → architecture → detailed design → V&V, with a traceability matrix) before anyone writes code. |
 | [`design-direction`](design-direction/SKILL.md) | Choose a visual language from the audience and subject. Study accomplished websites and art, make a visual mood board and compare rendered alternatives. |
@@ -71,6 +74,14 @@ Use **[Goosnav Linting](goosnav-linting/SKILL.md)** (`$goosnav-linting`) to diag
 | `goosnav-early-web-design` | A Goosnav interface should echo early-web catalogs or XP-inspired tools, with customer-centered workflows, clear Save/export choices, recognizable icons, and modern interaction quality. |
 | `minimal-html-web-design` | A page should be built from plain, semantic HTML with little or no CSS — highly functional, fast, accessible, and still sensibly organized. |
 | `evangelion-ui` | An interface should be art-directed in the classic Neon Genesis Evangelion instrument language — NERV/MAGI panels, analog CRT rendering, functional information design. |
+
+Try `$goosnav-games-and-animation` with “Improve the lighting and wet road in this race. Show me the same corner before and after and check the frame rate.” The [rendering guide](goosnav-games-and-animation/references/rendering.md) adapts [Gogna’s comparison](https://x.com/gognaa/status/2135435633418256684) for games and animated shots. Compare [the same frame of Center Roll before and after](docs/center-roll.png) or try the [race and animation examples](goosnav-games-and-animation/references/worked-examples.md).
+
+To make a scene feel lived in, try “Show me where the operator grips this press every day. Keep the stroke and timing intact.” The [art direction examples](goosnav-games-and-animation/references/rendering.md#turn-a-prompt-into-art-direction) build on [Felix Yang’s 3D prompts](https://x.com/gofelixpy/status/2138944255049728502). [Watch the press move](docs/workshop-press.mp4) or [compare the open and contact poses](docs/workshop-press.jpg). The reflection travels along the orange lever while the painted stripes stay in place.
+
+For a first-person close-up, try “Use my phone footage to animate a folding compass changing hands. Preserve the grip when the lid opens.” The [prop animation guide](goosnav-games-and-animation/references/prop-animation.md) adapts [Rumored God’s thread](https://x.com/RumoredGod/status/2138401930153984503) into a method for building a reusable model, tracking motion and checking hand contact. In the [six poses of a lantern handoff](docs/lantern-handoff.jpg), watch the orange gripper close before the blue one releases.
+
+The [project guide](goosnav-games-and-animation/references/project-guide.md) covers all 20 projects from [路遥’s post](https://x.com/JamesDa55049936/status/2138417351460864376). Installation copies only local skill files. The projects are reading references and require [separate review](goosnav-games-and-animation/references/dependency-review.md) before use.
 
 Try `$goosnav-persona-study` with “Can a new volunteer get the right badge file for tomorrow’s workshop? Try two different perspectives, show me what they missed and leave the app alone.” Inspired by [taoki’s post](https://x.com/justalexoki/status/2137954436827791531). The [field guide](goosnav-persona-study/references/field-guide.md) provides a participant brief, recording options and a debrief. The [review method](goosnav-persona-study/references/review.md) checks the actual output. These are simulated usability trials. Human acceptance still belongs to the people using the product.
 
@@ -99,6 +110,18 @@ Try `$goosnav-seo-optimization` with “Fix SEO and AEO for this site. Check rob
 | `goosnav-research-simulation` | A research, agent, society, or simulation product needs a deterministic constrained core, replay artifacts, and explicit fictional/safety boundaries. |
 
 Use `$content-principles` to script or critique a short-form video, hook, or post without turning the result into a standard viral-content template. For claims about customer demand or offer validation, pair it with `$goosnav-revenue-validation`; that skill owns evidence and approvals. See the [source attribution](content-principles/references/source-and-scope.md).
+
+Try `$goosnav-viral-content-finder` with “Find drawing Shorts that broke out this month. Give me the original links, show how each did against ordinary posts, and pick one idea I can film using just a phone and paper.” Start with the [free research routes](goosnav-viral-content-finder/references/routes.md), [ad libraries](goosnav-viral-content-finder/references/ads.md) or [worked search](goosnav-viral-content-finder/references/field-test.md). The [optional helpers](goosnav-viral-content-finder/references/tools.md) support public channel feeds, Bluesky and local comparisons without a paid data service.
+
+For an [audit of your own posts](goosnav-viral-content-finder/references/virality.md#audit-recent-posts), try “Using these ten Shorts and my Studio export, tell me where viewers leave. Show me one opening to keep and one edit to test.” The [eight-page example](goosnav-viral-content-finder/references/virality.md#worked-example-from-the-eight-page-post) shows what you can learn with public figures alone.
+
+Try `$goosnav-ai-ugc` with “Make a 12-second video message about the first sound I heard in my new apartment. Give me the script and a prompt I can render.” The [source study](goosnav-ai-ugc/references/source-study.md) compares [Simone Canc’s prompt and video](https://x.com/simonecanciello/status/2138364230340600060). The [examples](goosnav-ai-ugc/references/directions.md) cover a family joke, a wordless process, a screen reply and a paid demo. [Production](goosnav-ai-ugc/references/production.md) includes offline timing and cost checks, direct Google, Meta and ElevenLabs clients, and [local sound and picture finishing](goosnav-ai-ugc/references/finishing.md). Compare [provider roles and rates](goosnav-ai-ugc/references/models.md) before paid work.
+
+For [a silent performance from one photo](goosnav-ai-ugc/references/directions.md#direct-a-wordless-take), try “Use my opening still for a ten-second outfit reveal. Keep the phone fixed and give me two text options for the same take.” The [Pockets example](goosnav-ai-ugc/references/production.md#silent-performance-and-post-copy) shows how to keep the visual script, video prompt and on-screen words separate.
+
+For [a take that drifted from the reference](goosnav-ai-ugc/references/matching.md), try “Compare these clips and my prompt. The camera moves during the reveal. Fix the framing and keep the timing of the tray tap.” The local review tool can compare selected frames on a grid and locate short sound cues.
+
+Use the same skill for a [basic prompt](goosnav-ai-ugc/references/writing.md), a [change of emotion](goosnav-ai-ugc/references/performance.md), a [product and voice recording](goosnav-ai-ugc/references/presenter.md) or [outfit changes](goosnav-ai-ugc/references/casting.md#changes-across-cuts). For [complex movement](goosnav-ai-ugc/references/motion.md), try “Show the same steps from the front and back in one continuous shot.” To repeat a gesture across rooms, preview the [six-second mannequin](goosnav-ai-ugc/assets/after-you.mp4) or edit its [Blender scene](goosnav-ai-ugc/assets/after-you.blend).
 
 Use [`goosnav-slow-turn-retro`](extra-skills/goosnav-slow-turn-retro/SKILL.md) to diagnose repeated agent delays or configure supported local Stop hooks. Its installer copies the skill only; hook registration follows a separate requested setup with version-specific evidence. Install it with `bash extra-skills/goosnav-slow-turn-retro/install.sh --user`.
 
@@ -200,6 +223,7 @@ goosnav-skill-pack/
 ├── archive/              # retired methods, excluded from installation
 ├── goosnav-software-productization-2-0/
 ├── goosnav-mvp-delivery/
+├── goosnav-games-and-animation/
 ├── goosnav-persona-study/
 ├── goosnav-simple-systems/
 ├── goosnav-architecture-reset/
@@ -211,6 +235,8 @@ goosnav-skill-pack/
 ├── goosnav-video-to-skill/
 ├── heartbeat-scratchpad-loop/
 ├── content-principles/
+├── goosnav-viral-content-finder/
+├── goosnav-ai-ugc/
 ├── goosnav-out-of-distribution/
 ├── nasa-v-model/
 ├── design-direction/
@@ -273,6 +299,8 @@ bash extra-skills/goosnav-codebase-architecture-flow/scripts/smoke_test.sh
 python3 -m unittest discover -s goosnav-software-productization-2-0/scripts -p 'test_*.py'
 python3 goosnav-website-legal-audit/scripts/test_locate_flows.py
 python3 test_marketing.py
+python3 -B -m unittest discover -s goosnav-viral-content-finder/scripts -p 'test_*.py'
+python3 -B -m unittest discover -s goosnav-ai-ugc/scripts -p 'test_*.py'
 python3 goosnav-labs-report-design/scripts/test_start_project.py
 node --test goosnav-persona-study/scripts/test_record.cjs
 python3 goosnav-seo-optimization/scripts/test_seo.py
