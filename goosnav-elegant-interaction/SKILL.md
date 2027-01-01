@@ -36,6 +36,8 @@ An accessible name makes an icon operable by a screen reader. Sighted people on 
 
 ## Judge the result
 
+Open the actual renders. Try to find a misgrouped action, uneven gap or ambiguous response even when every metric passes. Compare with a strong example in the chosen visual family. Use the controls through cancellation and a second attempt. Verify what was saved or delivered. Keep appearance and functionality as separate findings when one succeeds and the other fails.
+
 Compare the same populated screen before and after, including a long name, a selected item and a narrow viewport. Ask someone unfamiliar with the design to perform one concrete task without coaching. Observe the first control they choose, any hesitation between similar icons, and where they look for the result. If testing alone, report the keyboard, touch-size and task checks actually performed. Keep uncertainty about recognition explicit.
 
 A small, convincing result is a reader who can open a post, distinguish Reply from Share, and dismiss Save without losing their place. Keep the word that made that possible. Carry the same grammar to detail pages, editors and exported artifacts without inventing a new brand for each route.

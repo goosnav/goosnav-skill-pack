@@ -18,7 +18,7 @@ Rank findings by impact, exposure, likelihood and recoverability. Record confide
 2. **Unverified** when no blocker is established but a material release condition lacks evidence. Specify the missing artifact or smallest decisive check. Withhold the ship recommendation.
 3. **Ready for the stated scope** when the critical conditions have evidence, no blocker remains, and residual risks and exclusions are explicit. Avoid implying approvals, compliance or live deployment.
 
-For a focused review, report the result for that surface only. For a broad audit, keep the answer readable. Lead with the decision and exact candidate. List findings in priority order, with evidence references, expected and actual behavior, consequence, likely cause and confidence, corrective action and retest. Summarize the remaining coverage and limits. Provide a report file only if requested.
+For a focused review, report the result for that surface only. For a broad audit, keep the answer readable. Lead with the decision and exact candidate. List findings in priority order, with evidence references, expected and actual behavior, consequence, likely cause and confidence, corrective action and retest. Summarize the remaining coverage and limits. For a repair give both the baseline and final verdict. Link the sanitized project record. For read-only work keep evidence outside the target. Provide a separate report file only if requested.
 
 A compact record can use these fields. Adapt the length to the decision.
 
@@ -29,7 +29,7 @@ Correction or decision needed | Retest and acceptance condition
 Coverage by area | Status | Evidence, limitation or reason for exclusion
 ```
 
-When comparing versions, mark which checks must be repeated. A passing test on yesterday's build can inform the review but cannot clear a changed dependency.
+Report module, connection and outcome coverage separately for codebase audits. A partial inventory cannot support a complete-coverage claim. Treat an unobserved critical outcome as a material gap. When comparing versions, mark which checks must be repeated. A passing test on yesterday's build can inform the review but cannot clear a changed dependency.
 
 ## Worked example
 

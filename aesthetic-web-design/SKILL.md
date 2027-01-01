@@ -9,7 +9,7 @@ description: >-
   reacts that something looks "AI-generated", "cheap", or "like every other site". Covers art
   direction, type, color, spacing, intuitive controls, excessive explanatory text, and polish. Produces
   CSS/HTML (framework-agnostic; works with plain CSS, Tailwind, or any stack). Pair with a component
-  library skill for implementation; this skill owns the taste and the decisions.
+  library skill for implementation. Use design-direction for an open visual brief.
 ---
 
 # Aesthetic Web Design
@@ -20,7 +20,7 @@ Make deliberate, coherent interfaces. Elegant simplicity is a complete design di
 Distinctive work can come from proportion, typography, alignment, and useful content.
 More text, effects, or visual signatures do not make a page better.
 
-This skill owns the *design decisions*. It produces real CSS you can drop into any stack. It does not
+This skill translates the chosen direction into web layouts and CSS. It does not
 depend on a particular framework — the same type scale, palette, and spacing system express fine in
 plain CSS, Tailwind, or CSS-in-JS.
 
@@ -42,7 +42,7 @@ Most AI-generated (and template-generated) web design fails the same way: it rea
 default at every fork, and safe defaults stacked on safe defaults read as generic. The fix is not
 "more effects" — it's **committing to a point of view** and executing the fundamentals precisely.
 
-Read `references/anti-slop.md` for the full field guide. The short version — if your design has these,
+Use `references/anti-slop.md` as a diagnostic after studying actual work. If your design has these,
 stop and reconsider:
 
 - A purple/indigo→blue gradient hero, glassmorphism cards, and a big blurred blob background.
@@ -91,65 +91,27 @@ Do these in order. Direction before pixels — skipping to components is how you
 
 ### 1. Establish a direction (before any CSS)
 
-Start with one concrete user task. Sketch its controls, content, grouping, and states without
-ornamental explanation. If the path requires a paragraph to decipher, repair the structure
-before decorating it. Keep the shortest necessary labels and specific guidance. A direction
-statement belongs in working notes, not as an automatic tagline on the product.
+Preserve an established identity. Default to the existing design family for Goosnav LLC and Goosnav-branded work. For other open briefs use `design-direction` when available. Skip the full exploration for a repair with settled direction.
 
-Pick a **reference and a mood** and write it down in one line: e.g. *"editorial print magazine — big
-serif display, generous margins, one ink color + paper"* or *"technical/industrial — mono labels,
-tight grid, hairline rules, near-black on off-white."* Name 2-3 adjectives you're committing to
-(e.g. *warm, confident, unfussy*) and, just as important, 2-3 you're rejecting (*not playful, not
-corporate, not techy-neon*). Every later decision serves this line. If you can't name the direction,
-you'll default to slop.
+Start with a concrete task and its actual material. For an open brief, infer the audience and inspect multiple exceptional websites and works of art. Include a real example of the decision your user faces. Look at a populated interior view and a transition. Make a private visual mood board with sources. When both identity and audience are unknown, derive an original concept from the subject and strong fashion, industrial design and architectural references.
+
+Compare two different compositions of the same difficult view. Show where the observed relationships appear in each. A direction statement belongs in working notes. Look at the renders without it. Can you tell what matters, what is happening and what this product is like? If the result feels interchangeable, recompose from the content.
 
 ### 2. Set the type system
 
-Type is 80% of perceived quality on the web. Get this right and the page is already most of the way
-there.
-
-- **Choose a real pairing**, not one sans for everything. A display face with character for headings +
-  a highly readable face for body is the reliable move. Superfamilies (a sans + its serif/mono
-  sibling) pair safely. See `references/anti-slop.md` for specific non-generic pairings.
-- **Build a modular scale**, don't eyeball sizes. Pick a base (16-18px body) and a ratio (~1.2 minor
-  third for dense UI, ~1.25-1.33 for marketing) and generate steps. Real jumps between levels create
-  hierarchy; timid 2px increments read as mush.
-- **Set the body measure to 60-75 characters** (`max-width: ~65ch`). Long lines are the single most
-  common readability failure.
-- **Line-height inversely with size**: ~1.5-1.65 for body, ~1.05-1.2 for large display. Tighten
-  tracking slightly on big display type; never track-out lowercase body.
-- Use weight and size for hierarchy before you reach for color or opacity.
+Study the actual words, language, numerals and reading distance. Compare type samples with the most awkward names and values. Choose faces for the forms of their letters and the voice of this product. A single family can do the job. Establish a hierarchy with scale, weight, width, leading, alignment and rhythm. Inspect line endings, punctuation, optical alignment and text density in the rendered work. Confirm the intended fonts loaded and the fallback behaves acceptably.
 
 ### 3. Commit to a palette
 
-- **One dominant neutral family + one (maybe two) accents.** Not a rainbow. The accent earns attention
-  precisely because it's rare — CTA, links, one key highlight.
-- **Neutrals should be tinted, not pure gray.** Nudge them warm or cool toward the accent; pure
-  `#888` is the default-gray tell. Build a ramp of ~6-8 steps and use it consistently.
-- **Check contrast** — body text ≥ 4.5:1, large text ≥ 3:1 (WCAG AA). Beautiful and unreadable is a
-  failure, not a trade-off.
-- If you use a gradient, make it *subtle and purposeful* (a slight tonal shift within one hue), not a
-  two-hue diagonal spectacle.
+Derive color roles from the selected direction, real material and status meanings. Inspect a populated screen. Does the strongest color point to the right action or imply a state that has not occurred? Check contrast for text and interactive controls, including focus. As a baseline aim for at least 4.5:1 for normal text and 3:1 for large text. Verify states survive loss of color. Avoid forcing every subject into the same muted palette.
 
-### 4. Impose a spatial system
+### 4. Compose the space
 
-- **One spacing scale** (e.g. 4px base: 4, 8, 12, 16, 24, 32, 48, 64, 96…). Every margin and pad comes
-  from it. Arbitrary `13px`/`27px` values are visible as sloppiness even when nobody can name why.
-- **Use whitespace as a material**, generously and unevenly. Tight groups + wide gaps between groups
-  create rhythm (proximity = relationship). Even, cramped spacing everywhere reads as cheap.
-- **Establish a grid and let things break it intentionally.** Alignment to a shared grid is what makes
-  a layout feel engineered rather than assembled. One deliberate break from the grid draws the eye —
-  that's a focal point, use it sparingly.
-- **One primary focal point per view.** Decide what the eye hits first and make the hierarchy enforce
-  it. If everything is bold, nothing is.
+Compare the large masses and reading sequence at thumbnail size, then inspect edges, gaps, crops and transitions at actual size. Use consistent intervals to connect related material and deliberate changes of density to set the pace. Design a narrow composition for the way the product will be held. A desktop grid rearranged into an endless stack often loses the hierarchy. Check the real content before extracting reusable component rules.
 
 ### 5. Design the components to the system
 
-Buttons, cards, inputs, nav — derive them from the tokens above, don't restyle each ad hoc. Consistent
-radius (pick one or two values and commit — sharp/`0` and small/`4-6px` both read as more intentional
-than universal `12-16px` pillows), consistent borders (a hairline `1px` in a neutral often beats a
-shadow), consistent interactive states. Shadows: if used, make them soft, low-opacity, and physically
-plausible (single light source) — not a glow on everything.
+Derive controls, navigation, image treatment and states from the composition. Compare a control at rest, in focus, pressed and disabled. Preserve the affordances people rely on. Use borders, depth or ornament where they serve the subject or clarify structure. Do not add panels merely to enclose space.
 
 ### 6. Add motion with restraint
 
@@ -160,7 +122,9 @@ own-sake, no elements flying in on scroll unless it earns its keep.
 
 ### 7. Polish pass
 
-Great design is separated from good design in the last 10%. Walk the page and fix:
+Open the rendered desktop and phone views. Look for the strongest evidence against your own design judgment with populated, selected, long-label and error states. Compare to the chosen specimens. Operate the primary controls and verify the resulting change. Mark unobserved aspects unverified. Automated measurements cannot establish visual quality.
+
+Compare the whole page with the best references at equivalent fidelity. Reject both drafts if they still look like rough studies beside professional work. Correct the concept or source material first. Then inspect the details.
 
 - Optical alignment (icons/text often need a nudge past mathematical centering).
 - Consistent corner radii, border weights, and shadow across every component.
@@ -177,8 +141,7 @@ Great design is separated from good design in the last 10%. Walk the page and fi
 
 - **Commit, don't hedge.** A design with a clear opinion that some dislike beats a safe one nobody
   remembers. Slop is the average of all choices; taste is a specific choice.
-- **Fundamentals over effects.** Type, spacing, hierarchy, and color decide 90% of quality. Reach for
-  glass/gradient/blur last, if at all.
+- **Fundamentals over effects.** Resolve the composition, type, spacing and material before adding effects.
 - **Consistency reads as competence.** Tokens (scale, palette, spacing, radius) applied uniformly are
   what make a page feel professionally made.
 - **Readability is not negotiable.** Contrast, measure, and hierarchy come before decoration.
@@ -191,11 +154,8 @@ Great design is separated from good design in the last 10%. Walk the page and fi
   clearer relationships and controls; keep the words that resolve real ambiguity.
 - [Copy review cases](references/copy-review-cases.md) — maintainer scenarios for testing these
   decisions, including unfamiliar icons, essential guidance, and restricted edit scope.
-- `references/anti-slop.md` — the detailed catalog of slop tells and their fixes, plus concrete
-  non-generic typeface pairings, palette recipes, and a type-scale table. Read before designing.
-- `references/starter-tokens.css` — a ready-to-adapt CSS custom-property system (type scale, tinted
-  neutral ramp, spacing scale, radius, motion) with comments on what to change. Start here, then bend
-  it to the chosen direction — don't ship it unchanged.
+- `references/anti-slop.md` offers examples of common problems and possible remedies. Test each suggestion against the chosen direction.
+- `references/starter-tokens.css` is an optional implementation aid after visual design. Derive values from the composition and content. Skip it when an existing system fits.
 
 ## Verification checklist
 
@@ -203,10 +163,10 @@ Before calling a design done, confirm:
 
 - [ ] I can state the design direction in one sentence, and the page obviously serves it.
 - [ ] Headings and body use a real type scale (distinct, intentional steps), not near-uniform sizes.
-- [ ] Body measure is ~60-75 characters; body text passes 4.5:1 contrast.
-- [ ] The palette has clear roles and sufficient contrast; follow the supplied brand's neutral and accent rules, or use one neutral family with restrained accents when none exists.
-- [ ] All spacing comes from one scale; groups use proximity to show relationship.
-- [ ] There is exactly one primary focal point per view.
+- [ ] The measure supports the actual reading task and normal body text passes 4.5:1 contrast.
+- [ ] The palette has clear roles, fits the direction and communicates the intended state with sufficient contrast.
+- [ ] Deliberate spacing shows relationships at the intended viewing size.
+- [ ] I can trace the intended reading order and explain the strongest unresolved criticism against the references.
 - [ ] Each visible phrase earns its place in the actual task; ornamental explanation and duplicate
   narration are removed without filling their space with new decoration.
 - [ ] Grouping, placement, shape, symbols, and state communicate their intended relationships.

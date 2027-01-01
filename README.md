@@ -20,7 +20,9 @@ Name the outcome. The agent selects the relevant specialists and returns one res
 | [`$goosnav-audit`](goosnav-audit/SKILL.md) | Can this build ship? Check it against what the customer actually needs. Show blockers, gaps and retests. Leave the code alone. |
 | [`$goosnav-quality-control`](goosnav-quality-control/SKILL.md) | Improve this editor and the animation it exports. Compare responsiveness, motion and the final file on the same project. |
 
-A broad [audit](goosnav-audit/references/coverage.md) includes product quality, architecture, correctness, test and lint coverage, defensive security, legal and privacy risk, search visibility, operations and delivery where applicable. It distinguishes a failed requirement from missing evidence. Ask for **audit and fix** to include repairs and a new assessment. A focused audit can cover just one area.
+A broad [audit](goosnav-audit/references/coverage.md) includes product quality, architecture, correctness, test and lint coverage, defensive security, legal and privacy risk, search visibility, operations and delivery where applicable. It distinguishes a failed requirement from missing evidence. **A broad codebase audit or context drift request includes reversible local repairs by default.** Say “report only” or “leave the code unchanged” to prevent edits. A focused review stays read-only unless you ask for fixes. Deployment, destructive changes and external actions require their own authority.
+
+The [whole-system review](goosnav-architecture-reset/references/system-review.md) reconstructs the customer outcome, diagrams the program and tests every module and connection. It checks that plausible wrong results actually fail and verifies what the customer receives. For repairs, the agent records sanitized findings in `dev/MODULE_MAP.md` or the project's equivalent and reassesses the final build. The [optional coverage checker](goosnav-architecture-reset/references/coverage.md) flags omissions. It cannot judge the quality of a result.
 
 [Quality Control](goosnav-quality-control/references/product-checks.md) also works on its own. A review identifies what falls short and how to test an improvement. An improvement request carries the winning change through the delivered result. Neither skill requires the whole pack to be installed.
 
@@ -54,12 +56,13 @@ Use **[Goosnav Linting](goosnav-linting/SKILL.md)** (`$goosnav-linting`) to diag
 | [`goosnav-marketing-infrastructure`](goosnav-marketing-infrastructure/SKILL.md) | Set up private SQLite snapshots, replay imports, verify exports and plan interchangeable connectors or recurring jobs. |
 | [`goosnav-seo-optimization`](goosnav-seo-optimization/SKILL.md) | Improve SEO and answer engine optimization (AEO). Repair public discovery and page content, set up search consoles and compare AI citations and recommendations against qualified visits. |
 | `pufferlib-refactoring` | Existing code needs PufferLib's five-pass simplification and C/CUDA style while preserving behavior, performance, and determinism. |
-| `goosnav-modular-coding-method` | Code must be built one contracted, testbenched black-box module at a time, with human sign-off between bricks and a growing assembly proven at every rung. |
+| [`goosnav-modular-coding-method`](goosnav-modular-coding-method/SKILL.md) | Verify existing module contracts and integration in any order, or build in explicit stages with human sign-off. |
 | `goosnav-video-to-skill` | A video tutorial should become a reusable skill through timestamped evidence, independent reads, conflict resolution, and behavior tests. |
 | `heartbeat-scratchpad-loop` | A monitor, recurring check-in, or long-running task should wake in a thread, advance one focused step, rewrite compact working memory, and stop at an explicit condition. |
 | `content-principles` | Reels, TikTok, Shorts, social posts, and brief ads need psychologically compelling writing without recycled hook formulas or invented specifics. |
 | [`goosnav-out-of-distribution`](goosnav-out-of-distribution/SKILL.md) | You want to explore unconventional approaches to code or design. Let the model imagine capabilities freely, then test the ideas that depend on them. |
 | `nasa-v-model` | An idea must become a complete, traceable specification suite (ConOps → requirements → architecture → detailed design → V&V, with a traceability matrix) before anyone writes code. |
+| [`design-direction`](design-direction/SKILL.md) | Choose a visual language from the audience and subject. Study accomplished websites and art, make a visual mood board and compare rendered alternatives. |
 | `aesthetic-web-design` | A web page or app needs deliberate art direction and intuitive controls. Fix unclear grouping, placement and symbols before adding explanatory text; remove AI filler while retaining useful labels and meaning. |
 | [`goosnav-labs-webdesign`](goosnav-labs-webdesign/SKILL.md) | Apply the [Labs visual language](https://github.com/goosnav/goosnav-labs-design) to a site or app. Choose the workflow and controls for the customer first. |
 | [`goosnav-labs-report-design`](goosnav-labs-report-design/SKILL.md) | Write a technical paper or briefing in Simplified Technical English. Use the Goosnav Brain's report and slide layouts. |
@@ -141,6 +144,8 @@ covers only its own directory; all other skill licenses remain unchanged.
 
 ![Bundled specimens: Goosnav core, refined early web, and Evangelion instruments](docs/design-previews.png)
 
+Keep established identities. Goosnav LLC and Goosnav-branded work defaults to the existing design suite below. For other open briefs use [`$design-direction`](design-direction/SKILL.md) on its own or let Master select it. It studies real websites and artwork, makes a [visual mood board](design-direction/references/board-and-brief.md) and compares compositions against professional work. With no clear identity or audience, start from the subject and study fashion, architecture and industrial design. Use the [visual critique](design-direction/references/critique.md) to judge what a working page still gets wrong.
+
 Choose one primary design skill for a screen. Keep its typography, geometry, and color roles consistent across the product. The general `aesthetic-web-design` skill can support a quality review; explicit brand rules take precedence over its generic palette and type heuristics.
 
 | Direction | Character | Example request | Working specimen |
@@ -208,6 +213,7 @@ goosnav-skill-pack/
 ├── content-principles/
 ├── goosnav-out-of-distribution/
 ├── nasa-v-model/
+├── design-direction/
 ├── aesthetic-web-design/
 ├── goosnav-labs-webdesign/
 ├── goosnav-labs-report-design/
@@ -261,6 +267,9 @@ To install one primary or supplemental skill, run the corresponding script from 
 python3 validate-pack.py
 python3 test_install_pack.py
 python3 goosnav-master/scripts/test_catalog.py
+python3 goosnav-architecture-reset/scripts/test_coverage.py
+python3 extra-skills/goosnav-codebase-architecture-flow/scripts/test_architecture_flow.py
+bash extra-skills/goosnav-codebase-architecture-flow/scripts/smoke_test.sh
 python3 -m unittest discover -s goosnav-software-productization-2-0/scripts -p 'test_*.py'
 python3 goosnav-website-legal-audit/scripts/test_locate_flows.py
 python3 test_marketing.py

@@ -1,13 +1,13 @@
 ---
 name: goosnav-architecture-reset
-description: Reassess failing software or a proposed design from the customer's inputs, required output and constraints. Use when patches keep missing the goal, tests pass but real results fail, an agent keeps defending a bad assumption, or a new project's proposed architecture needs a feasibility check. Diagnose what to keep, repair or replace and verify the authorized change.
+description: Reassess failing software or a proposed design from the customer's inputs, required output and constraints. Use for context drift, whole-system diagnosis, when patches keep missing the goal, tests pass but real results fail, an agent keeps defending a bad assumption, or a new project's proposed architecture needs a feasibility check. Diagnose what to keep, repair or replace and verify the authorized change.
 ---
 
 # Goosnav Architecture Reset
 
 **If the code and design notes vanished, what would the customer still need?** Answer in terms the customer could recognize before adopting the project's vocabulary. Then make the current design and any replacement earn their place against the same evidence.
 
-Match the assignment. For a diagnosis, show the cause and its evidence. For planning, produce a design and a way to disprove it. For a repair, carry the winning approach through the real entry point and verify it. Keep read-only work read-only.
+For a broad existing-system or context drift request, follow the [system review](references/system-review.md). Map every module, connection and outcome, test each, then repair confirmed causes locally and reversibly by default. Preserve baseline evidence first. A focused repair can stay focused. Explicit review-only, diagnosis-only, report-only and no-change instructions take precedence. For planning, produce a design and a way to disprove it. Never infer permission to publish, migrate real data, spend money or change live systems.
 
 ## Reconstruct the job
 

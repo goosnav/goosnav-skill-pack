@@ -32,6 +32,13 @@
 - [x] Exercise the installed skill with fresh agents. Check observed actions, debrief answers and the delivered artifact separately.
 - [x] Verify discovery, links, pack checks and installations.
 
+## Whole-system verification
+
+- [x] Verify delivered results, component contracts, transitions and realistic counterexamples during broad reviews. Expose partial inventories.
+- [x] Integrate reversible local repair and direct experience checks. Preserve read-only limits and staged acceptance.
+- [x] Add standalone Design Direction, keep product identities and test a real visual critique and revision on two different briefs.
+- [x] Run independent trials, coverage checks, validators and installer tests. Check the release tree and update affected local skills.
+
 ## Audit and Quality Control
 
 - [x] Add a release audit and a product quality review with automatic specialist selection. Include quality control in a broad audit.

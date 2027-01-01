@@ -1,15 +1,17 @@
 ---
 name: goosnav-modular-coding-method
-description: Build software one testable black-box module at a time -- contract before code, testbench before implementation, one brick per turn, human sign-off between bricks, and a growing assembly proven at every rung -- instead of one sprawling pass that lands eighty percent done and impossible to debug. Use when writing new code, planning a system's module map, or carving modules out of an existing codebase, and whenever the request sounds like "build it step by step", "module by module", "one piece at a time", "don't build the whole thing at once", "keep it small and testable", or "I need to be able to understand and tweak this myself".
+description: Build software module by module with contracts, testbenches, cumulative integration tests and human sign-off for staged builds. For an existing system audit or context drift investigation, map and test every module, connection and outcome in any order. Use for staged construction, explicit extraction or whole-system contract verification.
 ---
 
 # Goosnav Modular Coding Method
 
-An agent-built system arrives about eighty percent right. The last twenty percent is the human's, and it is where the product actually lives. A system generated in one pass makes that twenty percent unreachable: nothing is legible, no boundary is trustworthy, and every fix perturbs code nobody has read. The defect is not model quality. It is granularity.
+## Select the method first
 
-So build the house brick by brick. One module, contracted as a black box, tested until it is boring, accepted by a human, then joined to the assembly and the seam tested too. Two bricks, then three. This skill is the build loop, and it constrains you: your default unit of work is **exactly one brick**, after which you stop.
+**Mode E — existing-system review.** For a broad audit, drift investigation or verification of existing modules, use [existing-system review](references/existing-system-review.md) and stop reading the staged build procedure here. Test all in-scope modules and connections in any order without waiting between them. Inherit the parent task's repair scope. Preserve human acceptance gates that already exist. No forced reorganization, file headers or new approvals.
 
-## Core rules
+**Modes A–D — staged construction.** For an explicit step-by-step build, assembly or extraction, follow the rest of this skill. Establish a contract, test each module in isolation, obtain human acceptance and prove its integration with the growing assembly.
+
+## Core rules for staged construction
 
 - Build one brick per turn. Write it, prove it, report it, then stop. Do not start the next brick.
 - Contract before code. Testbench before implementation. No exceptions, including for "obvious" modules.
@@ -23,9 +25,9 @@ So build the house brick by brick. One module, contracted as a black box, tested
 
 Read [references/module-contract.md](references/module-contract.md) before writing any brick. Read [references/testbench.md](references/testbench.md) before writing any test. Load the recipe for the project's language from the map at the end of this file.
 
-## When not to use this
+## When to skip staged construction
 
-Use `nasa-v-model` when the deliverable is a traceable specification suite before anyone codes; this skill starts where that one ends and will consume its architecture as a module map. Use `goosnav-codebase-upgrade` when an existing product needs an adversarial audit and repair rather than new modules. Use `goosnav-software-productization-2-0` to set app delivery requirements before selecting a runtime and to verify the packaged result. This skill owns the act of writing code, and nothing else.
+Use `nasa-v-model` when the deliverable is a traceable specification suite before anyone codes; this skill starts where that one ends and will consume its architecture as a module map. Use `goosnav-codebase-upgrade` when an existing product needs an adversarial audit and repair rather than new modules. Use `goosnav-software-productization-2-0` to set app delivery requirements before selecting a runtime and to verify the packaged result. Use Mode E to verify component contracts during that upgrade.
 
 Do not use it for a throwaway script, a one-line fix, or an exploratory spike you intend to delete. Ceremony costs more than the artifact is worth. Say so and write the script.
 
@@ -61,6 +63,8 @@ Status ladder: `PLANNED` -> `CONTRACTED` -> `RED` -> `GREEN` -> `ACCEPTED` -> `A
 
 ## Operating modes
 
+The following modes apply to staged construction.
+
 Declare your mode in the first line of every response before you touch a file.
 
 - **Mode A -- Module Map.** Decompose a system into bricks and fix their contracts. Produces no implementation code at all.
@@ -68,7 +72,7 @@ Declare your mode in the first line of every response before you touch a file.
 - **Mode C -- Assembly Ladder.** Join an `ACCEPTED` brick to the assembly and test the seam.
 - **Mode D -- Carve-out.** Extract a brick from existing code without changing its behavior.
 
-Pick by state: no map yet, Mode A. Map exists with a `PLANNED` or `CONTRACTED` brick next in order, Mode B. A brick just reached `ACCEPTED`, Mode C. Working inside code you did not write under this method, Mode D. If two modes seem to apply, take the earlier one.
+Pick by state: no map yet, Mode A. Map exists with a `PLANNED` or `CONTRACTED` brick next in order, Mode B. A brick just reached `ACCEPTED`, Mode C. Explicitly extracting a module from existing code, Mode D. If two modes seem to apply, take the earlier one.
 
 ## Workflow
 

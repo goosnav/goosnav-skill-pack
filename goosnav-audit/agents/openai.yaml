@@ -1,4 +1,4 @@
 interface:
   display_name: "Goosnav Audit"
   short_description: "Check the real result and decide whether to ship"
-  default_prompt: "Use $goosnav-audit to assess this release against the customer’s goal, include quality control, and tell me what blocks shipping and how to verify each fix."
+  default_prompt: "Use $goosnav-audit to audit the whole project, record the baseline, repair confirmed local defects and verify the final release decision."

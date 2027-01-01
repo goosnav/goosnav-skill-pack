@@ -1,7 +1,6 @@
 # Anti-Slop Field Guide
 
-A catalog of the specific tells that make web design read as generic/AI-generated, each paired with
-the fix, plus concrete starting points (typefaces, palettes, scale) that skip the defaults.
+Use these as diagnostic questions after studying the brief, strong work and actual renders. Try the proposed remedies only when they resolve a visible problem. Swapping one preset palette or font for another can leave a generic composition intact. A design that avoids every listed issue can still fail on concept, art direction or finish.
 
 ## The tells and their fixes
 

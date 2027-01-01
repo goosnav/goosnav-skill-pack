@@ -10,6 +10,8 @@ import json, pathlib, sys
 root=pathlib.Path(sys.argv[1]); out=root/'repo/docs/developer/architecture'
 result=json.loads((root/'result.json').read_text())
 manifest=json.loads((out/'architecture-flow.json').read_text())
+assert result['output']['summary'] == manifest['summary']
+assert not any(manifest['summary']['coverage'][kind]['truncated'] for kind in ('files', 'flow'))
 assert manifest['nodes'] and manifest['edges'] and manifest['flows']
 assert all('confidence' in x and 'evidence' in x for x in manifest['nodes'])
 assert all('confidence' in x and 'evidence' in x for x in manifest['edges'])

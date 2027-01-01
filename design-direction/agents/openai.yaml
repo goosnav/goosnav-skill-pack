@@ -1,0 +1,4 @@
+interface:
+  display_name: "Design Direction"
+  short_description: "Choose a visual language for the people using a product"
+  default_prompt: "Use $design-direction to identify the audience, build an annotated visual mood board and show how the strongest direction serves the actual task."

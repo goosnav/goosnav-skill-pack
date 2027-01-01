@@ -2,6 +2,10 @@
 
 Read this before writing any test. It defines what a brick's tests must cover and what counts as evidence.
 
+## Prove the assertion can fail
+
+For each critical promise, take one convincing wrong answer with the same outward shape and confirm the assertion rejects it for the intended reason. Check the actual content, state and prohibited effects. A successful exit with the wrong greeting fails. A valid file that assigns a correct total to the wrong person fails. Compare a fresh case against independent expectations. Keep the real consumer in the integration test. For a visual result also open it at delivery size and inspect it. A green unit test cannot clear an entire experience.
+
 ## The DUT model
 
 The term comes from hardware. A testbench in VHDL or Verilog is a separate module that instantiates the device under test, drives it with stimulus, and asserts on its outputs. The DUT has no idea it is being tested; the testbench reaches nothing inside it. That discipline is exactly what a software black box needs, and it is why this method keeps the testbench in its own file rather than inside the module.

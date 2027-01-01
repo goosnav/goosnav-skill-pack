@@ -1,4 +1,4 @@
 interface:
   display_name: "Goosnav Quality Control"
   short_description: "Evaluate product quality and verify improvements"
-  default_prompt: "Use $goosnav-quality-control to review the result as a customer, identify the biggest quality gap and show how to verify a better version."
+  default_prompt: "Use $goosnav-quality-control to challenge the delivered result against the intended experience, try real inputs, inspect actual outputs and identify the most consequential gaps."

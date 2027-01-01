@@ -1,6 +1,6 @@
 interface:
   display_name: "Goosnav Modular Coding Method"
-  short_description: "Build software one contracted, testbenched black-box module at a time, with a hard stop between bricks."
-  default_prompt: "Apply the Goosnav Modular Coding Method. Declare your mode, write the contract before the code and the testbench before the implementation, build exactly one brick, prove it, and stop for human sign-off."
+  short_description: "Build in stages or test existing module contracts"
+  default_prompt: "Use $goosnav-modular-coding-method to test existing modules and their connections in Mode E, or follow the human acceptance sequence for an explicitly staged build."
 policy:
   allow_implicit_invocation: true

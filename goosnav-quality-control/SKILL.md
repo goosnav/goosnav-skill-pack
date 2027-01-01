@@ -7,7 +7,7 @@ description: Review or improve the quality of a product that may already work. U
 
 **What would still disappoint the person using this if every automated test passed?** Find the precise action, delay, frame, passage or failure that answers that question. Preserve what already works well.
 
-For a review, critique or audit, inspect and recommend. Keep the target unchanged. When asked to improve, implement the best supported change and verify it. If working inside an audit, use its scope, build and evidence. Return findings to that audit without launching another one or making a separate release decision.
+For a standalone review or critique, inspect and recommend without editing. When asked to improve, implement the best supported change and verify it. Inside a broader audit inherit its scope, repair authority, baseline and final candidate. Return findings to the parent without starting a second audit or deciding release independently.
 
 ## Set the standard
 
@@ -17,9 +17,13 @@ For a review, critique or audit, inspect and recommend. Keep the target unchange
 
 ## Inspect the experience and its cause
 
+For visual, interactive or time-based work, follow the [experience review](references/experience-review.md). Set the design standard from the identity and audience first. Use the Goosnav design suite for Goosnav LLC and Goosnav-branded work, and `design-direction` for other open briefs. Search for evidence of failure even in your own strongest work. Inspect the actual renders, play through the controls or watch the delivered sequence. Missing direct evidence leaves the corresponding judgment unverified.
+
 Run the ordinary path with realistic material, then the hard case. Capture a reproducible baseline before changing anything. Use safe copies and synthetic data. If execution is unavailable, inspect the evidence you have and label which conclusions still require a run.
 
 - Start at the receiving end. Open the file, replay the sequence, use the controls, read the result or call the public interface. Find where someone would hesitate, misread, lose work, wait or notice a break in continuity.
+- For qualitative work, compare what the result communicates with the desired experience. An attractive page that signals the wrong priority and a working page that looks generic have different defects. Explain the gap with visual evidence and a better precedent. Assess visual craft separately from task completion.
+- Test the test itself. Would it reject a confidently wrong answer with the right format, total, speed or exit code? Try a controlled counterexample and confirm why it fails. Inspect the specific content, meaning, state change or visible detail that distinguishes them. A green proxy cannot overrule the observed result.
 - Trace the observation to the implementation. Is a slow interaction waiting on a query, drawing too much, or giving no feedback? Inspect timings and state changes before choosing a fix. A source smell alone does not establish a runtime effect.
 - Separate a broken contract, a measurable regression, a specific craft weakness and personal taste. Prioritize consequences, frequency, cost of recovery and confidence. A rare lost edit can outweigh a common visual annoyance. Preserve intentional style and artist choices.
 

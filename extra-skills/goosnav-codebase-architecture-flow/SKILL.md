@@ -1,47 +1,30 @@
 ---
 name: goosnav-codebase-architecture-flow
-description: Use when a developer needs an inspectable visual map of a codebase, its modules, dependencies, and runtime process flows. Scan explicit repository scope into evidence-backed JSON, render interactive HTML/SVG with trace controls, create developer-document PDFs when a local renderer exists, and update README with a stable architecture image without inventing certainty.
-version: 1.0.0
+description: Map modules, dependencies and candidate entry points in an authorized repository. Use for onboarding, architecture reviews and local diagrams. Generate JSON, interactive HTML, SVG and optional PDF. Check scan limits and verify runtime behavior separately.
+version: 1.1.0
 author: Goosnav LLC
 license: Proprietary; internal use permitted
 metadata:
   hermes:
     tags: [codebase, architecture, process-flow, dependency-map, visualization, pdf, readme]
-    related_skills: [goosnav-codebase-upgrade, goosnav-parent-verification, architecture-diagram]
+    related_skills: [goosnav-architecture-reset, goosnav-codebase-upgrade, goosnav-parent-verification]
 ---
 
 # Goosnav Codebase Architecture Flow
 
 ## Overview
 
-Turn an explicitly scoped repository into an inspectable architecture and process-flow artifact. The output is designed for a human and an agent to discuss together: named modules, evidence-backed edges, confidence labels, entrypoint flows, a selected-component detail panel, and step/trace controls with moving data indicators where the renderer supports them.
-
-The generator is local-first and dependency-light. It produces a machine-readable manifest, interactive HTML, a static SVG suitable for GitHub, a human-readable report, and a PDF when a local Chrome/Chromium renderer is available. It never presents a partial static scan as complete runtime truth.
-
-The visual inspiration is the FleetingBits codebase map referenced by the user: an isometric/graph-like system view, a “what it does / how it is built” explanation surface, and inspectable process movement. This skill favors readable evidence and refreshability over decorative 3D effects.
+Map a repository locally. Use the manifest and interactive diagram to inspect components, follow their evidence and choose paths to run. The scanner reads source files without executing them.
 
 ## When to Use
 
-Use when:
-
-- a developer is onboarding to an unfamiliar repository;
-- modules and dependencies are hard to explain from prose alone;
-- an agent needs a shared visual model before a refactor or architecture discussion;
-- a README needs a current architecture image;
-- developer documentation needs a PDF snapshot plus a machine-readable source;
-- a prior map must be refreshed and its changes compared.
-
-Do not use for:
-
-- scanning directories outside the explicitly authorized repository;
-- reading `.env`, credentials, private keys, tokens, unrelated home directories, or secret-bearing fixtures;
-- claiming runtime behavior solely from import edges;
-- destructive code changes, deployment, or external uploads;
-- bypassing access controls or sending source code to a cloud diagram service.
+Use for onboarding, refactors, dependency reviews, README diagrams and developer documentation. To investigate an incident, start here to locate code and then trace a real input. Keep private files, external uploads and deployment outside the scan.
 
 ## Outputs
 
-Default output directory:
+Inside an audit, use `scan` or write outputs to a private temporary directory. Keep raw maps outside the product and record only sanitized conclusions in development notes for repairs. For standalone diagram delivery, use `--readme` only when documentation changes are in scope.
+
+Default output directory
 
 ```text
 docs/developer/architecture/
@@ -53,7 +36,7 @@ docs/developer/architecture/
 └── RENDERING.md                  # only when PDF rendering is unavailable
 ```
 
-The README receives an idempotent block bounded by:
+With `--readme` the generator marks the generated block with these comments.
 
 ```html
 <!-- GOOSNAV_ARCHITECTURE_FLOW_START -->
@@ -97,6 +80,17 @@ xdg-open docs/developer/architecture/architecture-flow.html    # Linux
 start docs\\developer\\architecture\\architecture-flow.html # Windows
 ```
 
+## Check coverage
+
+Read `summary.coverage` in the manifest. The CLI prints the summary directly for `scan`, under `summary` for `render` and under `output.summary` for `build`.
+
+- `files` counts eligible source and configuration files in visited directories. The default selects up to 1,200, with filenames and subdirectories sorted at each level. The scanner still counts eligible names beyond the limit.
+- `flow` counts candidates **in selected files only**. It shows up to eight files named `run.sh`, `main.py`, `app.py`, `server.py`, `index.js` or `index.ts`. With no matches it samples up to three modules.
+- Check `selected`, `eligible`, `limit`, `omitted` and `truncated` for both. Raise either limit on `scan` or `build`, for example `--max-files 2000 --max-steps 20`, or scan a smaller authorized subtree. Report any remaining gaps.
+- `excluded` counts pruned directories (hidden, ignored, sensitive or linked) and skipped files by reason. Contents of pruned directories stay uncounted. Check `errors` for inaccessible directories, failed reads, invalid UTF-8 or Python syntax errors. Older manifests have unknown coverage until rescanned.
+
+Even with both limits clear, compare the inventory with the project's actual components and connections. Follow important paths through to an independently checked result. A static list cannot establish execution order or working behavior.
+
 ## Evidence Contract
 
 The manifest is the source of truth for the visual. Every node and edge must be one of:
@@ -120,18 +114,18 @@ A valid node includes:
 
 A valid edge includes `source`, `target`, `relation`, `confidence`, and `evidence`. Keep relationships such as `imports`, `defines`, `uses`, `reads`, `writes`, `calls`, and `publishes` distinct. Do not convert “probably calls” into a solid observed edge.
 
-A runtime flow includes ordered `steps`, data labels, evidence, and a note describing whether it is static or runtime-observed. Static entrypoint paths are useful navigation hypotheses; they are not proof of execution order.
+A flow includes ordered `steps`, data labels, evidence and a note identifying static or runtime observations.
 
 ## Workflow
 
-1. **Freeze scope and safety.** Identify the repository root, output directory, allowed file types, excluded paths, and whether the map is for onboarding, refactoring, or a runtime incident. Completion means the scan command contains an explicit `--repo` and no secret-bearing path is in scope.
-2. **Inventory evidence.** Scan source files, launchers, package manifests, tests, and configuration names. Exclude VCS/build/cache/vendor directories and secret-like filenames. Record relative paths and line references, never raw credential values.
-3. **Extract structure.** Use AST parsing for Python where possible and conservative import/declaration patterns for other languages. Record languages, entrypoints, modules, symbols, configuration, external dependencies, import edges, and limitations. Completion means every generated relationship has a confidence and evidence field.
-4. **Separate static from runtime.** Generate a static dependency map and one or more runtime-flow hypotheses. If runtime tracing exists, add it as separately labeled evidence; do not overwrite static edges with runtime claims.
-5. **Render for discussion.** Create the HTML/SVG map with module labels, legend, solid/dashed evidence styling, selection details, flow selector, play/step/reset controls, and moving trace state. Completion means a human can select a node and understand what it is, where it lives, and how certain the relationship is.
-6. **Publish developer artifacts.** Write the manifest, HTML, SVG, report, and PDF or renderer handoff under the project’s developer-doc path. Update README only through the bounded marker block; preserve all other content.
-7. **Refresh and compare.** Before rerunning, preserve manual annotations outside generated files. Compare manifests to report added/removed/changed nodes and edges. Completion means the refresh is reproducible and no hand-authored material was silently overwritten.
-8. **Verify.** Parse JSON, scan artifacts for secrets and absolute home paths, load HTML in a browser when available, inspect SVG, check PDF or `RENDERING.md`, and run the fixture smoke test. Report unverified capabilities explicitly.
+1. **Set scope.** Pass an explicit `--repo`. Check allowed file types, exclusions, sensitive data and output paths.
+2. **Inventory evidence.** Review coverage, relative paths and line references. Identify missing launchers, configuration, tests and dependencies before drawing conclusions.
+3. **Inspect structure.** The scanner uses Python ASTs and import patterns for other languages. The text of an import is evidence. The inferred local target can be wrong. Check each connection against the source and actual execution. Keep confidence and evidence on every relationship.
+4. **Trace behavior.** Run representative paths where authorized. Record inputs, boundaries and observed results separately from the static map.
+5. **Render.** Check that a reader can select a node, locate it and interpret its evidence.
+6. **Publish locally.** Keep the manifest, HTML, SVG, report and PDF or renderer handoff together. Update README only through the bounded marker block.
+7. **Refresh.** Preserve manual annotations outside generated files. Compare scope and limits before interpreting changes.
+8. **Verify.** Check JSON, redaction and relative paths. Open HTML and SVG, inspect the PDF or handoff and test the fixture. Report unverified capabilities.
 
 ## Visual Behavior
 
@@ -147,7 +141,7 @@ The right-side detail surface should answer:
 
 The flow controls are intentionally simple and deterministic:
 
-- **Play:** advance the selected runtime flow at a fixed interval;
+- **Play:** advance the selected flow at a fixed interval;
 - **Step:** advance one data/control step;
 - **Reset:** return to the first step;
 - **Select:** inspect a node without changing the manifest.
@@ -214,7 +208,7 @@ SVG is the default README image because GitHub renders it crisply and it remains
 - [ ] SVG opens and contains labeled nodes/edges plus a legend/fidelity note.
 - [ ] PDF exists and is non-empty, or `RENDERING.md` truthfully documents the missing local renderer.
 - [ ] README marker update is idempotent and preserves unrelated content.
-- [ ] Fixture smoke test runs from a clean temporary output directory.
+- [ ] Run `bash scripts/smoke_test.sh` and `python3 -B scripts/test_architecture_flow.py` for rendering, limit boundaries, exclusions and old manifests.
 - [ ] Pack validator, shell syntax checks, and `git diff --check` pass.
 - [ ] Final diff contains only intentional skill/index files.
 

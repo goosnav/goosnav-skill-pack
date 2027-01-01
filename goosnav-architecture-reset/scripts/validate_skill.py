@@ -16,7 +16,8 @@ def check(ok: bool, message: str) -> None:
 
 required = (
     "SKILL.md", "agents/openai.yaml", "install.sh", "install.ps1", "install.command",
-    "references/worked-examples.md",
+    "references/worked-examples.md", "references/system-review.md", "references/coverage.md",
+    "scripts/check_coverage.py", "scripts/test_coverage.py",
 )
 for item in required:
     check((ROOT / item).is_file(), f"missing {item}")

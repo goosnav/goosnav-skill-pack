@@ -49,6 +49,7 @@ for relative in (
     "install.sh",
     "install.ps1",
     "LICENSE.txt",
+    "references/existing-system-review.md",
     "references/module-contract.md",
     "references/testbench.md",
     "references/module-map.md",

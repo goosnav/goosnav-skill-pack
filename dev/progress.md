@@ -43,6 +43,15 @@ Added `goosnav-persona-study` for independent first-use trials. It includes a pa
 - All 40 skill validators, pack validation, eight catalog tests, both pack installer tests and four recorder tests passed on Linux. Standalone Bash and PowerShell copies matched the source. A browser test exceeded its original 20-second launch limit. It passed with a 60-second allowance.
 - The exercise covered simulated users. For a product decision about human behavior, follow up with people using that product. Native macOS and Windows were untested.
 
+## Whole-system verification
+
+Broad code audits and drift recovery now preserve a baseline and include reversible local repair. Master routes to one Audit with Quality Control. Architecture Reset owns the system map and evidence checks. Modular Coding Method separates existing-system verification from staged construction.
+
+- On a synthetic warehouse CLI both inherited tests passed. An independent audit corrected rounding, mismatched report fields and a silent demo fallback. Separate acceptance checks improved from 5/9 to 9/9. A read-only trial caught a wrong greeting. A working shift calculator stayed unchanged and passed all 11 independent cases.
+- Browser trials found an overlapping phone heading despite zero horizontal overflow, a key release lost during game restart, and a reversal between correct animation endpoints. The scanner exposed sampling on 1,201 files and ten entry points. These are simulated trials on Linux, with emulated phone sizes.
+- The first visual study solved identification but fell short aesthetically. Design Direction now requires looking at actual artwork and websites, comparing rendered alternatives and criticizing the composition separately from usability. New studies tested a tool return desk and a paper sculpture exhibition. Critique changed mobile hierarchy and title placement. No human preference study was conducted.
+- The release tree passed all 44 skill validators, eight catalog tests, seven evidence tests, four architecture scan tests, the scanner smoke test, four persona recorder tests and both pack installer tests. Compared individual Bash and PowerShell installs with source on Linux. Native Windows and macOS remain untested. For future design changes repeat the review cases with fresh subjects and references.
+
 ## Audit and Quality Control
 
 Added two standalone skills and routes from Master. A broad Audit includes Quality Control. Focused assessments stay within the question. An audit and fix preserves baseline evidence and reassesses the changed candidate.

@@ -6,7 +6,9 @@ For the overall coding method or work spanning several skills, use [Goosnav Mast
 
 ## Choose one entry point
 
-Use [Master](goosnav-master/SKILL.md) to build or resume work, [Audit](goosnav-audit/SKILL.md) to assess release readiness or investigate drift, and [Quality Control](goosnav-quality-control/SKILL.md) to evaluate or improve the result. Choose the specialists for the user. One broad audit includes Quality Control and returns a single release recommendation. Keep focused reviews focused and leave the target unchanged unless the user asks for changes.
+Use [Master](goosnav-master/SKILL.md) to build or resume work, [Audit](goosnav-audit/SKILL.md) to assess release readiness or investigate drift, and [Quality Control](goosnav-quality-control/SKILL.md) to evaluate or improve the result. Choose the specialists for the user. One broad audit includes Quality Control and returns a single release recommendation. Broad codebase audits and context drift requests preserve baseline evidence, repair confirmed causes locally and reversibly by default and verify the integrated result. Focused reviews stay read-only unless fixes are requested. Explicit audit-only, report-only, planning and no-change limits always win.
+
+For broad audits follow the [system review](goosnav-architecture-reset/references/system-review.md). Map and test every module, handoff and customer outcome. Challenge the checks with plausible wrong results. For design and media use the [experience review](goosnav-quality-control/references/experience-review.md). Inspect actual compositions beside strong references, operate the controls, play the game or watch the delivered motion as appropriate. Identify what you could not observe.
 
 ## Start apps with Productization 2.0
 
@@ -34,10 +36,11 @@ Use [Goosnav Decisions](goosnav-decisions/SKILL.md) to find applicable prior dir
 | Goosnav Comics software, 4snav, Windows XP, Paint, early web | [Early Web Design](goosnav-early-web-design/SKILL.md). For the 4snav look, inspect the [desktop and phone examples, measurements and CSS](goosnav-early-web-design/references/4snav-luna.md) before styling. For editors, read [application usability](goosnav-early-web-design/references/application-usability.md). |
 | Explicit [goosnav-labs-design](https://github.com/goosnav/goosnav-labs-design) website or app, new Labs tool, Fieldwork or Heraldry | [Goosnav Labs Web Design](goosnav-labs-webdesign/SKILL.md). Choose the workflow before looking at a demo. Apply the [component styles](goosnav-labs-webdesign/assets/labs.css) to the product's own layout. Include a pane or command only when it serves the work. |
 | Labs editorial site or existing paper-and-ink interface | [Goosnav Web Design](goosnav-web-design/SKILL.md). Use strong type, white paper, ink, rules and selective primary color. |
-| A different established brand or an open art direction | [Aesthetic Web Design](aesthetic-web-design/SKILL.md). Carry the product’s own character through typography, spacing and real material. |
+| Another established identity | Use approved specimens. Apply [Aesthetic Web Design](aesthetic-web-design/SKILL.md) within that visual language. |
+| Open art direction | Use [Design Direction](design-direction/SKILL.md) to study outstanding websites and artwork, identify the audience and compare visual approaches. For web implementation continue with Aesthetic Web Design. |
 | Explicitly plain HTML or Evangelion instruments | Use [Minimal HTML](minimal-html-web-design/SKILL.md) or [Evangelion UI](evangelion-ui/SKILL.md) respectively. |
 
-Choose one visual family. “Make it better,” “clean it up,” and “Steve Jobs” describe the quality of the interaction. Keep the existing identity across the homepage, detail views, dialogs and exports. A Comics XP tool can be beautifully simple with its blue title strip, pixel icons and shallow bevels intact.
+Honor an explicit direction. Default to the existing design suite for Goosnav-branded and Goosnav LLC work. Other projects inherit their own identity or use Design Direction. Choose one visual family. “Make it better,” “clean it up,” and “Steve Jobs” describe the quality of the interaction. Keep the existing identity across the homepage, detail views, dialogs and exports. A Comics XP tool can be beautifully simple with its blue title strip, pixel icons and shallow bevels intact.
 
 ## What elegance means here
 
@@ -69,7 +72,7 @@ Before adding a layer, name what would fail without it. Start with a direct path
 | One feature or repair in a working app | Follow its existing conventions. Trace the normal path from input through storage to output. Reuse that path, preserve older data and handle cancellation, retries and failure. A small fix can stay small. |
 | An idea needs its first usable version | [Productization 2.0](goosnav-software-productization-2-0/SKILL.md) defines delivery. Use [MVP Delivery](goosnav-mvp-delivery/SKILL.md) for one complete journey and [Local-First Workbench](extra-skills/goosnav-local-first-workbench/SKILL.md) for local editor data. |
 | An inherited app needs a broader repair pass | [Codebase Upgrade](goosnav-codebase-upgrade/SKILL.md). Establish what already works, prioritize failures customers experience and retest the normal entry points. |
-| Website legal risk, liability or privacy review | [Website Legal Risk Audit](goosnav-website-legal-audit/SKILL.md) traces the privacy policy and six launch risks to actual behavior. Keep audits read-only unless fixes are requested. |
+| Website legal risk, liability or privacy review | [Website Legal Risk Audit](goosnav-website-legal-audit/SKILL.md) traces the privacy policy and six launch risks to actual behavior. Keep this legal review read-only unless fixes are requested. |
 | Campaigns, pipeline, creative tests or results | Start with [Marketing](goosnav-marketing/SKILL.md). Use [Marketing Infrastructure](goosnav-marketing-infrastructure/SKILL.md) for persistent imports, provider changes and scheduling. One-off work can use files directly. |
 | Search visibility, AI recommendations or search console setup | [SEO and AEO](goosnav-seo-optimization/SKILL.md) covers public crawl access, content, buyer questions and citations. Use the browser to complete authorized provider work and verify it. |
 | Diagnose lint failures, fix static findings or establish a quality gate | [Linting](goosnav-linting/SKILL.md). Use the existing toolchain, preserve behavior, distinguish old debt from regressions, and align check-only local and CI commands. Lint does not replace user-path proof. |

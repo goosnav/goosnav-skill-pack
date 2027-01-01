@@ -1,6 +1,6 @@
 ---
 name: goosnav-audit
-description: Audit a codebase, app, site or release against its intended outcome. Use for a general audit, project realignment, preflight, launch readiness, go/no-go recommendation or a focused review of functionality, architecture, cybersecurity controls, privacy and legal risk, SEO, linting, reliability, packaging or product quality. Includes Goosnav Quality Control. Inspect by default and repair only when requested.
+description: Audit a codebase, app, site or release against its intended outcome. Use for a general audit, project realignment, preflight, launch readiness, go/no-go recommendation or a focused review of functionality, architecture, cybersecurity controls, privacy and legal risk, SEO, linting, reliability, packaging or product quality. Includes Goosnav Quality Control. Broad audits include reversible local repairs by default. Honor read-only requests.
 ---
 
 # Goosnav Audit
@@ -9,9 +9,9 @@ description: Audit a codebase, app, site or release against its intended outcome
 
 ## Define the decision
 
-- **Broad audit.** Cover all applicable areas in the [coverage guide](references/coverage.md), including Quality Control. Choose the specialists yourself. Check the primary journey first, then the boundaries with the highest consequences. Continue independent checks after finding a blocker.
-- **Focused audit.** Answer the named question and check directly affected boundaries. Report the scope explicitly. A narrow review cannot clear the whole release.
-- **Audit and fix.** Capture the initial findings before changing anything. Repair within the request, then reassess the integrated candidate. An audit by itself leaves the target unchanged, including project notes, configurations and provider settings. Keep any requested report separate from the product.
+- **Broad audit or realignment.** A general request such as “audit this codebase” includes reversible local repairs by default. Capture the baseline across the [applicable areas](references/coverage.md) first, including Quality Control. Continue after finding a blocker. Repair confirmed problems within scope and assess the integrated result. Leave sound code alone.
+- **Focused audit.** Inspect the named area and affected boundaries. Make changes only if requested. A narrow review cannot clear the release.
+- **Explicit limits win.** For audit-only, report-only, review-only, planning, read-only or no-change requests, leave all target files, notes and settings unchanged. Use separate temporary evidence. Respect protected paths, specialist safety rules and human approval gates. Keep external actions, destructive changes and policy decisions outside automatic repair.
 
 Identify the candidate revision, uncommitted changes, artifact or URL, environment, audience, promised platforms and evidence available. Distinguish source, build, distributed package and deployed service. Record the decision criteria before grading. Preserve existing work. Use safe isolated checks, disposable data and approved environments. Never assume authority to spend, publish, access other people's records or alter production.
 
@@ -21,7 +21,7 @@ Read the latest request, decisions, examples, downstream usage and actual behavi
 
 Pick a representative case and a plausible wrong result that the current tests might accept. Derive the expected result independently. Use the ordinary entry point and inspect what the next person receives. For example, a successful download can have the right total and assign quantities to the wrong items. Reopen, parse or replay the artifact. Try the important failure and recovery path. If only records are available, attribute them and identify what still needs reproduction.
 
-When evidence conflicts with the design, use `goosnav-architecture-reset` where available. Find the last correct state and first divergence across input, decisions, persistence and delivery. Compare two explanations on a case where their predictions differ. Trace which branch or fallback actually ran. Distinguish a missing input, impossible premise, architecture mismatch, local defect and invalid test. Recommend the smallest change that restores the contract, including replacement when the design cannot represent the required result. State what would disprove the diagnosis.
+For a broad codebase audit, apply the system review in `goosnav-architecture-reset` when available, even if tests pass. Use the first two sections of the coverage guide independently if needed. Find the last correct state and first divergence across input, decisions, persistence and delivery. Compare two explanations on a case where their predictions differ. Trace which branch or fallback actually ran. Distinguish a missing input, impossible premise, architecture mismatch, local defect and invalid test. Recommend the smallest change that restores the contract, including replacement when the design cannot represent the required result. State what would disprove the diagnosis.
 
 ## Combine the checks
 
@@ -33,4 +33,4 @@ Match each material claim to an observation on the candidate. Record expected an
 
 Use the [decision rules and worked report](references/release-decision.md). For a release, lead with **Hold**, **Unverified** or **Ready for the stated scope**. State blockers first, then other findings, coverage gaps and the exact retests that could change the answer. Even in a short broad audit, include one coverage summary. Group areas with the same status so omissions are visible. For a focused review lead with its finding and boundary. Do not certify that software is free of vulnerabilities or legal exposure.
 
-For requested fixes, use the relevant repair method or `goosnav-codebase-upgrade` for a broader recovery. Add a regression check that exposes the original failure. Rerun it, an unaffected case, a fresh variation and the checks affected by the combined changes. Rebuild and check the actual deliverable. Distinguish verified fixes, unverified changes, recommendations and decisions for the owner or counsel. Give a new verdict for the new candidate. A recommendation to ship grants no deployment authority.
+For repairs, use the relevant repair method or `goosnav-codebase-upgrade` for a broader recovery. Add a regression check that exposes the original failure. Rerun it, an unaffected case, a fresh variation and the checks affected by the combined changes. Rebuild and check the actual deliverable. Distinguish verified fixes, unverified changes, recommendations and decisions for the owner or counsel. Give a baseline and final verdict with separate coverage. For repairs maintain a sanitized `dev/MODULE_MAP.md` or equivalent with the diagram, decisions, results and gaps. Keep raw evidence private and internal notes out of releases. A recommendation to ship grants no deployment authority.

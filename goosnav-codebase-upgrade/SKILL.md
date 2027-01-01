@@ -54,6 +54,8 @@ Use `OBSERVED`, `INFERRED`, `CLAIMED`, and `UNVERIFIED` precisely. A plausible e
 
 ### 3. Establish the evidence baseline
 
+For whole-project recovery use the system review in `goosnav-architecture-reset` and existing-system mode in `goosnav-modular-coding-method` when available. Reuse the parent's baseline. Map first-party files to responsibilities, state transitions, real connections and delivered outcomes. Inspect and exercise each one, including fallbacks. Prove the checks reject realistic wrong answers. Record gaps against this inventory. Keep a sanitized diagram, causes, dispositions and baseline and final results in `dev/MODULE_MAP.md` or equivalent. A focused repair needs only the affected path.
+
 Run the repository's documented launch and canonical checks before generic tools. Capture exact command, working directory, tree state, exit code, and relevant artifact/log. A failing baseline is useful evidence, not permission to lower the bar.
 
 Run the bundled collector from an isolated output directory:
@@ -124,6 +126,8 @@ Use the remediation prompt contract in `references/specialist-contracts.md`. Sec
 For app startup, packaging and release work, apply `goosnav-software-productization-2-0`. Trace the actual customer download separately from the checkout. Check root `run.sh`, `run.command`, `run.cmd`, `run.ps1` in both. Exercise the GUI and each applicable launcher on clean target systems. Treat security blocks, dependency installs, requests for admin credentials and required terminal interaction as release failures. Bundle what the app needs and provide graphical recovery. Keep developer commands out of the customer's first steps.
 
 After focused repairs, launch through the documented user entrypoint using fresh isolated state. Exercise the primary happy path and meaningful negative path. Verify loading, success, empty, validation, and operational-error states where applicable. Check logs, browser console, network failures, persistence/reopen, import/export, clean shutdown, and that controls call real shared behavior rather than canned responses.
+
+Apply `goosnav-quality-control` to the actual result. Inspect the received artifact, play through failure and restart or watch the delivered sequence at speed and inspect adjacent frames as appropriate. Reconcile final module and integration evidence against the inventory. Preserve unresolved gaps.
 
 For web UI, use a real browser and inspect screenshots critically at narrow mobile, standard desktop, and wide layouts when responsive behavior matters. Pair screenshots with interaction and console/network/output evidence. Check clipping, overflow, occlusion, contrast, hierarchy, density, focus visibility, broken media, stale or contradictory data, discoverability, and visible fixture/live status.
 

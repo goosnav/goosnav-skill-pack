@@ -33,6 +33,8 @@ Use the [field guide](references/field-guide.md) to prepare the brief, capture i
 3. **Observe without steering.** Capture the first view, ordered actions and outcomes, mistakes, recovery, stopping state and any artifact. Keep each session's evidence separate and private. Run concurrently only with isolated tools, storage and records. Freeze the build until the round ends. Never relay a discovery from one participant to another.
 4. **Respect the stop.** Success, abandonment, an unsafe next action, an environmental block or the agreed limit all end an attempt. Preserve what happened before offering help. Record any assisted continuation separately. An agent who stops has provided useful evidence.
 
+For a playable product give the participant an objective and a safe restart point. Record their actual input sequence, on-screen response, recovery and second attempt. For a rendered interface preserve populated views at the participant's size. Independently open the captures and resulting artifact. Separate poor recognition from a control that never worked. A participant's confidence, passing score or completion time alone cannot establish quality.
+
 If fresh agents are unavailable, use a clean interactive walkthrough where possible. Disclose prior knowledge and label it a single walkthrough. Changing hats in one conversation does not create independent observations. If nobody can interact, provide the prepared scenarios and missing prerequisites, with no invented findings.
 
 ## Review before reading the verdict
