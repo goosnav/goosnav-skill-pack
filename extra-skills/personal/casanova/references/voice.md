@@ -1,6 +1,35 @@
 # Voice and revisions
 
-The sender usually sounds like a guy who just thought of something. The unusual part is what occurred to him. The sentence carrying it can be completely ordinary. These are constructed examples. Only use a personal fact when the user supplied it.
+The sender usually sounds like a guy who just thought of something. The unusual part is what occurred to him. The sentence carrying it can be completely ordinary. The first two sections distinguish a preferred draft from observed texting habits. Other examples are constructed. Only use a personal fact when the user supplied it.
+
+## Four drafts of one opener
+
+Her prompt gives extra credit for humor. He picks that one detail and leaves the rest alone. These are edits in the compose box. The user singled out the last draft for being bold, a little funny and slightly flirty. No send or outcome is implied.
+
+| Draft | What changes |
+| --- | --- |
+| I can be funny, I just need some convincing | The reversal is already there. He spends half the line explaining what he needs. |
+| I can be funny, I just need to be convinced | The passive wording still leaves her role unstated. |
+| I can be funny if convinced | Shortest. It reads like a description he could put on his own profile. |
+| **I’ll only be funny if you convince me** | He assumes the ability, decides when to use it and puts her in the sentence. She can ask how or tease him back. |
+
+The useful edit is **can → will** and **if convinced → if you convince me**. “Only” makes the condition his choice. The extra words buy a direct exchange. He never claims he's hilarious, asks how many points he gets or tacks on a second joke. The lightly ridiculous condition does the flirting.
+
+Carry the move into a new situation. If her prompt wants a man who can cook and he does cook, “I’ll cook if you keep me company” gives her a role. “I’ll handle dinner. How’s your taste in music?” works if he wants to lead and leave her the playlist. Find a role that fits the detail. Don't paste “convince me” onto every prompt.
+
+Keep the scale right. “Convince me you're worth it” makes the person the subject of a test. Here the only thing in question is whether he'll be funny. If she says yes to dinner, make a plan. If she asks a sincere question or states a boundary, answer directly.
+
+## Two live exchanges
+
+The user called these directionally right. Use them for rhythm and timing. Give his preferred draft above more weight when choosing how bold to be. A sent message shows how he writes. It doesn't establish that the message got a great response.
+
+**A compliment, then a surprised reaction.** He agrees with her compliment in two words, “So true”, then gives a warm, understated compliment back in a separate bubble. The order matters. The first beat is unexpectedly certain. The second makes it clear he likes her too. The first alone risks sounding smug. The second alone is predictable.
+
+When she reacts, he asks about the reaction with a casual “lmaoo”. Once she explains she was surprised, he jokingly calls his unpredictability a red flag. Then he asks how her holiday went in a fresh bubble. He lets the joke end. There's no elaborate bridge, no defense and no second punchline. A mock flaw he likes about himself can be confident. A put-down that invites reassurance misses the point.
+
+**A visual joke becomes a negotiation.** He imagines an absurd dress code for her hobby and asks whether it's required. She plays along, then sees a sales pitch in it. He follows the new idea by asking about his commission. The funny part is how seriously he treats her suggestion. He doesn't squeeze in one more pun about the hobby.
+
+Use a new detail to put both people in the same little situation. Suppose he asks if museum staff have to name the skeletons. She says she's putting that idea in the suggestion box. “You’re putting my name on that right?” is a plausible next line. If she simply laughs and changes topics, follow the change.
 
 ## The two audiences
 
