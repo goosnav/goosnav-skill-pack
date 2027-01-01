@@ -1,6 +1,6 @@
 ---
 name: goosnav-master
-description: Apply the Goosnav development method to start, improve, resume or ship software. Use Productization 2.0 from the start of browser apps, including MVPs, local launch, packaging and first-run repair. Coordinate design, implementation, linting, verification and delivery. Keep dev/roadmap.md and dev/progress.md current across coding sessions.
+description: Apply the Goosnav development method to start, improve, resume or ship software. Use Productization 2.0 from the start of browser apps, including MVPs, local launch, packaging and first-run repair. Route audit and release-readiness requests to Goosnav Audit and quality reviews or improvements to Goosnav Quality Control. Coordinate design, implementation, linting, verification and delivery. Keep dev/roadmap.md and dev/progress.md current across coding sessions.
 ---
 
 # Goosnav Master — the development method
@@ -8,6 +8,16 @@ description: Apply the Goosnav development method to start, improve, resume or s
 Build something a person can use, understand, and keep. Start with their task, finish a small useful path, preserve its data and identity, then prove it through the same entry point they will use. Code structure, design, checks, and packaging serve that result.
 
 This skill coordinates the pack. It does not replace the specialist instructions or make every specialist mandatory. Repository instructions and the user's current objective determine scope. Existing authorization remains valid; a skill does not grant new permission to publish, spend, contact people, or change unrelated systems.
+
+## Choose one entry point by the decision
+
+Choose the route yourself. A user can call Master for the whole assignment, Audit for readiness or Quality Control for the quality of the result. Keep a single owner for the conclusion.
+
+- **Can we ship, or has the project drifted?** Use `goosnav-audit`. Recover the intended outcome and verify the artifact independently. A broad audit includes `goosnav-quality-control` once. Consolidate applicable technical, security, privacy, legal, search, operational and delivery evidence. A failed critical condition blocks shipping. A material evidence gap leaves readiness unverified. A focused audit answers only the selected question.
+- **How good is it, and how can we improve it?** Use `goosnav-quality-control`. Inspect the result in use, assess execution and craft, compare the most consequential alternative and check for regressions. For an animation, inspect the motion and final export. For software, exercise the real workflow and measure relevant behavior.
+- **Build, repair or resume.** Continue with the method below. A routine change needs the relevant verification. Run a broad audit only when the assignment calls for it.
+
+Keep assessments read-only unless changes are requested. For an audit and fix, preserve the initial evidence, use the appropriate repair method and reassess the integrated result. A specialist's implementation defaults cannot expand the request. When only Master is available, apply the essentials above and identify missing checks.
 
 ## Build for the person opening it on another computer
 
@@ -63,6 +73,8 @@ The [complete skill map](references/skill-map.md) covers every skill shipped in 
 | Repeated fixes miss the result, or a proposed architecture needs a reality check | Use `goosnav-architecture-reset` to recover the customer's goal, test the disputed assumption and decide how much must change. Verify any repair through the real entry point. |
 | Freeform exploration of code or design | Use `goosnav-out-of-distribution` to question assumptions and pursue unfamiliar approaches. Judge the result by what it lets the user do. |
 | “This works but feels generic,” “push further,” or a supposedly impossible goal | Apply `delusionmaxxing` alongside the relevant craft or engineering skill. Challenge the premise, try a serious alternative and finish the best result. Judge it in use. Measure when the goal calls for it. |
+| General audit, focused audit or release decision | `goosnav-audit` coordinates relevant reviews, including Quality Control for a broad audit. Give one assessment with evidence and residual risk. |
+| Product quality, performance or polish across code, interaction, design or motion | `goosnav-quality-control` selects the applicable methods. Keep subjective preferences distinct from failed requirements. |
 | Small feature or bug in a working app | Existing project conventions plus the narrow relevant specialist. No automatic MVP rebuild, audit, formal spec suite, or release process. |
 | Idea to first working journey | Productization 2.0 sets delivery requirements first. Use `goosnav-mvp-delivery` to build the first complete task, plus design, linting and local-first skills as relevant. |
 | Broad repair of an inherited application | `goosnav-codebase-upgrade` owns triage, repairs, and evidence. Use design/lint specialists for its concrete findings; preserve the existing product. |

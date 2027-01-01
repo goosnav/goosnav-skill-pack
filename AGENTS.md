@@ -4,6 +4,10 @@ If someone points you at this repository, start here. For a typical web change, 
 
 For the overall coding method or work spanning several skills, use [Goosnav Master](goosnav-master/SKILL.md). It carries this shared philosophy into an independently installable skill, explains how design, implementation, linting and Productization 2.0 fit together, and resolves overlapping methods. Its [complete routing map](goosnav-master/references/skill-map.md) covers every primary and supplemental skill. Select the skills that serve the actual task; a small repair can stay small.
 
+## Choose one entry point
+
+Use [Master](goosnav-master/SKILL.md) to build or resume work, [Audit](goosnav-audit/SKILL.md) to assess release readiness or investigate drift, and [Quality Control](goosnav-quality-control/SKILL.md) to evaluate or improve the result. Choose the specialists for the user. One broad audit includes Quality Control and returns a single release recommendation. Keep focused reviews focused and leave the target unchanged unless the user asks for changes.
+
 ## Start apps with Productization 2.0
 
 For new apps, MVPs, launch repairs and releases, open [Productization 2.0](goosnav-software-productization-2-0/SKILL.md) first. Decide the [local first run](goosnav-software-productization-2-0/references/local-distribution.md) before choosing dependencies. Start from one shared browser build. Give people a clickable GUI on a fresh computer. No terminal setup, passwords for installation, security overrides or developer tools. Keep `run.sh`, `run.command`, `run.cmd` and `run.ps1` in both the project root and the extracted package root. Run the [package check](goosnav-software-productization-2-0/scripts/local_release.py) and [test the actual download](goosnav-software-productization-2-0/references/verification-and-release.md). Preserve narrower scopes and existing product contracts.

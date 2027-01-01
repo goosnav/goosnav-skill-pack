@@ -43,6 +43,14 @@ Added `goosnav-persona-study` for independent first-use trials. It includes a pa
 - All 40 skill validators, pack validation, eight catalog tests, both pack installer tests and four recorder tests passed on Linux. Standalone Bash and PowerShell copies matched the source. A browser test exceeded its original 20-second launch limit. It passed with a 60-second allowance.
 - The exercise covered simulated users. For a product decision about human behavior, follow up with people using that product. Native macOS and Windows were untested.
 
+## Audit and Quality Control
+
+Added two standalone skills and routes from Master. A broad Audit includes Quality Control. Focused assessments stay within the question. An audit and fix preserves baseline evidence and reassesses the changed candidate.
+
+- A blind audit held a fictional release despite five passing checks. It reconciled the export with individual order quantities, identified likely grouping by display name and left the supplied evidence unchanged. Further trials distinguished missing production SEO evidence from a defect, isolated a new lint issue and recommended readiness for a supported internal library using the supplied evidence.
+- The standalone quality trial corrected a weight passing through a bench between two good poses. An independent browser check sampled the two-second animation every 2 ms. The deepest penetration changed from 24 drawing units to zero, with both endpoints preserved.
+- Verified the release tree with all 43 skill validators, the pack check, eight catalog tests and Bash and PowerShell installer tests on Linux. Verified the installed user copies of both skills and refreshed Master with the local catalog. Native Windows, macOS and the physical exhibit were untested. The exercises used synthetic examples. No production security or legal assessment was performed.
+
 ## Simple Systems
 
 Added `goosnav-simple-systems` and linked the original discussion, the two quoted posts and three replies in its worked examples. The infrastructure choices are independent. Master distinguishes simplification from diagnosing a design that fails the customer.

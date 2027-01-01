@@ -32,6 +32,12 @@
 - [x] Exercise the installed skill with fresh agents. Check observed actions, debrief answers and the delivered artifact separately.
 - [x] Verify discovery, links, pack checks and installations.
 
+## Audit and Quality Control
+
+- [x] Add a release audit and a product quality review with automatic specialist selection. Include quality control in a broad audit.
+- [x] Exercise the installed skills on a release decision, an implementation and focused reviews. Check scope, diagnosis and evidence.
+- [x] Check discovery, both installation routes, links and pack tests. Deliver the requested skills and refresh Master.
+
 ## Simple Systems
 
 - [x] Add a standalone skill for choosing a direct design and removing unnecessary complexity from software and agent workflows.

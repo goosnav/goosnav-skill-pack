@@ -10,6 +10,20 @@ Reusable Agent Skills for software engineers and founder-operators who need work
 
 Use **[Goosnav Master](goosnav-master/SKILL.md)** (`$goosnav-master`) for the overall method: choose the right skills, keep one visual identity, build a useful journey, verify it, and complete the authorized delivery. Its [routing map](goosnav-master/references/skill-map.md) covers the full pack, including how web design, Elegant Interaction, linting, MVP development and Productization 2.0 work together. It loads specialists as needed; installing the master alone does not install the other skills.
 
+## Three starting points
+
+Name the outcome. The agent selects the relevant specialists and returns one result.
+
+| Call | Example request |
+| --- | --- |
+| [`$goosnav-master`](goosnav-master/SKILL.md) | Build or resume this project and verify the main customer journey. |
+| [`$goosnav-audit`](goosnav-audit/SKILL.md) | Can this build ship? Check it against what the customer actually needs. Show blockers, gaps and retests. Leave the code alone. |
+| [`$goosnav-quality-control`](goosnav-quality-control/SKILL.md) | Improve this editor and the animation it exports. Compare responsiveness, motion and the final file on the same project. |
+
+A broad [audit](goosnav-audit/references/coverage.md) includes product quality, architecture, correctness, test and lint coverage, defensive security, legal and privacy risk, search visibility, operations and delivery where applicable. It distinguishes a failed requirement from missing evidence. Ask for **audit and fix** to include repairs and a new assessment. A focused audit can cover just one area.
+
+[Quality Control](goosnav-quality-control/references/product-checks.md) also works on its own. A review identifies what falls short and how to test an improvement. An improvement request carries the winning change through the delivered result. Neither skill requires the whole pack to be installed.
+
 **[Productization 2.0](goosnav-software-productization-2-0/SKILL.md) is the default for apps.** Start with the first click on a fresh computer. Build one browser app for local use and hosting. Ship a graphical entry point plus `run.sh`, `run.command`, `run.cmd` and `run.ps1` in both the project and extracted folder. [Local distribution](goosnav-software-productization-2-0/references/local-distribution.md) includes a portable HTML packager, launcher checks, graphical setup guidance and clean-machine tests. Commands in the skill are for the builder.
 
 **Project notes come with Master**, both in the default pack and when installed alone. On coding tasks the agent creates or resumes `dev/roadmap.md` and `dev/progress.md` in each target project. The roadmap tracks tasks and completion checks. Progress records what changed, what passed, what remains blocked and where to resume. [See a worked handoff](goosnav-master/references/project-contract.md#project-notes). Installation itself leaves project files alone.
@@ -25,6 +39,8 @@ Use **[Goosnav Linting](goosnav-linting/SKILL.md)** (`$goosnav-linting`) to diag
 | `security-audit` | Review security risks and implement authorized hardening. |
 | [`goosnav-decisions`](goosnav-decisions/SKILL.md) | Preserve lasting decisions in your words and review design choices the agent made on its own. |
 | `goosnav-master` | A project needs the overall Goosnav philosophy, skill selection, coordination and delivery method without applying every workflow to every change. |
+| [`goosnav-audit`](goosnav-audit/SKILL.md) | Reassess a codebase against its intent, review specific risks or make an evidence-based release recommendation. Includes Quality Control. |
+| [`goosnav-quality-control`](goosnav-quality-control/SKILL.md) | Evaluate or improve how well the product runs, looks, feels and delivers its result, including animation and media. |
 | `goosnav-linting` | Lint or formatting fails, static checks need setup, old lint debt needs a bounded cleanup, or local and CI quality gates disagree. |
 | [`delusionmaxxing`](delusionmaxxing/SKILL.md) | The work meets the brief but feels generic, a better result seems out of reach, or you want the agent to push beyond its first good answer. |
 | [`goosnav-software-productization-2-0`](goosnav-software-productization-2-0/SKILL.md) | The default for building and delivering apps. One browser build, a clean first run, a portable download and a hosted-ready site. |
@@ -172,6 +188,8 @@ goosnav-skill-pack/
 ├── validate-pack.py
 ├── .gitignore
 ├── goosnav-master/
+├── goosnav-audit/
+├── goosnav-quality-control/
 ├── goosnav-linting/
 ├── delusionmaxxing/
 ├── archive/              # retired methods, excluded from installation
