@@ -1,4 +1,4 @@
 interface:
   display_name: "Casanova"
-  short_description: "Read the exchange and draft a dating text in my voice"
-  default_prompt: "Use $casanova to read this exchange, tell me the move, and give me the text I’d actually send."
+  short_description: "Get a candid read on interest and a reply in my voice"
+  default_prompt: "Use $casanova to give me a candid read on this exchange, tell me the best move and draft a text in my voice if I should send one."

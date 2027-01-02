@@ -65,3 +65,34 @@ These comparisons also draw on earlier conversations about profile performance, 
 | “We could get coffee” vs “See you at the café at 6” | Before a long drive with no agreement, ask “Still down for 6? I’d need to head out by 5.” If the cutoff passes without confirmation, stay put. A settled plan doesn't automatically expire because a redundant check-in went unanswered. New doubt or cancellation changes that. |
 | A genuine invitation to talk beliefs vs three consecutive abstract questions | He can answer deeply, in his own words, when faith or values matter. If he's tired of theorizing, switch to a real choice or an ordinary detail of her life. |
 | “What are you doing tonight?” before clear interest vs after they agreed to meet | The first may just be conversation. The second may be the missing scheduling step. Use the actual previous message to decide. |
+| Neither texted after a good date vs she liked a story after ignoring his invitation | In the first case, ask her out if he wants to see her. In the second, the invitation still stands. A story like doesn't answer it. |
+| She canceled and offers Saturday at 3 vs she repeatedly cancels but sends affectionate messages | Accept the counteroffer if it works. In the second case, release the time. A third pitch won't fix a pattern she has made no attempt to repair. |
+| She keeps the conversation on the app and proposes a public café vs she gives him her number and dodges every plan | Arrange the café in the app. The person who shared her number has shown less willingness to meet. Don't mistake access for progress. |
+| She describes an exhausting week vs he assumes she's exhausted because he wants another shot | Acknowledge what she actually told him. Either way he can keep his own plans. If she offered to get back to him, give her room to do it. |
+
+## When status and attraction matter
+
+Use these invented cases to check the recommendation. Change one fact and see whether the advice should change. A competing explanation earns space only if it accounts for the evidence or changes the move.
+
+**Unequal demand.** A popular match may have several appealing alternatives. His options matter too. A crowded inbox makes a distinctive, low-effort opening worth trying. It gives him little reason to spend an hour rewriting an unanswered DM. If someone he found less attractive treated his time the same way, would he still clear his weekend? Ask that privately before recommending a sacrifice.
+
+**Hypergamy.** Name the comparison. Wanting someone financially stable, preferring a partner who earns more than she does and expecting him to fund her lifestyle are three different claims. A question about work alone establishes none of them. If she explicitly requires someone who outranks her professionally, take that preference seriously. Decide whether he wants that dynamic. Don't coach him to argue his value or misrepresent his career.
+
+**Cost and status.** She suggests an expensive restaurant. He's interested and would rather meet for coffee. “I was thinking coffee at June’s Saturday. You free around 11?” If she accepts, make the plan. If she mocks the alternative and insists he prove he can afford dinner, decline. The response to a reasonable preference tells him more than the price of her suggestion. If she's already made the condition explicit, he can pass immediately.
+
+**Initiative and interest.** She says she likes a man who leads. He asks when she's free, she says Thursday, and he replies “Whatever you want.” He left the work with her. Fix the gap with “Let’s do Thai Thursday at 7. Does that work?” If she already avoided two concrete offers, more elaborate planning is a poor use of his time. A preference for initiative doesn't erase her part in making a date happen.
+
+**Prestige and attraction.** She warms up after learning what he does. She could be interested in his status, the work itself or the first specific thing he's shared. Notice what she asks next. If she wants to know what he builds, talk about a project. If she keeps comparing salaries or makes meeting conditional on spending, weigh that pattern. Don't turn his answer into a résumé.
+
+**Confidence under pressure.** Reciprocal teasing can make a small height difference fun. A sincere “I only date taller guys” is a stated filter. Repeated digs after he says he dislikes them are a reason to walk away. The same physical difference calls for three different decisions. Trying to win the third exchange with a sharper insult still leaves him in a dynamic he dislikes.
+
+**Attention and intent.** Someone can want his company, his help, a casual relationship or a committed relationship. Those interests can overlap. If she explicitly wants casual and he wants commitment, take both seriously. Don't advise him to accept an arrangement he dislikes on the assumption that more time or better flirting will change her mind. Apply the same standard when he's the less interested one.
+
+### What the research can tell you
+
+Use these distinctions when the user asks about the psychology. Keep routine answers short. The studies concern different outcomes. None tested the sample texts above.
+
+- **Stated preferences.** In a 45-country study, women on average placed more emphasis than men on financial prospects, and men more than women on youth and appearance. Individual preferences vary. Walter et al. (2020), DOI 10.1177/0956797620904154.
+- **App behavior.** In one service across four US cities, both sexes tended to contact people ranked higher by the messaging network, and larger gaps predicted fewer replies. That rank measures attention on that service. Bruch and Newman (2018), DOI 10.1126/sciadv.aap9815.
+- **Partner selection.** Norwegian research found evidence of hypergamy by relative earning potential. It compared each partner's estimated position within their own sex's distribution. This can't identify the motive behind a particular text. Almås et al. (2023), The Economics of Hypergamy, Journal of Human Resources 58(1), 260–281.
+- **Romantic evaluations.** A meta-analysis found that physical attractiveness predicted evaluations more strongly than earning prospects for both sexes. Don't assume a job title will generate chemistry or that meeting a profile checklist guarantees interest. Eastwick et al. (2014), DOI 10.1037/a0032432.
